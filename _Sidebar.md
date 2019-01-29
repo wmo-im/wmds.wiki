@@ -3,4 +3,4 @@
 ## [How to set up Github and Github Desktop.](https://github.com/wmo-im/wmds/wiki/How-to-set-up-Github-and-Github-Desktop)
 ## [Finding your way around Github: What is where (branches and issues).](https://github.com/wmo-im/wmds/wiki/Finding-your-way-around-Github)
 ## [How to address problems and suggest changes to the Codetables.](https://github.com/wmo-im/wmds/wiki/How-to-address-problems-and-suggest-changes-to-the-Codetables)
-### [How to work on the Codetables (changes, comparison between versions, etc.).](https://github.com/wmo-im/wmds/wiki/How-to-work-on-the-Codetables)
+## [How to work on the Codetables (changes, comparison between versions, etc.).](https://github.com/wmo-im/wmds/wiki/How-to-work-on-the-Codetables)
