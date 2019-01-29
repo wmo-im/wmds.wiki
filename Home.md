@@ -1,7 +1,7 @@
 Welcome to the WMDS wiki!
 
 Here you can find information about:
-* [The idea and concept behind WDMS.](https://github.com/wmo-im/wmds/wiki/The-idea-and-concept-behind-WDM)
+* [The idea and concept behind WDMS.](https://github.com/wmo-im/wmds/wiki/The-idea-and-concept-behind-WDMS)
 * [The principles of Github and versioning.](https://github.com/wmo-im/wmds/wiki/The-principles-of-Github-and-versioning)
 * [How to set up Github and Github Desktop.](https://github.com/wmo-im/wmds/wiki/How-to-set-up-Github-and-Github-Desktop)
 * [Finding your way around Github: What is where (branches and issues).](https://github.com/wmo-im/wmds/wiki/Finding-your-way-around-Github)
