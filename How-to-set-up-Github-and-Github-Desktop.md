@@ -4,7 +4,7 @@ The URL for the GitHub repository of the TT-WMD is: https://github.com/wmo-im/wm
 
 That is what you see when you enter the repository (no matter if you are loged-in in Github or not):
 
-...
+![WMDS Github repository](https://drive.google.com/open?id=1XCi1cgiRWk5LlsDYYheqBGRnPb7HSev7)
 
 In order to make comments you have to register with GitHub. 
 
