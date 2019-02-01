@@ -1,3 +1,4 @@
+## [Meetings](https://github.com/wmo-im/wmds/wiki/Meetings)
 ## [Idea and concept of WDMS](https://github.com/wmo-im/wmds/wiki/The-idea-and-concept-behind-WDMS)
 ## [Principles of Github and versioning](https://github.com/wmo-im/wmds/wiki/The-principles-of-Github-and-versioning)
 ## [Set up Github and Github Desktop](https://github.com/wmo-im/wmds/wiki/How-to-set-up-Github-and-Github-Desktop)
