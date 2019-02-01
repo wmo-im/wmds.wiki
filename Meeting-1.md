@@ -4,8 +4,6 @@
 
 2.) Discussion of current issues (please read before the meeting):
 
-#32
-
 [Issue 32](https://github.com/wmo-im/wmds/issues/32)
 
 [Issue 33](https://github.com/wmo-im/wmds/issues/33)
