@@ -6,6 +6,7 @@ That is what you see when you enter the repository (no matter if you are loged-i
 
 ![WMDS Github repository](https://drive.google.com/open?id=1XCi1cgiRWk5LlsDYYheqBGRnPb7HSev7)
 
+
 In order to make comments you have to register with GitHub. 
 
 In order to also be able to edit the tables you have to be part of the TT-WMD team on GitHub. Once you are registered in GitHub let Enrico Fucile know your username, so that he can send you an invitation to join the team.
