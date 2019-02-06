@@ -8,8 +8,6 @@
 
 4. Make the changes on the branch on your local copy of the repository and commit them with a good comment summarizing what you did. Copy the commit number into the issue completed with a short explanation.
 
-**Generally:**
-
-Each issue is addressed individually and finally merged into the master. We can group the issues using labels.
+**Generally:** Each issue is addressed individually and finally merged into the master. We can group the issues using labels.
 
 ![How changes are handeled in Github](https://github.com/wmo-im/docs/blob/master/fig3-github-issues-overview.png)
