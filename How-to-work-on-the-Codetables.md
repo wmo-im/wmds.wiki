@@ -24,6 +24,8 @@ Enter a short message, this message will be displayed on Github in two ways:
 ![Push1](https://github.com/wmo-im/docs/blob/master/fig8-github-push1.png)
 ![Push2](https://github.com/wmo-im/docs/blob/master/fig9-github-push2.png)
 
+
+
 # How to compare a branch with the master in GitHub?
 
 You want to see quickly what changes where made in this branch in comparison to the master: Go to the [GitHub repository](https://github.com/wmo-im/wmds), select the branch and open the folder tables_en.
