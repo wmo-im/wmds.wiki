@@ -1,4 +1,6 @@
-1.  Create an issue with a meaningful title and explain the problem. **Important:** Create an issue for each required change or each small problem! Split up big problems into small pieces. 
+1.  Create an issue with a meaningful title and explain the problem. 
+
+**Important:** Create an issue for each required change or each small problem! Split up big problems into small pieces. 
 
 2. Make a proposition how the problem can be solved and discuss it with the team on the issue-page here in Github.
  
