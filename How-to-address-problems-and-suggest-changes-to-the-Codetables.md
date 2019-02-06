@@ -1,4 +1,4 @@
-1.  Create an issue with a meaningful title and explain the problem. 
+1.  Create an issue with a meaningful title and explain the problem. Find a detailed instruction [here](https://github.com/wmo-im/wmds/wiki/How-to-create-a-new-issue).
 
 **Important:** Create an issue for each required change or each small problem! Split up big problems into small pieces. 
 
