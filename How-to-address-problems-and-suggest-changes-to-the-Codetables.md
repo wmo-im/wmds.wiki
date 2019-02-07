@@ -11,4 +11,6 @@ The name of the branch should be issue<number of issue>. State in the issue that
 
 **Generally:** Each issue is addressed individually and finally merged into the master. We can group the issues using labels.
 
+**For an illustration and explanation how the workflow in this Github works, read [here](https://github.com/wmo-im/wmds/wiki/Workflow).**
+
 ![How changes are handeled in Github](https://github.com/wmo-im/docs/blob/master/fig3-github-issues-overview.png)
