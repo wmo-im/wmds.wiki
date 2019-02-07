@@ -7,13 +7,17 @@
 3- Discuss and close the pending issues with code tables (JK)
 (please read before the meeting)
 
+[Issue 4](https://github.com/wmo-im/wmds/issues/4)
+
+[Issue 15](https://github.com/wmo-im/wmds/issues/15)
+
+[Issue 30](https://github.com/wmo-im/wmds/issues/30)
+
 [Issue 32](https://github.com/wmo-im/wmds/issues/32)
 
 [Issue 33](https://github.com/wmo-im/wmds/issues/33)
 
 [Issue 34](https://github.com/wmo-im/wmds/issues/34)
-
-[Issue 35](https://github.com/wmo-im/wmds/issues/35)
 
 [Issue 36](https://github.com/wmo-im/wmds/issues/36)
 
