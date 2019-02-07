@@ -7,5 +7,7 @@ Here you can find information about:
 * [Finding your way around Github: What is where (branches and issues).](https://github.com/wmo-im/wmds/wiki/Finding-your-way-around-Github)
 * [How to address problems and suggest changes to the Codetables.](https://github.com/wmo-im/wmds/wiki/How-to-address-problems-and-suggest-changes-to-the-Codetables)
 * [How to work on the Codetables (changes, comparison between versions, etc.).](https://github.com/wmo-im/wmds/wiki/How-to-work-on-the-Codetables)
+* [Troubleshooting: what to do if something does not work](https://github.com/wmo-im/wmds/wiki/Troubleshooting:-what-to-do-if-something-does-not-work)
+* [Useful links](https://github.com/wmo-im/wmds/wiki/Useful-links)
 
 
