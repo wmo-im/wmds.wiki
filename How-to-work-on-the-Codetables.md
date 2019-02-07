@@ -28,7 +28,18 @@ Enter a short message, this message will be displayed on Github in two ways:
 ![Push1](https://github.com/wmo-im/docs/blob/master/fig8-github-push1.png)
 ![Push2](https://github.com/wmo-im/docs/blob/master/fig9-github-push2.png)
 
+# Advanced: Labels and other functionalities of an issue
 
+If we follow the workflow described [here](https://github.com/wmo-im/wmds/wiki/How-to-address-problems-and-suggest-changes-to-the-Codetables) our list of issues becomes very long in a very short time. We can group them by using labels to arrange it more clearly. You can add a label to an issue the following:
+1. Open the issue.
+2. Click on "Labels" on the right side.
+3. Choose an existing label or create a new  one (just start typing). This label will appear as colored box behind the issue name in the list of the issues. Furthermore, we can search by labels.
+
+If an issue is completed and merged into the developer branch we can close it by clicking on ‘Close issue’. We still can find this issue if we select ‘Closed’ at the top of the list.
+
+![Labels 1](https://github.com/wmo-im/docs/blob/master/fig15-github-labels1.png)
+![Labels 2](https://github.com/wmo-im/docs/blob/master/fig16-github-labels2.png)
+![Labels 3](https://github.com/wmo-im/docs/blob/master/fig17-github-labels3.png)
 
 # How to compare a branch with the master in GitHub?
 
