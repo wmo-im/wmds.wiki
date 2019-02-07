@@ -1,6 +1,10 @@
-# How to work on a branch? – e.g. alter a table
+# Preface
 
-**Attention: We only work with CSV in UTF-8!**
+* **Attention: We only work with CSV in UTF-8!**
+
+* **For an illustration and explanation how the workflow in this Github works, read [here](https://github.com/wmo-im/wmds/wiki/Workflow).**
+
+# How to work on a branch? – e.g. alter a table
 
 1. Update your local repository (e.g. use sync or pull).
 
