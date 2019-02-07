@@ -1,1 +1,1 @@
-![Workflow](https://github.com/wmo-im/docs/blob/master/Workflow_GitHub.pdf)
+![Workflow](https://github.com/wmo-im/docs/blob/master/workflow.png)
