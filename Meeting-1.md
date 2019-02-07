@@ -31,6 +31,14 @@
 
 [Issue 42](https://github.com/wmo-im/wmds/issues/42)
 
-[] one more issue on table 1-01
+[Issue 44](https://github.com/wmo-im/wmds/issues/44)
+
+[Issue 45](https://github.com/wmo-im/wmds/issues/45)
+
+[Issue 46](https://github.com/wmo-im/wmds/issues/46)
+
+[Issue 47](https://github.com/wmo-im/wmds/issues/47)
+
+[Issue 48](https://github.com/wmo-im/wmds/issues/48)
 
 4- Conclusion and next steps
