@@ -54,12 +54,12 @@ More information :
  
 1. On GitHub, navigate to the main page of the repository.
 
-![https://github.com/wmo-im/docs/blob/master/fig10-github-release1.png](Navigation release)
+![Navigation release](https://github.com/wmo-im/docs/blob/master/fig10-github-release1.png)
 
 2. Under your repository name, click on "Releases".
 3. Click "Draft a new release".
 
-![https://github.com/wmo-im/docs/blob/master/fig11-github-release2.png](Release draft)
+![Release draft](https://github.com/wmo-im/docs/blob/master/fig11-github-release2.png) 
 
 4. Type a version number for your release. Versions are based on Git tags. We recommend naming tags that fit within semantic versioning.
 5. Select a branch that contains the project you want to release. Usually, you'll want to release against your master branch, unless you're releasing beta software.
