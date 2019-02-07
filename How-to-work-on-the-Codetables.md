@@ -45,3 +45,26 @@ The result will look similar as in this example:
 ![Comparison step 3](https://github.com/wmo-im/docs/blob/master/fig14-github-compare3.png)
 
 **Attention**: If you compare two branches, then the base branch will be as it was in the beginning (ignoring the changes you commited since then).
+
+# How to create release of master branch
+
+More information :
+* [GitHub user documentation](https://help.github.com/articles/creating-releases/)
+* [Example](https://gist.github.com/vlandham/3b2b79c40bc7353ae95a)
+ 
+1. On GitHub, navigate to the main page of the repository.
+
+![https://github.com/wmo-im/docs/blob/master/fig10-github-release1.png](Navigation release)
+
+2. Under your repository name, click on "Releases".
+3. Click "Draft a new release".
+
+![https://github.com/wmo-im/docs/blob/master/fig11-github-release2.png](Release draft)
+
+4. Type a version number for your release. Versions are based on Git tags. We recommend naming tags that fit within semantic versioning.
+5. Select a branch that contains the project you want to release. Usually, you'll want to release against your master branch, unless you're releasing beta software.
+6. Type a title and description that describes your release.
+7. If you'd like to include binary files along with your release, such as compiled programs, drag and drop or select files manually in the binary box.
+8. If the release is unstable, select "This is a pre-release" to notify users that it's not ready for final use.
+9. If you're ready to publicize your release, click on "Publish release". Otherwise, click on "Save draft to work on it later" (then you can continue at a later point).
+
