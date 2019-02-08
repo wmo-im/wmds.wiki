@@ -41,4 +41,6 @@
 
 [Issue 48](https://github.com/wmo-im/wmds/issues/48)
 
+[Issue 49](https://github.com/wmo-im/wmds/issues/49)
+
 4- Conclusion and next steps
