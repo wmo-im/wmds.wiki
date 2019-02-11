@@ -1,7 +1,5 @@
 ## [Meetings](https://github.com/wmo-im/wmds/wiki/Meetings)
-## [Idea and concept of WMDS](https://github.com/wmo-im/wmds/wiki/The-idea-and-concept-behind-WMDS)
-## [Principles of Github and versioning](https://github.com/wmo-im/wmds/wiki/The-principles-of-Github-and-versioning)
+## [Address problems and suggest changes to the Codetables](https://github.com/wmo-im/wmds/wiki/How-to-address-problems-and-suggest-changes-to-the-Codetables)
 ## [Set up Github and Github Desktop](https://github.com/wmo-im/wmds/wiki/How-to-set-up-Github-and-Github-Desktop)
 ## [What is where (branches and issues)?](https://github.com/wmo-im/wmds/wiki/Finding-your-way-around-Github)
-## [Address problems and suggest changes to the Codetables](https://github.com/wmo-im/wmds/wiki/How-to-address-problems-and-suggest-changes-to-the-Codetables)
 ## [Work on the Codetables](https://github.com/wmo-im/wmds/wiki/How-to-work-on-the-Codetables)
