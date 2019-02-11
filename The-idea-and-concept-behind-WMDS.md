@@ -1,24 +1,13 @@
-An important aspect of the World Meteorological Organization (WMO) Integrated Global
-Observing System (WIGOS) implementation is ensuring maximum usefulness of WIGOS
-observations. Observations without metadata are of very limited use: it is only when
-accompanied by adequate metadata (data describing the data) that the full potential of the
+An important aspect of the World Meteorological Organization (WMO) Integrated Global Observing System (WIGOS) implementation is ensuring maximum usefulness of WIGOS observations. Observations without metadata are of very limited use: it is only when accompanied by adequate metadata (data describing the data) that the full potential of the
 observations can be utilized. The availability of WIGOS metadata is essential for the effective planning and management
-of WIGOS observing systems. These metadata are also crucial for the Rolling Review of
-Requirements process and similar activities at national level.
+of WIGOS observing systems. These metadata are also crucial for the Rolling Review of Requirements process and similar activities at national level.
 
 Two complementary types of metadata are required: discovery metadata and interpretation/
-description or observational metadata. Discovery metadata facilitate data discovery, access and
-retrieval. They are WMO Information System (WIS) metadata and are specified and handled
-as part of WIS. Interpretation/description or observational metadata enable data values to be
-interpreted in context. They constitute WIGOS metadata and are the subject of this WIGOS
-standard describing the interpretation metadata required for the effective utilization of
-observations from all WIGOS component observing systems by all users.
+description or observational metadata. Discovery metadata facilitate data discovery, access and retrieval. They are WMO Information System (WIS) metadata and are specified and handled as part of WIS. Interpretation/description or observational metadata enable data values to be interpreted in context. They constitute WIGOS metadata and are the subject of this WIGOS standard describing the interpretation metadata required for the effective utilization of observations from all WIGOS component observing systems by all users.
 
-The WMO Integrated Global Observing System metadata should describe the observed
-variable, the conditions under which it was observed, how it was measured, and how the data
-have been processed, in order to provide users with confidence that the data are appropriate
-for their application. The WIGOS Metadata Standard (WMDS) specifies the metadata elements that exist and that are to be
-recorded and made available.
+The WMO Integrated Global Observing System (WIGOS) metadata should describe the observed variable, the conditions under which it was observed, how it was measured, and how the data have been processed, in order to provide users with confidence that the data are appropriate for their application. The WIGOS Metadata Standard ([WMDS](https://library.wmo.int/doc_num.php?explnum_id=3653)) is a semantic standard that specifies the metadata elements for observations, that exist and that can be recorded and exchanged. It applies to all WIGOS component observing systems.
 
 The Standard is implemented in OSCAR/Surface, which is the WMO official authoritative repository of metadata on surface-based meteorological, climatological, hydrological and other related environmental observations that are required for
 international exchange.
+
+The Inter-Commission Coordination Group on WIGOS (ICG-WIGOS) Task Team on WIGOS Metadata (TT-WMD) is responsible for the development of the [WMDS document](http://www.wmo.int/pages/prog/sat/meetings/documents/IPET-SUP-1_INF_05-02_WIGOS-Metadata-Standard-V0.2.pdf).
