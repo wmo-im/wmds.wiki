@@ -4,3 +4,4 @@
 * Nina: Update the two release figures (make nice)- could not do it because I do not have the old screenhots (and now there is already a release).
 * Luisa: Add red marks on label-figures.
 * Luisa: Use a python script to generate the pdf of the whole wiki in the end: https://github.com/jobisoft/wikidoc
+* Luisa: Make a cheat sheet summary (one page)
