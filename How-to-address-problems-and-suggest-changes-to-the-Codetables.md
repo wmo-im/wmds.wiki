@@ -9,6 +9,8 @@ The name of the branch should be issue\<number of issue\>. State in the issue th
 
 4. Make the changes on the branch on your local copy of the repository and commit them with a comment summarizing what you did. You can find a detailed instruction how to change a table [here](https://github.com/wmo-im/wmds/wiki/How-to-work-on-the-Codetables). Copy the commit number into the issue completed with a short explanation.
 
+**Important:** Check the encoding of the CSV before you commit it. We only work with CSV in UTF-8.
+
 **Generally:** Each issue is addressed individually and finally merged into the master. We can group the issues using labels.
 
 **For an illustration and explanation how the workflow in this Github works, read [here](https://github.com/wmo-im/wmds/wiki/Workflow).**
