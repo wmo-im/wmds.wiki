@@ -8,6 +8,8 @@ The main components in GitHub are the issues and the branches:
 
 ![Orientation in Github](https://github.com/wmo-im/docs/blob/master/fig2-github-orientation.png)
 
+# Workflow
+
 ![Workflow](https://github.com/wmo-im/docs/blob/master/workflow.png)
 
 The diagram above explains how your planned improvements on the WMDS Code tables find their way to the Codes registry.
@@ -23,6 +25,8 @@ For that, we need to understand the meaning of the different branches:
 Now, we are ready to create a new feature branch and add the new entry in table 2-02 on that feature branch (see [here](https://github.com/wmo-im/wmds/wiki/How-to-create-a-new-branch) for an explanation how to create a branch and [here](https://github.com/wmo-im/wmds/wiki/How-to-work-on-the-Codetables) for an explanation how to edit a table). Once this is done and everybody is happy with the result, it can be merged into the development branch. 
 
 The time might come, when the deadline for the fast-track procedure arrives. Now, the development branch will be merged to the master and a new release will be created from the master. The releases can be found [here](https://github.com/wmo-im/wmds/releases). While the master changes over time, the releases are snapshots of the master at a certain time. These snapshots are kept and can be retrieved at any time if necessary. The new release can be submitted to the fast-track procedure or any other approval process.
+
+# How to address problems and suggest changes to the Codetables
 
 1.  Create an issue with a meaningful title and explain the problem. You can find a detailed instruction [here](https://github.com/wmo-im/wmds/wiki/How-to-create-a-new-issue).
 
