@@ -1,4 +1,4 @@
-Participants: 
+Participants:
 TT-WMD: Karl Monnik (KM), Jörg Klausen (JK), Tony Boston (TB), Tim Oakley (TO), Ercan Büyükbas (EB).
 Secretariat: Luís Nunes (LN), Enrico Fucile (EF), Luisa Ickes (LI), Timo Pröscholdt (TP);
 MeteoSwiss: Nina Horat (NH);
