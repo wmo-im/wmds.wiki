@@ -58,11 +58,11 @@ Apologies: Oystein Godoy (OG), Guillaume Aubert (GA), Denis Stuber (DS).
 
 ### Summary/Outcomes of the meeting
 
-Pre-agenda:
+**Pre-agenda:**
 
 •	KM informed about his absence from work during the coming 9 months, for private reasons (to work as a volunteer for a NGO in Africa), so he will not be available to contribute to the team until the end of 2019. JK on behalf of TT-WMD expressed his appreciation for KM’s great work for the team and also the best wishes for his new experience during the long leave.
 
-Agenda item 1 - Short briefing on the relevant outcomes from ICG-WIGOS-8
+**Agenda item 1 - Short briefing on the relevant outcomes from ICG-WIGOS-8**
 
 •	LN briefed the participants on two of the major outcomes relevant for TT-WMD:
    o	The recommendations, conclusions and actions form TT-WMD-7, presented by JK, were all endorsed by ICG-WIGOS;
@@ -79,7 +79,7 @@ Agenda item 2 - Brief introduction to Github
 
 •	The agenda and summaries/outcomes are from now on also available on the Github.
 
-Agenda item 3 - Discuss and close the pending issues with code tables:
+**Agenda item 3 - Discuss and close the pending issues with code tables:**
 
 •	The following issues described in Github were mentioned as being open: Issue 4, Issue 15, Issue 30, Issue 32, Issue 33, Issue 34, Issue 36, Issue 37, Issue 38, Issue 39, Issue 40, Issue 42, Issue 44, Issue 45, Issue 46, Issue 47, Issue 48, Issue 49.
 
