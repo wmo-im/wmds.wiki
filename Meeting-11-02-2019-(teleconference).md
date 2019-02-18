@@ -45,7 +45,10 @@
 
 4- Conclusion and next steps
 
-Participants:
+
+### Summary/Outcomes of the meeting
+
+**Participants:**
 
 TT-WMD: Karl Monnik (KM), Jörg Klausen (JK), Tony Boston (TB), Tim Oakley (TO), Ercan Büyükbas (EB).
 
@@ -54,9 +57,6 @@ Secretariat: Luís Nunes (LN), Enrico Fucile (EF), Luisa Ickes (LI), Timo Prösc
 MeteoSwiss: Nina Horat (NH);
 
 Apologies: Oystein Godoy (OG), Guillaume Aubert (GA), Denis Stuber (DS).
-
-
-### Summary/Outcomes of the meeting
 
 **Pre-agenda:**
 
