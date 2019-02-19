@@ -1,5 +1,0 @@
-An important aspect of the World Meteorological Organization (WMO) Integrated Global Observing System (WIGOS) implementation is ensuring maximum usefulness of WIGOS observations. Observations without metadata are of very limited use: it is only when accompanied by adequate metadata (data describing the data) that the full potential of the observations can be utilized.
-
-The WMO Integrated Global Observing System (WIGOS) Metadata Standard (WMDS) is a semantic standard that specifies the metadata elements for observations, that exist and that can be recorded and exchanged. The [WMDS](https://library.wmo.int/doc_num.php?explnum_id=3653) is intended to describe the observations in order to ensure maximum usefulness of them, supporting the adequate interpretation by users. It applies to all WIGOS component observing systems.
-
-The Inter-Commission Coordination Group on WIGOS (ICG-WIGOS) Task Team on WIGOS Metadata (TT-WMD) is responsible for the development of the [WMDS document](http://www.wmo.int/pages/prog/sat/meetings/documents/IPET-SUP-1_INF_05-02_WIGOS-Metadata-Standard-V0.2.pdf).
