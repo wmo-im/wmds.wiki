@@ -14,7 +14,7 @@
 
 3. Open table in excel, if the table is not appropriately displayed, check your language settings (control panel-->region and language-->formats-->settings-->list separator).
 
-![Table settings](https://github.com/wmo-im/docs/blob/master/fig7-github-table-settings.png)
+![Table settings](https://github.com/wmo-im/docs/blob/master/fig7-github-table-settings.PNG)
 
 4. Alter table, save as CSV (comma delimited).
 
