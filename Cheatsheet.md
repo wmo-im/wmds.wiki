@@ -1,4 +1,4 @@
-# What is where? - Branches and Issues
+# What is where? Short overview of
 
 The main components in GitHub are the issues and the branches: 
 
