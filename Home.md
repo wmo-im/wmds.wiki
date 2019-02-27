@@ -11,7 +11,6 @@ Here you can find information about:
 * [Cheat sheet](https://github.com/wmo-im/wmds/wiki/Cheatsheet)
 * [Useful links](https://github.com/wmo-im/wmds/wiki/Useful-links)
 
-And download the whole wiki and a short summary cheat sheet here:
-* 
+
 
 
