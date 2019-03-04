@@ -28,6 +28,8 @@ Enter a short message, this message will be displayed on Github in two ways:
 ![Push1](https://github.com/wmo-im/docs/blob/master/fig8-github-push1.png)
 ![Push2](https://github.com/wmo-im/docs/blob/master/fig9-github-push2.png)
 
+8. Your branch can be merged to the development branch after the issue is closed by the Co-chairs and the changes are approved.
+
 # Advanced: Labels and other functionalities of an issue
 
 If we follow the workflow described [here](https://github.com/wmo-im/wmds/wiki/How-to-address-problems-and-suggest-changes-to-the-Codetables) our list of issues becomes very long in a very short time. We can group them by using labels to arrange it more clearly. You can add a label to an issue the following:
