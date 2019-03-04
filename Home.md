@@ -1,5 +1,7 @@
 Welcome to the WMDS wiki!
 
+Download the short summary **cheat sheet in pdf** [here](https://github.com/wmo-im/docs/blob/master/Cheatsheet-wmds.pdf) or see the corresponding Wiki entry [here](https://github.com/wmo-im/wmds/wiki/Cheatsheet).
+
 Here you can find information about:
 * [The idea and concept behind WMDS.](https://github.com/wmo-im/wmds/wiki/The-idea-and-concept-behind-WMDS)
 * [The principles of Github and versioning.](https://github.com/wmo-im/wmds/wiki/The-principles-of-Github-and-versioning)
@@ -9,10 +11,9 @@ Here you can find information about:
 * [How to work on the Codetables (changes, comparison between versions, etc.).](https://github.com/wmo-im/wmds/wiki/How-to-work-on-the-Codetables)
 * [Troubleshooting: what to do if something does not work](https://github.com/wmo-im/wmds/wiki/Troubleshooting:-what-to-do-if-something-does-not-work)
 * [Workflow](https://github.com/wmo-im/wmds/wiki/Workflow)
-* [Cheat sheet](https://github.com/wmo-im/wmds/wiki/Cheatsheet)
 * [Useful links](https://github.com/wmo-im/wmds/wiki/Useful-links)
 
-Download the short summary cheat sheet [here](https://github.com/wmo-im/docs/blob/master/Cheatsheet-wmds.pdf).
+
 
 
 
