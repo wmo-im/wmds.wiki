@@ -1,4 +1,4 @@
-1.  Create an issue with a meaningful title and explain the problem. You can find a detailed instruction [here](https://github.com/wmo-im/wmds/wiki/How-to-create-a-new-issue).
+1.  Create an issue with a meaningful title and explain the problem. You can find a detailed instruction [here](https://github.com/wmo-im/wmds/wiki/How-to-create-a-new-issue). Add a deadline for the issue of 30 days (if it is not a technical issue/typo) and add the label "discussion required".
 
 **Important:** Create an issue for each required change or each small problem! Split up big problems into small pieces. 
 
