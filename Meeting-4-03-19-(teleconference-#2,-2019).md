@@ -1,4 +1,4 @@
-Draft agenda for TT-WMD WebEx - 4 March 2019
+## Draft agenda for TT-WMD WebEx - 4 March 2019
 
 1- Status of the code tables release and Fast Track process
 
@@ -8,7 +8,7 @@ Draft agenda for TT-WMD WebEx - 4 March 2019
 
 4- Conclusions and next steps (including AOB)
 
-Participants: 
+# Participants: 
 
 TT-WMD: Jörg Klausen (JK), Denis Stuber (DS);
 
@@ -19,9 +19,9 @@ MeteoSwiss: Nina Horat (NH);
 Apologies: Karl Monnik (KM), Oystein Godoy (OG), Guillaume Aubert (GA), Tony Boston (TB), Tim Oakley (TO), Ercan Büyükbas (EB).
 
 
-Summary/Outcomes of the meeting
+## Summary/Outcomes of the meeting
 
-Agenda item 1 - Status of the code tables release and Fast Track process
+# Agenda item 1 - Status of the code tables release and Fast Track process
 
 •	EF shortly briefed the participants on the first session of the Inter-Programme Expert Team on Data Representation Development (IPET-DD-1), held in Zagreb, Croatia, 18-20 February 2019; A presentation was delivered remotely by NH on the process that is currently being followed by TT-WMD using Github for the evolution of the code tables; It was well received and IPET-DD is willing to follow the same approach for all other code tables.
 
@@ -32,7 +32,7 @@ Agenda item 1 - Status of the code tables release and Fast Track process
 •	It was agreed that future releases of OSCAR/Surface should be aligned with the releases of code tables; The next release of the code tables will be tentatively in the Summer 2019.
 
 
-Agenda item 2 - Pending issues with the code tables
+# Agenda item 2 - Pending issues with the code tables
 
 •	NH and LI reported on the open issues in Github, and it was agreed to proceed as follows:
 
@@ -45,14 +45,14 @@ o	Issue #73 about the workflow in Github – the “editorial” type of issues 
 •	The adding of TT-WMD members to the WMDS repository in Github needs to be reviewed - Action for EF and LN; TT-WMD members should activate the “watch” option to allow them to follow the activities there.
 
 
-Agenda item 3 - Follow-up on actions from TT-WMD-7
+# Agenda item 3 - Follow-up on actions from TT-WMD-7
 
 •	It was agreed to schedule a dedicated discussion to follow-up with the actions from TT-WMD-7.
 
 •	The need for representatives from the marine and from the climate communities in TT-WMD was mentioned – Action for LN to follow-up with the replacement of Joe Swaykos; Action for DS to discuss with the relevant CCl Chair(s) and with his supervisors about becoming official member of TT-WMD; He expects to provide feedback within one month.
 
 
-Agenda item 4 - Conclusion and next steps (including AOB)
+# Agenda item 4 - Conclusion and next steps (including AOB)
 
 •	It was agreed to organize the next telcon discussion in middle April - Action for LN to setup a Doodle poll with option dates from 15 to 17 April 2019.
 
