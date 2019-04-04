@@ -1,4 +1,6 @@
-1.  Create an issue with a meaningful title and explain the problem. You can find a detailed instruction [here](https://github.com/wmo-im/wmds/wiki/How-to-create-a-new-issue). If you need feedback from the team, add a deadline for the issue of 30 days and add the label "discussion required". If it is a technical issue/typo and you don't need any feedback from the team, add the label "Technical change/Typo".
+1.  Create an issue with a meaningful title and explain the problem. You can find a detailed instruction [here](https://github.com/wmo-im/wmds/wiki/How-to-create-a-new-issue). If you need feedback from the team, add a deadline for the issue of 30 days and add the label "discussion required". If it is a technical issue/typo and you don't need any feedback from the team, add the label "Technical change/Typo" and a deadline of one week.
+
+**Note:** Everyone can suggest changes to the codelist, you don't have to be a member of the TT-WMDS. However, if you want to suggest a change make sure you study the instructions considering that here in the wiki in detail.
 
 **Important:** Create an issue for each required change or each small problem! Split up big problems into small pieces. 
 
