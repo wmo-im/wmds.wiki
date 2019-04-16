@@ -2,6 +2,8 @@
 
 - Discuss and close the pending issues with code tables (JK) (please read before the meeting)
 
+[Issue 103: Nilreason](https://github.com/wmo-im/wmds/issues/103)
+
 [Issue 46: 1-01-03 new entry Tides](https://github.com/wmo-im/wmds/issues/46)
 
 [Issue 88: 5-05 "Type of reference surface" new table](https://github.com/wmo-im/wmds/issues/88)
