@@ -26,9 +26,9 @@ Apologies: Karl Monnik (KM), Oystein Godoy (OG), Guillaume Aubert (GA), Ercan B�
 
 ## Agenda item 1 - Outcomes from Cg.18
 
-•	LN briefed the participants on the major outcomes from the 18th World Meteorological Congress (Cg-18) that are relevant to TT-WMD - he referred to the presentations delivered during the OSCAR/Surface Webinar #11 1st July 2019 (https://etrp.wmo.int/mod/folder/view.php?id=11858):
+• LN briefed the participants on the major outcomes from the 18th World Meteorological Congress (Cg-18) that are relevant to TT-WMD - he referred to the presentations delivered during the OSCAR/Surface Webinar #11 1st July 2019 (https://etrp.wmo.int/mod/folder/view.php?id=11858):
 
-  o	The new draft editions of the WIGOS Technical Regulations that were approved, including the concept of the Global Basic Observing Network, and the Manual on WIGOS as well as the WIGOS Metadata Standard updates;
+  *  The new draft editions of the WIGOS Technical Regulations that were approved, including the concept of the Global Basic Observing Network, and the Manual on WIGOS as well as the WIGOS Metadata Standard updates;
 
 o	The transition of WIGOS into Operational status from January 2020;
 
