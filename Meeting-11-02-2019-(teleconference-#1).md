@@ -1,10 +1,10 @@
 ### Agenda for TT-WMD WebEx - February 2019
 
-1- Short briefing on the relevant outcomes from ICG-WIGOS-8 (LN)
+1. Short briefing on the relevant outcomes from ICG-WIGOS-8 (LN)
 
-2- Brief introduction to Github (NH/LI)
+2. Brief introduction to Github (NH/LI)
 
-3- Discuss and close the pending issues with code tables (JK)
+3. Discuss and close the pending issues with code tables (JK)
 (please read before the meeting)
 
 [Issue 4](https://github.com/wmo-im/wmds/issues/4)
@@ -43,7 +43,7 @@
 
 [Issue 49](https://github.com/wmo-im/wmds/issues/49)
 
-4- Conclusion and next steps
+4. Conclusion and next steps
 
 
 ### Summary/Outcomes of the meeting
