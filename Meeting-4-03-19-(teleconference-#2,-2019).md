@@ -1,12 +1,12 @@
 # Draft agenda for TT-WMD WebEx - 4 March 2019
 
-1- Status of the code tables release and Fast Track process
+1. Status of the code tables release and Fast Track process
 
-2- Pending issues with the code tables
+2. Pending issues with the code tables
 
-3- Follow-up on actions from TT-WMD-7
+3. Follow-up on actions from TT-WMD-7
 
-4- Conclusions and next steps (including AOB)
+4. Conclusions and next steps (including AOB)
 
 ## Participants: 
 
