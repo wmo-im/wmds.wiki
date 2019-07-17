@@ -32,11 +32,11 @@ Apologies: Karl Monnik (KM), Oystein Godoy (OG), Guillaume Aubert (GA), Tony Bos
 
 # Summary/Outcomes of the meeting
 
-•	JK informed that a new release of OSCAR/Surface is planned to be launched soon, just before Congress-18.
+*	JK informed that a new release of OSCAR/Surface is planned to be launched soon, just before Congress-18.
 
 ## Agenda item 1 - Discuss and close the pending issues with code tables (JK)
 
-•	The following issues were discussed:
+*	The following issues were discussed:
   * Issue #103 - agreed that the entries “Unknown” and “Inapplicable” need a rationale for each code table, therefore, a revision should be done for all code tables;
   * Issue #46 related to code table 1-01-03 - the entries “tides” and “coastal” were accepted;
   * Issue #88 related to code table 5-05 - agreed to add the entry “Unknown” and to replace “Other” by “Inapplicable”, as well as a few more edits to some of the descriptions;
@@ -48,9 +48,9 @@ Apologies: Karl Monnik (KM), Oystein Godoy (OG), Guillaume Aubert (GA), Tony Bos
 
 ## Agenda item 2 - Review and follow-up on the actions from TT-WMD-7, November 2018 (LN)
 
-•	The review of actions from TT-WMD-7 was postponed;
+*	The review of actions from TT-WMD-7 was postponed;
 ACTION: Secretariat will see how to make the list of actions available in Github.
 
 ## Agenda item 3 - Conclusion, next steps
 
-•	It was agreed to setup a Doodle Poll for the next telecom, tentatively for end of May/early June.
+*	It was agreed to setup a Doodle Poll for the next telecom, tentatively for end of May/early June.
