@@ -12,7 +12,7 @@ This means that a lot of special characters should not be used in the notation (
 
 3. Table specific rules:
 
-#2-02 Programme/Network affiliation
+# 2-02 Programme/Network affiliation
 
 Notations should be the following:
 
@@ -22,10 +22,17 @@ Notations should be the following:
 * Country names or other geographical names are spelled in title case (first letter capitalized, all others small-caps)
 
 Examples:
+
 GAW (not gaw), an accronym
+
 GAWcontributing (not gawContributing), an accronym concatenated with a word
+
 GAWABOS (not GAWabos), both are accronyms
+
 GCWCryoNet, GCW is an accronym, CryoNet a community term
+
 ARGORussia (not argoRussia)
+
 ARGOMEXCOUS (not argoMexCoUS), concatenation of accronyms
+
 TAOPirata (not taoPirata), accronym concatenated with geographical name
