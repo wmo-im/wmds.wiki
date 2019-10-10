@@ -1,8 +1,8 @@
-1. Which editors to use?
+## 1. Which editors to use?
 
 If possible do not use Excel to open/alter the csv files. We recommend using Notepad++ or you can change the tables directly in Github as well. 
 
-2. Notation:
+## 2. Notation:
 
 The notation must follow the allowed characters for use in URLs specification
 * http://www.faqs.org/rfcs/rfc1738.html
@@ -10,9 +10,9 @@ The notation must follow the allowed characters for use in URLs specification
 
 This means that a lot of special characters should not be used in the notation (no greek characters, no brackets, they should not start with _, etc.).
 
-3. Table specific rules:
+## 3. Table specific rules:
 
-# 2-02 Programme/Network affiliation
+### 2-02 Programme/Network affiliation
 
 Notations should be the following:
 
