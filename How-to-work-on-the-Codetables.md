@@ -4,6 +4,8 @@
 
 * **For an illustration and explanation how the workflow in this Github works, read [here](https://github.com/wmo-im/wmds/wiki/Workflow).**
 
+* **Try to stick to the [following rules](https://github.com/wmo-im/wmds/wiki/Rules-for-Codetables) when altering or creating a new table.**
+
 # How to work on a branch? – e.g. alter a table
 
 1. Update your local repository (e.g. use sync or pull).
