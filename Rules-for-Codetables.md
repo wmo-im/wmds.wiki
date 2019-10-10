@@ -10,6 +10,22 @@ The notation must follow the allowed characters for use in URLs specification
 
 This means that a lot of special characters should not be used in the notation (no greek characters, no brackets, they should not start with _, etc.).
 
-3. Table ... (Programme/Network affiliation)
+3. Table specific rules:
 
-....
+#2-02 Programme/Network affiliation
+
+Notations should be the following:
+
+* Abbreviations use upper-case letters, also in the case where several abbreviations are concatenated.
+* Names that are recognized as English words are spelled in lower-case.
+* Upper/lower-case spelling that is in common use or a community term is preserved.
+* Country names or other geographical names are spelled in title case (first letter capitalized, all others small-caps)
+
+Examples:
+GAW (not gaw), an accronym
+GAWcontributing (not gawContributing), an accronym concatenated with a word
+GAWABOS (not GAWabos), both are accronyms
+GCWCryoNet, GCW is an accronym, CryoNet a community term
+ARGORussia (not argoRussia)
+ARGOMEXCOUS (not argoMexCoUS), concatenation of accronyms
+TAOPirata (not taoPirata), accronym concatenated with geographical name
