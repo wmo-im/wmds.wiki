@@ -2,7 +2,7 @@
 
 The diagram above explains how your planned improvements on the WMDS Code tables find their way to the Codes registry.
  
-It all starts with an issue where you propose a change and discuss your idea with the other task team members. See [here](https://github.com/wmo-im/wmds/wiki/How-to-create-a-new-issue) for an explanation of this first step. For issues which need to be discussed by the team a deadline of 30 days should be set. Once the change is approved by the task team or the deadline has passed the issue will be implemented in the code tables itself. 
+It all starts with an issue where you propose a change and discuss your idea with the other task team members. See [here](https://github.com/wmo-im/wmds/wiki/How-to-create-a-new-issue) for an explanation of this first step. For issues which need to be discussed by the team a deadline should be set (31.01., 31.03., 31.05., 31.07., 30.09., or 30.11.). There should be at least one month time until the next deadline. Once the change is approved by the task team or the deadline has passed the issue will be implemented in the code tables itself. 
 For that, we need to understand the meaning of the different branches: 
 1.	Master: This is the back-up branch. We do not touch that branch until we are doing a new release.
 2.	Feature branches: These branches are used to implement changes discussed in a specific issue and therefore carry the number of the corresponding issue in the name. It is called feature branch since we implement a specific feature (the change discussed in the issue) on it.
