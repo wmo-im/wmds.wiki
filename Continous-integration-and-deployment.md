@@ -4,6 +4,6 @@ The script can be used to only generate the TTL files, or to generate the TTL fi
 
 The wmds repository is linked to the travis-ci continuous integration engine and will check for each commit if all code-tables are valid and can be turned into valid TTLs. The configuration of travis is done in the file ".travis.yml" in the repository root.
 
-There is also another [script](https://github.com/wmo-im/wmds/blob/master/scripts/generate-readme.py) that generates the readme.md file from the reference file wmrd-tables.csv .
+There is also another [script](https://github.com/wmo-im/wmds/blob/master/scripts/generate-readme.py) that generates the readme.md file from the reference file wmrd-tables.csv . If you have added a new codelist you need to update wmdr-tables.csv and then run ```python scripts/generate-readme.py``` which will update the readme.md file.
 
  
