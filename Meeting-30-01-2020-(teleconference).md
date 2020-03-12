@@ -5,8 +5,8 @@ Meeting 30 01 2020 (teleconference #8 2020)
 * Date for the next teleconf
 
 ## Participants:
-TT-WMD: Jörg Klausen (JK), Karl Monnik (KM), Tim Oakley (TO), Tony Boston (TB);
-Secretariat: Luís Nunes (LN), Enrico Fucile (EF), Rodica Nitu (RN);
+* TT-WMD: Jörg Klausen (JK), Karl Monnik (KM), Tim Oakley (TO), Tony Boston (TB);
+* Secretariat: Luís Nunes (LN), Enrico Fucile (EF), Rodica Nitu (RN);
 
 ## Summary/Outcomes of the meeting
 Jörg Klausen, co-Chair TT-WMD, chaired the teleconf.
