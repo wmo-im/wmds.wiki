@@ -4,7 +4,7 @@ Meeting 21 01 2020 (teleconference #7)
 * TT-WMD: Jörg Klausen (JK), Tim Oakley (TO), Tony Boston (TB), Karl Monnik (KM);
 * Secretariat: Luís Nunes (LN), Enrico Fucile (EF), Igor Zahumensky (IZ), Rodica Nitu, Champika Gallage, Dean Lockett, Werner Balogh.
 
-## Summary/Outcomes of the meeting
+## Summary/Outcomes from the meeting
 Jörg Klausen, co-Chair TT-WMD, chaired the session.
 ### Agenda item 1: 
 Issues on Github (https://github.com/wmo-im/wmds/issues)
