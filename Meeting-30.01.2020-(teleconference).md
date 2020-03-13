@@ -1,4 +1,4 @@
-Meeting 30 01 2020 (teleconference #8; 2020)
+Meeting 30.01.2020 (teleconference #8)
 
 ## Agenda for TT-WMD Teleconf - 30 Jan 2020
 * Issues at: https://github.com/wmo-im/wmds/issues with the shortest deadlines 
