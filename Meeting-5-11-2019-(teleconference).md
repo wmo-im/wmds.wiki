@@ -11,13 +11,13 @@ Meeting 5 11 2019 (teleconference #6)
 * There is the need to fix the list of codetables/URIs published in the Manual on Codes to be consistent with what is in codes.wmo.int, see issue #138. 
 * There is the need to fix the URLs in the code tables 4-01/4-02 and 8-03/8-04, see issue #140 and #141. 
 ### Agenda item 2: Issues on Github (https://github.com/wmo-im/wmds/issues)
-* 1) Closed issues: #111, #112, #124,  #127, and #133
-* 2) Open issues with deadline:
+1. Closed issues: #111, #112, #124,  #127, and #133
+1. Open issues with deadline:
 1. 31.12.2019: #114, #118, #126;
 1. 31.01.2020: #113, #134, #135, #136, #137; Discussion/input needed from TT-WMD.
 1. 30.11.2020: #142, #143. Input needed from ocean and space weather community.
-* 3) A new deadline approach (fixed bi-monthly deadlines), as agreed, was added to the workflow.
-* 4) Discussion is needed on the "Development branch": Enrico, Luisa and Timo to review the workflow; then to be discussed with Jörg next week.
+1. A new deadline approach (fixed bi-monthly deadlines), as agreed, was added to the workflow.
+1. Discussion is needed on the "Development branch": Enrico, Luisa and Timo to review the workflow; then to be discussed with Jörg next week.
 ### Agenda item 3: Review of the follow-up on previously agreed actions
 * The Github project board “TT-WMD Actions” is available at: https://github.com/wmo-im/wmds/projects/4; TT-WMD members are invited to review the actions and follow up on those under their responsibility.
 ### Agenda item 4: Conclusions and next steps 
