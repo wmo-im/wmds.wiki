@@ -19,9 +19,9 @@ Meeting 5 11 2019 (teleconference #6)
 1. A new deadline approach (fixed bi-monthly deadlines), as agreed, was added to the workflow.
 1. Discussion is needed on the "Development branch": Enrico, Luisa and Timo to review the workflow; then to be discussed with Jörg next week.
 ### Agenda item 3: Review of the follow-up on previously agreed actions
-* The Github project board “TT-WMD Actions” is available at: https://github.com/wmo-im/wmds/projects/4; TT-WMD members are invited to review the actions and follow up on those under their responsibility.
+1. The Github project board “TT-WMD Actions” is available at: https://github.com/wmo-im/wmds/projects/4; TT-WMD members are invited to review the actions and follow up on those under their responsibility.
 ### Agenda item 4: Conclusions and next steps 
-* It was agreed that Github is a good tool but an active approach by TT-WMD Members is needed.
-* Bi-monthly summaries/reminder of the issues should be circulated to the TT Members.
-* The tentative date for the next teleconference is 21 January 2020, 9:00-10:30 hours (CEST).
-* A Doodle poll will be set up for the dates of the next TT-WMD meeting in March/April 2020 (three days Tuesday-Thursday).
+1. It was agreed that Github is a good tool but an active approach by TT-WMD Members is needed.
+1. Bi-monthly summaries/reminder of the issues should be circulated to the TT Members.
+1. The tentative date for the next teleconference is 21 January 2020, 9:00-10:30 hours (CEST).
+1. A Doodle poll will be set up for the dates of the next TT-WMD meeting in March/April 2020 (three days Tuesday-Thursday).
