@@ -13,9 +13,9 @@ Meeting 5 11 2019 (teleconference #6)
 ### Agenda item 2: Issues on Github (https://github.com/wmo-im/wmds/issues)
 1. Closed issues: #111, #112, #124,  #127, and #133
 1. Open issues with deadline:
-* 31.12.2019: #114, #118, #126;
-* 31.01.2020: #113, #134, #135, #136, #137; Discussion/input needed from TT-WMD.
-* 30.11.2020: #142, #143. Input needed from ocean and space weather community.
+   * 31.12.2019: #114, #118, #126;
+   * 31.01.2020: #113, #134, #135, #136, #137; Discussion/input needed from TT-WMD.
+   * 30.11.2020: #142, #143. Input needed from ocean and space weather community.
 1. A new deadline approach (fixed bi-monthly deadlines), as agreed, was added to the workflow.
 1. Discussion is needed on the "Development branch": Enrico, Luisa and Timo to review the workflow; then to be discussed with Jörg next week.
 ### Agenda item 3: Review of the follow-up on previously agreed actions
