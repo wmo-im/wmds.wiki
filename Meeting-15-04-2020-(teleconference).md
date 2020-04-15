@@ -7,8 +7,7 @@
 ## Participants:
 * TT-WMD: Jörg Klausen (JK), Karl Monnik (KM), Tim Oakley (TO), Tony Boston (TB), Denis Stuber (DS), Guillaume Aubert (GA), Tom Kralidis (TK) Øystein Godøy (OG);
 * Secretariat: Enrico Fucile (EF), Igor Zahumensky (IZ), Xiaoxia Chen;
-	 
- 	 	 
+	  	 	 
 ## Summary/Outcomes of the teleconf (chaired by Jörg Klausen, co-Chair TT-WMD)
 ### Agenda item 2: the GitHub process (EF); the GitHub workflow (JK):
 
