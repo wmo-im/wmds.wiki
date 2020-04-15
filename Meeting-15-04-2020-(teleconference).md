@@ -14,6 +14,8 @@
 the GitHub workflow (JK) was discussed and compared with the WMDR codelists process (to be further improved (JK).
 Clear deadlines and owners are critical for making the progress with issues.  
 
-### Agenda item 3: https://github.com/wmo-im/wmds/issues/144 (Adding Licensing Schemes in WMDR) (GA & TK)
+### Agenda item 3: 
+https://github.com/wmo-im/wmds/issues/144 (Adding Licensing Schemes in WMDR) (GA & TK)
 It was agreed that WIS and WIGOS should follow the same licencing schema; 
-### Agenda item 4: 5 May 2020, 14:00-15:15 hours (CEST); 
+### Agenda item 4: 
+Date of a next teleconf: 5 May 2020, 14:00-15:15 hours (CEST); 
