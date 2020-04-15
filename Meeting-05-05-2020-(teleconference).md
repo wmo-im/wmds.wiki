@@ -4,7 +4,7 @@ Teleconference #10
 
 ### 2. https://github.com/wmo-im/wmds/issues/144 (Adding Licensing Schemes in WMDR) (40', Guillaume/Tom/Enrico)
 
-### 3. 
+### 3. Urgent issues to progress for the Fast Track:
 - https://github.com/wmo-im/wmds/issues; 
 - https://github.com/wmo-im/wmds/projects/5
 
