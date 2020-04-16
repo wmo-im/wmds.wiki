@@ -1,11 +1,11 @@
 Teleconference #10
 ## Draft AGENDA:
-### 1. Welcome, adoption of minutes (5', KM)
+### 1. Opening, adoption of the minutes from the last teleconf (5', KM)
 
-### 2. https://github.com/wmo-im/wmds/issues/144 (Adding Licensing Schemes in WMDR) (40', Guillaume/Tom/Enrico)
+### 2. https://github.com/wmo-im/wmds/issues/144 (Adding Licensing Schemes in WMDR) (30', Guillaume/Tom/Enrico)
 
-### 3. Urgent issues to progress for the Fast Track:
-- https://github.com/wmo-im/wmds/issues; 
-- https://github.com/wmo-im/wmds/projects/5
+### 3. Urgent issues for the next Fast Track run (by Mid June) selected from:
+* https://github.com/wmo-im/wmds/issues; 
+* https://github.com/wmo-im/wmds/projects/5
 
-### 4. Date of the teleconf #11 (5', Igor)
+### 4. Date of the teleconf #11
