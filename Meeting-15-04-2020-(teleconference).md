@@ -12,7 +12,7 @@
 ### Agenda item 2: 
 * WMDR codelists process (https://github.com/wmo-im/wmds/projects/5) was explained in details (EF); it was agreed that the explanation for each label should be improved - action for EF;
 * The GitHub workflow diagram developed by JK was discussed and compared with the WMDR codelists process; it should be further improved - action for JK.
-Important features for the both: Clear deadlines and owners are critical for making the progress with issues.  
+* Important features for the both: Clear deadlines and owners are critical for making the progress with issues.  
 
 ### Agenda item 3: 
 https://github.com/wmo-im/wmds/issues/144 (Adding Licensing Schemes in WMDR)
@@ -24,11 +24,10 @@ https://github.com/wmo-im/wmds/issues/144 (Adding Licensing Schemes in WMDR)
 * OG proposed another solution based on https://github.com/ESIPFed/science-on-schema.org/issues/47
 that could be simpler and needs to be studied.
 
-* The team members agreed that it is important to have a common solution for WIS and WIGOS.
-The members need to understand fully how the WIS based solution would be and need more examples; 
-Action: GA to provide some examples.
+* The team agreed that it is important to have a common solution for WIS and WIGOS.
+The members need to understand fully how the WIS based solution would be and need more examples - action for GA.
 
-* The solution proposed by OG should be studied to understand if it can be adapted and incorporated to the WIS and WIGOS standards - Action for TK and GA.
+* The solution proposed by OG should be studied to understand if it can be adapted and incorporated to the WIS and WIGOS standards - action for TK and GA.
 
 * Discussion will continue at the next teleconf to find a way forward based on the additional elements provided.
 
