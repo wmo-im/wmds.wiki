@@ -1,8 +1,8 @@
 ## AGENDA:
-### 1. Welcome, adoption of minutes (5', jkl)
-### 2. Explain the GitHub process, review [GitHub workflow for codelists maintenance](https://github.com/wmo-im/wmds/projects/5) (10-15', ef)
+### 1. Opening, adoption of the minutes from the last teleconf (5', jkl)
+### 2. The GitHub process review [GitHub workflow for codelists maintenance](https://github.com/wmo-im/wmds/projects/5) (15', ef)
 ### 3. https://github.com/wmo-im/wmds/issues/144 (Adding Licensing Schemes in WMDR) (40', Guillaume/Tom/Enrico)
-### 4. Date of the teleconf #10 (5', Igor)
+### 4. Date of the teleconf #10
 
 ## Participants:
 * TT-WMD: Jörg Klausen (JK), Karl Monnik (KM), Tim Oakley (TO), Tony Boston (TB), Denis Stuber (DS), Guillaume Aubert (GA), Tom Kralidis (TK) Øystein Godøy (OG);
