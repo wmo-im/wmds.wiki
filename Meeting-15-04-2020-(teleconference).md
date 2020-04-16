@@ -10,10 +10,8 @@
 	  	 	 
 ## Summary/Outcomes of the teleconf (chaired by Jörg Klausen, co-Chair TT-WMD)
 ### Agenda item 2: 
-### WMDR codelists process (https://github.com/wmo-im/wmds/projects/5) was explained in details (EF); it was agreed that the explanation for each label should be improved; 
-Action for EF;
-the GitHub workflow developed by JK was discussed and compared with the WMDR codelists process; 
-Action for JK:to further improve.
+### WMDR codelists process (https://github.com/wmo-im/wmds/projects/5) was explained in details (EF); it was agreed that the explanation for each label should be improved - action for EF;
+The GitHub workflow diagram developed by JK was discussed and compared with the WMDR codelists process; it should be further improved - action for JK.
 Important features for the both: Clear deadlines and owners are critical for making the progress with issues.  
 
 ### Agenda item 3: 
