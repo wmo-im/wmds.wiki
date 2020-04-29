@@ -9,6 +9,8 @@ Teleconference #10
 1. https://github.com/wmo-im/wmds/issues/153 (discussion can be closed; when to "validation"?
 2. https://github.com/wmo-im/wmds/issues/118
 3. https://github.com/wmo-im/wmds/issues/162 (11-01, GeopositioningMethod: missing GNSS (general)) - new; **urgent?**
+4. https://github.com/wmo-im/wmds/issues/164 (1-01-03 Observed variable - measurand (ocean)) - new; **urgent?**
+5. https://github.com/wmo-im/wmds/issues/165 (1-01-05 Observed variable - measurand (terrestrial)) - new; **urgent?**
 
 * https://github.com/wmo-im/wmds/projects/5
 
