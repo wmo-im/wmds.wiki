@@ -32,7 +32,7 @@ _**https://github.com/wmo-im/wmds/issues/162**_
 - discussed and moved from Submitted to In validation in [WMDR codelists](https://github.com/wmo-im/wmds/projects/5)
 
 _**"[WMDR codelists](https://github.com/wmo-im/wmds/projects/5)"**_
-### 1-02 Units [#159](https://github.com/wmo-im/wmds/issues/159): moved under "Submitted"; it should be kept for the future to be dealt with new team(s);
+* 1-02 Units [#159](https://github.com/wmo-im/wmds/issues/159): moved under "Submitted"; it should be kept for the future to be dealt with new team(s);
 * 2-02 Programs/networks: new additions to GOOS/Argo [#157](https://github.com/wmo-im/wmds/issues/157): JK assigned Anthonin Lizé (explanation of the acronyms is needed); it was moved from Submitted to In progress in [WMDR codelists](https://github.com/wmo-im/wmds/projects/5);
 * Campbell Scientific SHM30 Snow Depth Sensor [#154](https://github.com/wmo-im/wmds/issues/154)>: assigned to TB and moved from Submitted to In progress in [WMDR codelists](https://github.com/wmo-im/wmds/projects/5);
 
