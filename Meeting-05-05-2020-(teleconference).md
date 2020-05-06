@@ -20,10 +20,10 @@ https://github.com/wmo-im/wmds/issues/144 (Adding Licensing Schemes in WMDR):
 JK will work together further with GA and TK on this schema; involvement of WIS experts is needed. 
 
 ### Agenda Item 3. Urgent [issues](https://github.com/wmo-im/wmds/issues)
-* https://github.com/wmo-im/wmds/issues/153
+_**https://github.com/wmo-im/wmds/issues/153**_
 - assigned to KM who will prepare a validation report with a short summary;
 
-* https://github.com/wmo-im/wmds/issues/165 (1-01-05 Observed variable - measurand (terrestrial)):
+* **https://github.com/wmo-im/wmds/issues/165 (1-01-05 Observed variable - measurand (terrestrial)):**
 - JK presented a validation report (covering also issues 123, 163-165),
 - JK will update the Report with the definitions of two new elements,
 - EF will consider the Report in details and inform the Team on his findings (if it needs further improvement),
