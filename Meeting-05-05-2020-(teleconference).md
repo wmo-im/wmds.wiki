@@ -31,12 +31,12 @@ _**https://github.com/wmo-im/wmds/issues/165**_
 _**https://github.com/wmo-im/wmds/issues/162**_
 - discussed and moved from Submitted to In validation in [WMDR codelists](https://github.com/wmo-im/wmds/projects/5)
 
-_**"[WMDR codelists](https://github.com/wmo-im/wmds/projects/5)"**_
+_**[WMDR codelists](https://github.com/wmo-im/wmds/projects/5)**_
 * 1-02 Units [#159](https://github.com/wmo-im/wmds/issues/159): moved under "Submitted"; it should be kept for the future to be dealt with new team(s);
 * 2-02 Programs/networks: new additions to GOOS/Argo [#157](https://github.com/wmo-im/wmds/issues/157): JK assigned Anthonin Lizé (explanation of the acronyms is needed); it was moved from Submitted to In progress in [WMDR codelists](https://github.com/wmo-im/wmds/projects/5);
 * Campbell Scientific SHM30 Snow Depth Sensor [#154](https://github.com/wmo-im/wmds/issues/154)>: assigned to TB and moved from Submitted to In progress in [WMDR codelists](https://github.com/wmo-im/wmds/projects/5);
 
 **not discussed**:
 * https://github.com/wmo-im/wmds/issues/118 
-Item not discussed (to be scheduled for the next telconf): WMDS vs WMDR GitHub (Do we need both? WMDS is for standard and code list, WMDR is for schema; if so, how can issues be moved to the right one, e.g., https://github.com/wmo-im/wmds/issues/144 is not a code list issue, but a schema issue)
+* Item not discussed (to be scheduled for the next telconf): WMDS vs WMDR GitHub (Do we need both? WMDS is for standard and code list, WMDR is for schema; if so, how can issues be moved to the right one, e.g., https://github.com/wmo-im/wmds/issues/144 is not a code list issue, but a schema issue)
 ## Date of the teleconf #11: 19 May 2020 1200-1330 UTC,
