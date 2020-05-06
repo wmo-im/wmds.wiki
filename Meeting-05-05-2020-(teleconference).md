@@ -19,7 +19,7 @@ https://github.com/wmo-im/wmds/issues/144 (Adding Licensing Schemes in WMDR):
 * GA briefed on the progress achieved. TT agreed that the WIS approach should be followed; 
 JK will work together further with GA and TK on this schema; involvement of WIS experts is needed. 
 
-### Agenda Item 3. Urgent [issues]
+### Agenda Item 3. Urgent [issues](https://github.com/wmo-im/wmds/issues)
 * https://github.com/wmo-im/wmds/issues/153
 - assigned to KM who will prepare a validation report with a short summary;
 
