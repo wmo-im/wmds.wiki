@@ -10,13 +10,13 @@
 * TT-WMD: Jörg Klausen (JK), Karl Monnik (KM), Tony Boston (TB), Guillaume Aubert (GA), Tom Kralidis (TK); Charles Fierz (ChF)
 * Secretariat: Enrico Fucile (EF), Igor Zahumensky (IZ), Xiaoxia Chen; Lijuan Ma (LM)
 
-The meeting was chaired by Karl Monnik, co-Chair TT-WMD)
+The meeting was chaired by Karl Monnik, co-Chair TT-WMD
 ### 1. Opening: 
 The draft Agenda and the minutes from the last teleconf (#09; 15.04.2020) were adopted.
 
 ### Agenda Item 2:
 https://github.com/wmo-im/wmds/issues/144 (Adding Licensing Schemes in WMDR):
-GA briefed on the progress achieved. TT agreed that the WIS approach should be followed; 
+* GA briefed on the progress achieved. TT agreed that the WIS approach should be followed; 
 JK will work together further with GA and TK on this schema; involvement of WIS experts is needed. 
 
 ### Agenda Item 3. Urgent [issues]
