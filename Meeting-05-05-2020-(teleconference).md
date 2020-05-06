@@ -23,13 +23,13 @@ JK will work together further with GA and TK on this schema; involvement of WIS 
 _**https://github.com/wmo-im/wmds/issues/153**_
 - assigned to KM who will prepare a validation report with a short summary;
 
-_**https://github.com/wmo-im/wmds/issues/165 (1-01-05 Observed variable - measurand (terrestrial)):**_
+_**https://github.com/wmo-im/wmds/issues/165**_
 - JK presented a validation report (covering also issues 123, 163-165),
 - JK will update the Report with the definitions of two new elements,
 - EF will consider the Report in details and inform the Team on his findings (if it needs further improvement),
 - when the Report is approved, the issue can be moved under Fast Track;
 
-_**https://github.com/wmo-im/wmds/issues/162 (11-01, GeopositioningMethod: missing GNSS (general))**_
+_**https://github.com/wmo-im/wmds/issues/162*_
 - discussed and moved from Submitted to In validation in [WMDR codelists](https://github.com/wmo-im/wmds/projects/5)
 
 * _"[WMDR codelists](https://github.com/wmo-im/wmds/projects/5)":_** 
