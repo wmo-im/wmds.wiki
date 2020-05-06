@@ -29,7 +29,7 @@ _**https://github.com/wmo-im/wmds/issues/165**_
 - EF will consider the Report in details and inform the Team on his findings (if it needs further improvement),
 - when the Report is approved, the issue can be moved under Fast Track;
 
-_**https://github.com/wmo-im/wmds/issues/162*_
+_**https://github.com/wmo-im/wmds/issues/162**_
 - discussed and moved from Submitted to In validation in [WMDR codelists](https://github.com/wmo-im/wmds/projects/5)
 
 * _"[WMDR codelists](https://github.com/wmo-im/wmds/projects/5)":_** 
