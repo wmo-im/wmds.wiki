@@ -23,19 +23,19 @@ JK will work together further with GA and TK on this schema; involvement of WIS 
 _**https://github.com/wmo-im/wmds/issues/153**_
 - assigned to KM who will prepare a validation report with a short summary;
 
-* **https://github.com/wmo-im/wmds/issues/165 (1-01-05 Observed variable - measurand (terrestrial)):**
+_**https://github.com/wmo-im/wmds/issues/165 (1-01-05 Observed variable - measurand (terrestrial)):**_
 - JK presented a validation report (covering also issues 123, 163-165),
 - JK will update the Report with the definitions of two new elements,
 - EF will consider the Report in details and inform the Team on his findings (if it needs further improvement),
 - when the Report is approved, the issue can be moved under Fast Track;
 
-* https://github.com/wmo-im/wmds/issues/162 (11-01, GeopositioningMethod: missing GNSS (general))
+_**https://github.com/wmo-im/wmds/issues/162 (11-01, GeopositioningMethod: missing GNSS (general))**_
 - discussed and moved from Submitted to In validation in [WMDR codelists](https://github.com/wmo-im/wmds/projects/5)
 
-* "[WMDR codelists](https://github.com/wmo-im/wmds/projects/5)": 
-- 1-02 Units [#159](https://github.com/wmo-im/wmds/issues/159): moved under "Submitted"; it should be kept for the future to be dealt with new team(s);
-- 2-02 Programs/networks: new additions to GOOS/Argo [#157](https://github.com/wmo-im/wmds/issues/157): JK assigned Anthonin Lizé (explanation of the acronyms is needed); it was moved from Submitted to In progress in [WMDR codelists](https://github.com/wmo-im/wmds/projects/5);
-- Campbell Scientific SHM30 Snow Depth Sensor [#154](https://github.com/wmo-im/wmds/issues/154)>: assigned to TB and moved from Submitted to In progress in [WMDR codelists](https://github.com/wmo-im/wmds/projects/5);
+* _"[WMDR codelists](https://github.com/wmo-im/wmds/projects/5)":_** 
+### 1-02 Units [#159](https://github.com/wmo-im/wmds/issues/159): moved under "Submitted"; it should be kept for the future to be dealt with new team(s);
+* 2-02 Programs/networks: new additions to GOOS/Argo [#157](https://github.com/wmo-im/wmds/issues/157): JK assigned Anthonin Lizé (explanation of the acronyms is needed); it was moved from Submitted to In progress in [WMDR codelists](https://github.com/wmo-im/wmds/projects/5);
+* Campbell Scientific SHM30 Snow Depth Sensor [#154](https://github.com/wmo-im/wmds/issues/154)>: assigned to TB and moved from Submitted to In progress in [WMDR codelists](https://github.com/wmo-im/wmds/projects/5);
 
 **not discussed**:
 * https://github.com/wmo-im/wmds/issues/118 
