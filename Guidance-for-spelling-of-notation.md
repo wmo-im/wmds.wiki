@@ -13,10 +13,10 @@ Notes:
 1. "Upper/lower-case spelling that is in common use or a community term is preserved" is important where common usage is contrary to the other rules, as with CryoNet.
 
 Examples:
-GAW (not gaw), an accronym
-GAWcontributing (not gawContributing), an accronym concatenated with a word
-GAWABOS (not GAWabos), both are accronyms
-GCWCryoNet, GCW is an accronym, CryoNet a community term
-ARGORussia (not argoRussia)
-ARGOMEXCOUS (not argoMexCoUS), concatenation of accronyms
-TAOPirata (not taoPirata), accronym concatenated with geographical name
+* GAW (not gaw), an accronym
+* GAWcontributing (not gawContributing), an accronym concatenated with a word
+* GAWABOS (not GAWabos), both are accronyms
+* GCWCryoNet, GCW is an accronym, CryoNet a community term
+* ARGORussia (not argoRussia)
+* ARGOMEXCOUS (not argoMexCoUS), concatenation of accronyms
+* TAOPirata (not taoPirata), accronym concatenated with geographical name
