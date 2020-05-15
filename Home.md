@@ -12,6 +12,7 @@ Here you can find information about:
 * [Troubleshooting: what to do if something does not work](https://github.com/wmo-im/wmds/wiki/Troubleshooting:-what-to-do-if-something-does-not-work)
 * [Workflow](https://github.com/wmo-im/wmds/wiki/Workflow)
 * [TTL generation, publication and continuous integration](https://github.com/wmo-im/wmds/wiki/continous-integration-and-deployment)
+* [Guidance for spelling of notation](https://github.com/wmo-im/wmds/wiki/Guidance-for-spelling-of-notation)
 * [Useful links](https://github.com/wmo-im/wmds/wiki/Useful-links)
 
 
