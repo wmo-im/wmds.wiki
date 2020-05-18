@@ -1,5 +1,5 @@
 ## Teleconference #11
-## AGENDA:
+## AGENDA
 ### 1. Opening, adoption of the minutes from teleconf #11
 ### 2. Information
 [Guidance for spelling of notation](https://github.com/wmo-im/wmds/issues/118) turned into a [wiki page](https://github.com/wmo-im/wmds/wiki/Guidance-for-spelling-of-notation)
@@ -11,6 +11,4 @@ Need to clean up and organize the wiki, some outdated pages, need critical revie
 ### 5. Date of the teleconf #12
 Suggestion: 2 June 2020 12:00-13:30 UTC
 
-____
-**not discussed**:  
-* Item not discussed (to be scheduled for the next telconf): WMDS vs WMDR GitHub ()
+## MINUTES
