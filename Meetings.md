@@ -1,3 +1,4 @@
+* [2020-05-19-ET-WMD-Teleconference #12](https://github.com/wmo-im/wmds/wiki/2020-05-19-ET-WMD-Teleconference-%2311)
 * [Teleconference 05/05/20](https://github.com/wmo-im/wmds/wiki/Meeting-05-05-2020-(teleconference))
 * [Teleconference 15/04/20](https://github.com/wmo-im/wmds/wiki/Meeting-15-04-2020-(teleconference))
 * [Teleconference 30/01/20](https://github.com/wmo-im/wmds/wiki/Meeting-30-01-2020-(teleconference))
