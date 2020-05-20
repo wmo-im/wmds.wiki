@@ -23,12 +23,12 @@ The draft Agenda and the minutes from the last teleconf (#10; 5.5.2020) were ado
 
 ### 3. Review status of open issues for fast-track 
 Reports on status, blocking issues, next steps regarding [WMDR codelists](https://github.com/wmo-im/wmds/projects/5) were presented with the following outcomes:
-* https://github.com/wmo-im/wmds/issues/155
+_**https://github.com/wmo-im/wmds/issues/155**_
 - moved this from Submitted to In validation in WMDR codelists
 - validation report submitted, to be reviewed and approved as requested
-* https://github.com/wmo-im/wmds/issues/146
+_**https://github.com/wmo-im/wmds/issues/146**_
 - no one is assigned; no progress yet
-* https://github.com/wmo-im/wmds/issues/143
+_**https://github.com/wmo-im/wmds/issues/143**_
 -
 
 
