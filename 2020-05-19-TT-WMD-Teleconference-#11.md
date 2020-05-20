@@ -63,7 +63,7 @@ _**https://github.com/wmo-im/wmds/issues/118**_
 - see 2. Information above 
 - moved from In progress to Obsolete or dealt with elsewhere in WMDR codelists; closed
 
-_**https://github.com/wmo-im/wmds/issues/154**_
+_**https://github.com/wmo-im/wmds/issues/154**_ adressed in:
 _**https://github.com/wmo-im/wmds/issues/155**_
 - validation report submitted; to be approved by requested
 - closed and moved from In progress to Obsolete or dealt with elsewhere in WMDR codelists
