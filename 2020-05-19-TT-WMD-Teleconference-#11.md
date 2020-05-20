@@ -25,7 +25,7 @@ The draft Agenda and the minutes from the last teleconf (#10; 5.5.2020) were ado
 Reports on status, blocking issues, next steps regarding [WMDR codelists](https://github.com/wmo-im/wmds/projects/5) were presented with the following outcomes: 
 
 _**https://github.com/wmo-im/wmds/issues/155**_
-- moved from Submitted to In validation in WMDR codelists
+- moved from Submitted to In validation in WMDR codelists and closed
 - validation report submitted, to be reviewed and approved as requested 
 
 _**https://github.com/wmo-im/wmds/issues/146**_
@@ -54,28 +54,35 @@ _**https://github.com/wmo-im/wmds/issues/144**_
 _**https://github.com/wmo-im/wmds/issues/161**_
 - closely related to https://github.com/wmo-im/wmds/issues/157
 - validation report provided 
-- moved from In progress to Obsolete or dealt with elsewhere in WMDR codelists
+- moved from In progress to Obsolete or dealt with elsewhere in WMDR codelists; closed
 
 _**https://github.com/wmo-im/wmds/issues/157**_
-- validation report finalize (with minor details) and approved by requested 
+- validation report finalize (with minor details) and approved by requested; closed
 
 _**https://github.com/wmo-im/wmds/issues/118**_
 - see 2. Information above 
-- moved from In progress to Obsolete or dealt with elsewhere in WMDR codelists
+- moved from In progress to Obsolete or dealt with elsewhere in WMDR codelists; closed
 
 _**https://github.com/wmo-im/wmds/issues/154**_
 _**https://github.com/wmo-im/wmds/issues/155**_
 - validation report submitted; to be approved by requested
 - closed and moved from In progress to Obsolete or dealt with elsewhere in WMDR codelists
 
-_**https://github.com/wmo-im/wmds/issues/153**_ 
-- validation report submitted; to be finalized
+_**https://github.com/wmo-im/wmds/issues/153**_
+- validation report submitted; to be finalized and approved
 - to be moved under the schemas repository: _**https://github.com/wmo-im/wmdr/issues/31**_
 
+_**https://github.com/wmo-im/wmds/issues/162**_ 
+- validation report submitted; to be finalized and approved
+- to be moved under the schemas repository: _**https://github.com/wmo-im/wmdr/issues/32**_
+
+https://github.com/wmo-im/wmds/issues/126
+- validation report submitted; to be approved
 
 ### 4. WMDS vs WMDR GitHub and clean-up of wiki
-Do we need both GitHub repos? WMDS is for standard and code list, WMDR is for schema; if so, how can issues be moved to the right one, e.g., https://github.com/wmo-im/wmds/issues/144 is not a code list issue, but a schema issue.
-Need to clean up and organize the wiki, some outdated pages, need critical review of page content to see if up-to-date and correct. Any volunteers?
+- WMDS is for standard and code list, WMDR is for schema; do we need both? if so, issues should be moved to the right one, e.g., https://github.com/wmo-im/wmds/issues/144 is not a code list issue, but a schema issue.
+- they need to be reviewed and cleaned up; the wiki pages too.
+- Denis agreed to identify problematic pages 
 
 ### 5. Date of the teleconf #12
 Suggestion: 2 June 2020 12:00-13:30 UTC through Microsoft Teams
