@@ -10,4 +10,4 @@ The WMO Integrated Global Observing System (WIGOS) metadata should describe the 
 The Standard is implemented in OSCAR/Surface, which is the WMO official authoritative repository of metadata on surface-based meteorological, climatological, hydrological and other related environmental observations that are required for
 international exchange.
 
-The Inter-Commission Coordination Group on WIGOS (ICG-WIGOS) Task Team on WIGOS Metadata (TT-WMD) is responsible for the development of the [WMDS document](http://www.wmo.int/pages/prog/sat/meetings/documents/IPET-SUP-1_INF_05-02_WIGOS-Metadata-Standard-V0.2.pdf).
+The further development of WMDS (WMO-No. 1192) is under responsibility of the Standing Committee on Measurements, Instrumentation and Traceability (SC-MINT) of the Infrastructure Commission.
