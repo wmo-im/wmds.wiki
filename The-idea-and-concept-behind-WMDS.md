@@ -11,3 +11,5 @@ The Standard is implemented in OSCAR/Surface, which is the WMO official authorit
 international exchange.
 
 The further development of the WIGOS Metadata Standard ([WMO-No. 1192](https://library.wmo.int/index.php?lvl=notice_display&id=19925)) is under responsibility of the Standing Committee on Measurements, Instrumentation and Traceability (SC-MINT) of the Infrastructure Commission.
+
+More information: https://community.wmo.int/activity-areas/wigos
