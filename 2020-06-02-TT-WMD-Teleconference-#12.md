@@ -16,7 +16,7 @@ The draft Agenda and the minutes from the last teleconf (#11; 19.5.2020) were ad
 ### 2. Stewardship Maturity Matrix for Climate Data (William Wright, Christina Leif, Denis Stuber)
 * How it relates to WIGOS metadata ([Reference](https://climatedata-catalogue.wmo.int/documentation))
 * The presentation on [Towards best practice in managing datasets for climate monitoring](https://wmoomm.sharepoint.com/:p:/s/wmocpdb/EZrmPEyOVyxBreNssswfH8gBG8ZPFX5hoEA75GVIib_8QQ?e=EmNuxq) delivered by WW. 
-* The importance and need for further collaboration with climate community was underlined; Denis will be the "focal" point /climate representative in the Team. 
+* The importance of, and the need for further collaboration with climate community was underlined; Denis will be the "focal" point /climate representative in the Team. 
 
 ### 3. Review status of open issues for fast-track 
 * Reports on status, blocking issues, next steps regarding [WMDR codelists](https://github.com/wmo-im/wmds/projects/5)
@@ -30,7 +30,7 @@ The team briefly reviewed the issues:
 * IZ will contact Enrico to check what everything must be done for a successful & complete submission for Fast Track & the deadline.
 
 ### 4. Review of the WMDS element 7-14 "Schedule of International Exchange"
-* Luis introduced a new issue [Suggestion to review the WMDS element 7-14 "Schedule of International Exchange"](https://github.com/wmo-im/wmds/issues/172) that was moved under [WMDR codelist](https://github.com/wmo-im/wmds/projects/5)
+* LN introduced a new issue [Suggestion to review the WMDS element 7-14 "Schedule of International Exchange"](https://github.com/wmo-im/wmds/issues/172) that was moved under [WMDR codelist](https://github.com/wmo-im/wmds/projects/5)
   
 ### 5. Status of wiki pages (Denis Stuber)
 * The review of the wiki pages will continue, as some are outdated, some can be combined, updated, etc. 
