@@ -1,4 +1,4 @@
-Teleconference #12
+## Teleconference #12
 ## Agenda
 ### 1. Opening, adoption of the minutes from teleconf #11
 ### 2. Stewardship Maturity Matrix for Climate Data (Christina Leif, Denis Stuber)
@@ -9,7 +9,6 @@ Reports on status, blocking issues, next steps regarding [WMDR codelists](https:
 Need to clean up and organize the wiki, some outdated pages, need critical review of page content to see if up-to-date and correct. Any volunteers?
 ### 5. Date of the teleconf #13
 Suggestion: ... 12:00-13:30 UTC
-
 ## Participants
 * TT-WMD: TT-WMD: Jörg Klausen (JK), Karl Monnik (KM), Tony Boston (TB), Denis Stuber (DS), Charles Fierz (ChF), Tim Oakley (TO), William Wright (WW), Christina Lief (ChL), 
 * Secretariat: Igor Zahumensky (IZ), Luis Nunes (LN) Xiaoxia Chen; Lijuan Ma (LM); Champika Gallage (ChG)
