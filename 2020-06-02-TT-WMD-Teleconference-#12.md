@@ -29,7 +29,8 @@ Reports on status, blocking issues, next steps regarding [WMDR codelists](https:
 ### 4. Status of wiki pages (Denis Stuber)
 Need to clean up and organize the wiki, some outdated pages, need critical review of page content to see if up-to-date and correct. Any volunteers?
 
-### 5. Luis introduced a new issue [Suggestion to review the WMDS element 7-14 "Schedule of International Exchange"](https://github.com/wmo-im/wmds/issues/172) that was moved under [WMDR codelist](https://github.com/wmo-im/wmds/projects/5)
+### 5. Review of the WMDS element 7-14 "Schedule of International Exchange"
+Luis introduced a new issue [Suggestion to review the WMDS element 7-14 "Schedule of International Exchange"](https://github.com/wmo-im/wmds/issues/172) that was moved under [WMDR codelist](https://github.com/wmo-im/wmds/projects/5)
   
  
 
