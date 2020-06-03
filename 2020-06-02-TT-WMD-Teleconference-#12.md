@@ -20,7 +20,7 @@ The meeting was chaired by Karl Monnik (KM), co-Chair TT-WMD
 The draft Agenda and the minutes from the last teleconf (#11; 19.5.2020) were adopted.
 
 ### 2. Stewardship Maturity Matrix for Climate Data (William Wright, Christina Leif, Denis Stuber)
-
+William Wright delivered presentation on Towards best practice in managing datasets for climate monitoring[Towards best practice in managing datasets for climate monitoring](https://wmoomm.sharepoint.com/:p:/s/wmocpdb/EZrmPEyOVyxBreNssswfH8gBG8ZPFX5hoEA75GVIib_8QQ?e=EmNuxq)
 
 … and how it relates to WIGOS metadata [Link](https://climatedata-catalogue.wmo.int/documentation) 
 
