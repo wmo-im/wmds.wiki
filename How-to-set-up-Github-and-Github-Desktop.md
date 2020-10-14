@@ -1,6 +1,6 @@
 ## Access to the GitHub repository
 
-The URL for the GitHub repository of the TT-WMD is: https://github.com/wmo-im/wmds.
+The URL for the GitHub repository of the TT-WIGOSMD is: https://github.com/wmo-im/wmds.
 
 That is what you see when you enter the repository (no matter if you are logged-in in Github or not):
 
