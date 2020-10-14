@@ -1,3 +1,5 @@
+**this page is out of date, do not use as a reference**
+
 ![Workflow](https://github.com/wmo-im/docs/blob/master/workflow.png)
 
 The diagram above explains how your planned improvements on the WMDS Code tables find their way to the Codes registry.
