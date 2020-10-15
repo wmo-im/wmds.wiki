@@ -1,13 +1,8 @@
 Changes to [WMDR code tables](https://codes.wmo.int/wmdr) need to be approved. GitHub issues are used to develop change requests and pass through several steps as described [here](). 
 
-Each issue must contain a single comment with the title 
+Each issue must contain a single comment with the headings **Proposal** and **Reason**.
 
-**Proposal**
-
-...
-
-
-A proposal can be discussed in the comments section. The last entry under each issue should be a "Validation Report", using the following template (copy/paste into the issue):
+A proposal can then be discussed in the comments section. Reviewers can also be invited by mentioning their github name. The last entry under each issue should be a "Validation Report", using the following template (copy/paste into the issue):
 
 **Validation Report**
 
