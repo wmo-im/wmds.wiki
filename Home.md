@@ -1,7 +1,5 @@
 Welcome to the WMDS wiki!
 
-Download the short summary **cheat sheet in pdf** [here](https://github.com/wmo-im/docs/blob/master/Cheatsheet-wmds.pdf) or see the corresponding Wiki entry [here](https://github.com/wmo-im/wmds/wiki/Cheatsheet).
-
 Here you can find information about:
 * [The idea and concept behind WMDS.](https://github.com/wmo-im/wmds/wiki/The-idea-and-concept-behind-WMDS)
 * [The principles of Github and versioning.](https://github.com/wmo-im/wmds/wiki/The-principles-of-Github-and-versioning)
