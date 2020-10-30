@@ -15,10 +15,3 @@ The name of the branch should be issue-\<number of issue\>. State in the issue t
 
 **Important:** Check the encoding of the CSV before you commit it. We only work with CSV in UTF-8.
 
-5. After the deadline (for issues with the label "discussion required") or immediately after its implementation on a feature branch (for technical changes/typos) the co-chairs with delegation to Nina and to the Secretariat/WIGOS-PO close the issues and merge the respective feature branch to the development branch.
-
-**Generally:** Each issue is addressed individually and finally merged into the master. We can group the issues using labels.
-
-**For an illustration and explanation how the workflow in this Github works, read [here](https://github.com/wmo-im/wmds/wiki/Workflow).**
-
-![How changes are handled in Github](https://github.com/wmo-im/docs/blob/master/fig3-github-issues-overview.png)
