@@ -2,7 +2,7 @@ Welcome to the WMDS wiki! This is the main workspace for the WMO Task Team on WI
 
 Here you can find information about:
 * [The idea and concept behind WMDS.](https://github.com/wmo-im/wmds/wiki/The-idea-and-concept-behind-WMDS)
-* [The principles of Github and versioning.](https://github.com/wmo-im/wmds/wiki/The-principles-of-Github-and-versioning)
+* [Github and versioning.](https://github.com/wmo-im/wmds/wiki/The-principles-of-Github-and-versioning)
 * [How to set up Github and Github Desktop.](https://github.com/wmo-im/wmds/wiki/How-to-set-up-Github-and-Github-Desktop)
 * [Finding your way around Github: What is where (branches and issues).](https://github.com/wmo-im/wmds/wiki/Finding-your-way-around-Github)
 * [How to address problems and suggest changes to the Codetables.](https://github.com/wmo-im/wmds/wiki/How-to-address-problems-and-suggest-changes-to-the-Codetables)
