@@ -1,3 +1,5 @@
+**NOTE:** This page is out of date and needs revision.
+
 # Preface
 
 * **Attention: We only work with CSV in UTF-8!**
