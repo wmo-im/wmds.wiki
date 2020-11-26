@@ -1,0 +1,1 @@
+The idea of Github is to keep track of code/documents while working on them. One can compare different versions of files and make the changes visible. This also enables several people to work on files in parallel.
