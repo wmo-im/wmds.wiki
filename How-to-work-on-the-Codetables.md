@@ -2,7 +2,7 @@
 
 * **Attention: We only work with CSV in UTF-8!**
 
-* **For an illustration and explanation how the workflow in this Github works, read [here](https://github.com/wmo-im/wmds/wiki/Workflow).**
+* **For an illustration and explanation how the workflow in this Github works, read [here](https://github.com/wmo-im/wmo-im.github.io/wiki).**
 
 * **Try to stick to the [following rules](https://github.com/wmo-im/wmds/wiki/Rules-for-Codetables) when altering or creating a new table.**
 
