@@ -1,4 +1,4 @@
-Welcome to the WMDS wiki! This is the main workspace for the WMO Task Team on WIGOS metadata (TT-WIGOSMD). 
+Welcome to the WMDS wiki! This is the main workspace for the WMO Task Team on WIGOS metadata (TT-WIGOSMD) with the list of members. 
 
 The Terms of Reference (ToRs) can be found [here](TT-WIGOSMD-Terms-of-Reference).
 
