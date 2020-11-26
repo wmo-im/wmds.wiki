@@ -12,6 +12,6 @@ The main components in GitHub are the issues, projects and the branches:
 
 * Issues list the tasks or topics of concern, i.e. ‘add new entries in table 3-08’. They describe the problem which needs to be solved. 
 
-* Branches are copies of the so-called master branch where modifications to the tables can be made to address an issue. TT-WIGOSMD primarily works on the [English version of the tables](https://github.com/wmo-im/wmds/tree/master/tables_en). The folder _tables_ contains the multilingual version that is updated by the WMO Secretariat. We basically work in the folder _table\_en_.
+* Branches are copies of the so-called master branch where modifications to the tables can be made to address an issue. TT-WIGOSMD primarily works on the English version of the tables [_tables_en_](https://github.com/wmo-im/wmds/tree/master/tables_en). The multilingual version under [_tables_](https://github.com/wmo-im/wmds/tree/master/tables_en) is updated by the WMO Secretariat once changes are approved. 
 
 ![Orientation in Github](https://github.com/wmo-im/docs/blob/master/fig2-github-orientation.png)
