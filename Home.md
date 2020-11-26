@@ -1,8 +1,8 @@
-Welcome to the WMDS wiki! This is the main workspace for the WMO Task Team on WIGOS metadata (TT-WIGOSMD) with the list of members. 
+Welcome to the WMDS wiki! This is the main workspace for the WMO Task Team on WIGOS metadata (TT-WIGOSMD). 
 
 The Terms of Reference (ToRs) can be found [here](TT-WIGOSMD-Terms-of-Reference).
 
-WMO maintains the normative [TT-WIGOSMD homepage](https://community.wmo.int/governance/commission-membership/commission-observation-infrastructures-and-information-systems-infcom/commission-infrastructure-national-representatives/infcom-management-group/standing-committee-information-management-and-technology-sc-imt/expert-6).
+WMO maintains the normative [TT-WIGOSMD homepage](https://community.wmo.int/governance/commission-membership/commission-observation-infrastructures-and-information-systems-infcom/commission-infrastructure-national-representatives/infcom-management-group/standing-committee-information-management-and-technology-sc-imt/expert-6) with the list of members.
 
 Here you can find information about:
 * [The idea and concept behind WMDS.](https://github.com/wmo-im/wmds/wiki/The-idea-and-concept-behind-WMDS)
