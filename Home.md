@@ -3,7 +3,7 @@ Welcome to the WMDS wiki! This is the main workspace for the WMO Task Team on WI
 Here you can find information about:
 * [The idea and concept behind WMDS.](https://github.com/wmo-im/wmds/wiki/The-idea-and-concept-behind-WMDS)
 * [Github and versioning.](https://github.com/wmo-im/wmds/wiki/Github-and-versioning)
-* [How to address problems and suggest changes to the Codetables.](https://github.com/wmo-im/wmds/wiki/How-to-address-problems-and-suggest-changes-to-the-Codetables)
+* [Changing Codetables.](https://github.com/wmo-im/wmds/wiki/Changing-Codetables)
 * [Workflow](https://github.com/wmo-im/wmds/wiki/Workflow)
 * [Guidance for spelling of notation](https://github.com/wmo-im/wmds/wiki/Guidance-for-spelling-of-notation)
 * [Useful links](https://github.com/wmo-im/wmds/wiki/Useful-links)
