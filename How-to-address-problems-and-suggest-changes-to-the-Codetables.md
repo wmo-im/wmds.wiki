@@ -8,8 +8,10 @@
 
 3. Add one or more appropriate label(s). 
  
-3. Once a solution is determined, a member of the TT-WIGOSMD or the WMO Secretariat will create a branch to implement the solution and add the URL to this branch in the original issue request box. Branches should be named 'Issue-#', where # is the issue number. Make the changes on the branch and commit them with a comment summarising what you did. You can find a detailed instruction how to change a table [here](https://github.com/wmo-im/wmds/wiki/How-to-work-on-the-Codetables). Copy the commit number into the issue completed with a short explanation.
+3. Once a solution is determined, a member of the TT-WIGOSMD or the WMO Secretariat will create a branch to implement the solution and add the URL to this branch in the original issue request box. Branches should be named 'Issue-#', where # is the issue number. Make the changes on the branch and commit them with a comment summarising what you did. Copy the commit number into the issue completed with a short explanation.
 
 **Important:** Check the encoding of the CSV before you commit it. We only work with CSV in UTF-8.
 
-For more details on branch management and repository workflow, see [wmo-im guidance](https://github.com/wmo-im/wmo-im.github.io/wiki/Repository-Workflow-Guidance). 
+For more details on branch management and repository workflow, see [wmo-im guidance](https://github.com/wmo-im/wmo-im.github.io/wiki/Repository-Workflow-Guidance).  
+
+(Outdated, needs revision) You can find detailed instructions how to change a table [here](https://github.com/wmo-im/wmds/wiki/How-to-work-on-the-Codetables).
