@@ -1,3 +1,4 @@
+* [2020-12-17-TT-WIGOSMD-3](https://github.com/wmo-im/wmds/wiki/2020-12-17-TT-WIGOSMD-3)
 * [2020-11-26-TT-WIGOSMD-2](https://github.com/wmo-im/wmds/wiki/2020-11-26-TT-WIGOSMD-2)
 * [2020-10-29 TT-WIGOSMD-1](https://github.com/wmo-im/wmds/wiki/TT-WIGOSMD-1-2020-10-29)
 * [2020-06-02 TT-WMD Teleconference #12](https://github.com/wmo-im/wmds/wiki/2020-06-02-TT-WMD-Teleconference-%2312)
