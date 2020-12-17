@@ -8,7 +8,7 @@ Here you can find information about:
 * [Workflow](https://github.com/wmo-im/wmds/wiki/Workflow)
 * [Guidance for spelling of notation](https://github.com/wmo-im/wmds/wiki/Guidance-for-spelling-of-notation)
 * [Useful links](https://github.com/wmo-im/wmds/wiki/Useful-links)
-* Work of the ad-hoc Working Group on Atmospheric Composition Vocabulary [WG-ACV](https://github.com/wmo-im/wmds/wiki/wg-acv)
+* Ad-hoc Working Group on Atmospheric Composition Vocabulary [WG-ACV](https://github.com/wmo-im/wmds/wiki/wg-acv)
 
 ### Additional information ###
 * Outdated, needs revision: [How to work on the Codetables (changes, comparison between versions, etc.).](https://github.com/wmo-im/wmds/wiki/How-to-work-on-the-Codetables)
