@@ -6,9 +6,11 @@ Volunteers for WG-ACV:
 * Richard Eckman
 * Franziska Stürzl
 * Markus Fiebig
+* Lara Ferrighi
 * Sebastien Villaume (@sebvi)
 * Dagmar Kubistin
-*
+* Charles Brock
+* Rebecca Hornbrook
 
 
 ---
