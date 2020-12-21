@@ -2,11 +2,11 @@ Ad-hoc Working Group on Atmospheric Composition Vocabulary (WG-ACV)
 
 ---
 Volunteers for WG-ACV:
-* Gao Chen
+* Gao Chen (@gaochen-larc)
 * Richard Eckman
 * Franziska Stürzl
 * Markus Fiebig
-* Sebastien Villaume
+* Sebastien Villaume (@sebvi)
 * Dagmar Kubistin
 *
 
