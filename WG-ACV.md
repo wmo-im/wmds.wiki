@@ -4,16 +4,15 @@ Ad-hoc Working Group on Atmospheric Composition Vocabulary (WG-ACV)
 Volunteers for WG-ACV:
 * Gao Chen (@gaochen-larc)
 * Richard Eckman
-* Franziska Stürzl
-* Markus Fiebig
-* Lara Ferrighi
+* Franziska Stürzl (@fstuerzl)
+* Markus Fiebig (@markusfiebig)
+* Lara Ferrighi (@ferrighi)
 * Sebastien Villaume (@sebvi)
 * Dagmar Kubistin
 * Charles Brock
 * Rebecca Hornbrook
-
-
 ---
+
 **Meeting, 16.12.2020**
 
 Participants: Markus Fiebig, Jörg Klausen, Franziska Stürzl
