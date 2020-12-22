@@ -1,19 +1,23 @@
-Ad-hoc Working Group on Atmospheric Composition Vocabulary (WG-ACV)
+# Ad-hoc Working Group on Atmospheric Composition Vocabulary (WG-ACV)
 
 ---
-Volunteers for WG-ACV:
+The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS vocabulary for atmospheric composition and make it interoperable with other vocabularies. Related issues can be found here: [Project on GitHub](https://github.com/wmo-im/wmds/projects/7)
+
+Volunteers (?):
 * Gao Chen (@gaochen-larc)
 * Richard Eckman
 * Franziska Stürzl (@fstuerzl)
 * Markus Fiebig (@markusfiebig)
 * Lara Ferrighi (@ferrighi)
 * Sebastien Villaume (@sebvi)
-* Dagmar Kubistin
+* Dagmar Kubistin 
 * Charles Brock
 * Rebecca Hornbrook
+*
 ---
+## Notes
 
-**Meeting, 16.12.2020**
+### **Meeting, 16.12.2020**
 
 Participants: Markus Fiebig, Jörg Klausen, Franziska Stürzl
 
@@ -49,3 +53,6 @@ Action:
 
 [A posteriori considerations]
 Side effects: The search filter of OSCAR/Surface does not include the possibility to select observations/stations based on any particular size-cutoff or reference conditions. Thus, if these are removed from the variable name, any search on the (new) variables would return a mix of specific observations. A challenge is how OSCAR/Surface can convey information on these details to the user even in a station report. An observation is defined in the WMDS as a combination of observing facility + observed variable + geometry of observation. This is also how they are implemented in the application. Details like size-cutoff and reference conditions would be defined on the level of deployment, but these details are not presently shown in the sub-headings. A user-friendly solution for this needs to be found in the application (and related CRs be prioritized …).
+
+### **TT-WIGOSMD Meeting, 26.11.2020**
+Introduction
