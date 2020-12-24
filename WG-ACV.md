@@ -48,7 +48,7 @@ Proposal: Separate modifiers from variable names (see issue #173). Review elemen
 ![WMDR Schema, Process and Deployment](http://schemas.wmo.int/wmdr/1.0/html/EARoot/EA1/EA1/EA12.png)
 
 Action:
--	Review issues #111, #112. Postpoone to FT-2021-2
+-	Review issues #111, #112. Postpone to FT-2021-2
 -	Create new issue for additional elements to describe reference conditions. Determine if these should be code lists or ‘free text’. For example for referenceTemperature, a code table could include elements ambient, heated, 20°C, 25°C, 0°C.
 
 [A posteriori considerations]
