@@ -40,4 +40,4 @@ MS Teams
 ## Actions
 
 ## Next meeting
-* 
+* Jan 28 13-14:30 UTC
