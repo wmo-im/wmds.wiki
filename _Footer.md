@@ -1,0 +1,1 @@
+\[TT-WIGOSMD Official WMO Page\](https://community.wmo.int/governance/commission-membership/commission-observation-infrastructures-and-information-systems-infcom/commission-infrastructure-officers/infcom-management-group/standing-committee-information-management-and-technology-sc-imt/expert-team-metadata)
