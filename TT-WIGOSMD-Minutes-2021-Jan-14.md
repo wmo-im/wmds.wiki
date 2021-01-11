@@ -13,11 +13,11 @@ MS Teams
 
 | Name | Present |
 | -------------- |
-| Dr Jörg Klausen (lead TT-WIGOSMD, vice-chair ET-Metadata)||
-|Tom Kralidis (chair ET-Metadata)||
-|Dr Gao Chen (USA)||
-|Mr Rainer Maerz (Germany)||
-|Ms Ying Want (China)||
+| Dr Jörg Klausen (lead TT-WIGOSMD, vice-chair ET-Metadata) | |
+|Tom Kralidis (chair ET-Metadata) | |
+|Dr Gao Chen (USA) | |
+|Mr Rainer Maerz (Germany) | |
+|Ms Ying Want (China) | |
 
 **WMO Secretariats**
 
