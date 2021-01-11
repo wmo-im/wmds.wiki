@@ -13,7 +13,7 @@ Volunteers (?):
 * Dagmar Kubistin 
 * Charles Brock
 * Rebecca Hornbrook
-*
+* John Nowak
 ---
 ## Notes
 
