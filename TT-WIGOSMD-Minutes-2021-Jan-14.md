@@ -3,8 +3,7 @@
 
 ## Agenda (draft)
 1. Approval of minutes
-1. Review issues targeted for FT-2021-1 
-1. Status of issues of other issues
+1. Review issues targeted for FT-2021-1: https://github.com/wmo-im/wmds/milestone/3 
 1. Update from WG-ACV
 1. AoB
 
