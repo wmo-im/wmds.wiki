@@ -1,6 +1,6 @@
 \## Date/Time
 
-\[Thursday 14 Jan 2021 12 UTC\](https://www.timeanddate.com/worldclock/meetingdetails.html)
+\[Thursday 14 Jan 2021 12 UTC\](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2021&month=1&day=14&hour=12&min=0&sec=0&p1=263&p2=87&p3=33)
 
 \## Agenda (draft)
 
