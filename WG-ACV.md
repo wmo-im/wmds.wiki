@@ -32,7 +32,7 @@ The variable “\Atmosphere\Aerosol\Composition\Inorganic anions\Chloride (Cl-),
 
 Constituant + Size range + reference conditions (humidity, temperature, pressure)
 
-The code list for observed variables should be reduced to contain only the constituants. Size range and reference conditions are stored separately. The proposed approach in the issues (#111, #112) needs to be reviewed. 
+The code list for observed variables should be reduced to contain only the constituants. Size range and reference conditions are stored separately. The proposed approach in the issues ([#111](https://github.com/wmo-im/wmds/issues/111), [#112](https://github.com/wmo-im/wmds/issues/112)) needs to be reviewed. 
 Idea: Create a new code table for size ranges, information on humidity, temperature and pressure should be expressed numerically without a code table. 
 
 **Approach for aerosol variables in the Atmospheric Composition Variable Standard Name Recommendations**
@@ -72,7 +72,7 @@ RHa | Relative humidity at ambient conditions
 RHsp | Sampling system relative humidity at specified level
 None| Not applicable to variable
 
-This is similar to the distiction between “ambient” and “heated” in the proposed table for the sampling procedure (#111). It is preferred to be able to give a numeric value specifying the relative humidity.
+This is similar to the distiction between “ambient” and “heated” in the proposed table for the sampling procedure ([#111](https://github.com/wmo-im/wmds/issues/111)). It is preferred to be able to give a numeric value specifying the relative humidity.
 
 * Sizing technique (Table 4.3.2)
 
