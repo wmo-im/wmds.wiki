@@ -2,9 +2,11 @@
 [Thursday 14 Jan 2021 12-13:30H UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2021&month=1&day=14&hour=12&min=0&sec=0&p1=263&p2=87&p3=33)
 
 ## Agenda (draft)
-1.  Start
-1.
-1.  COB
+1. Approval of minutes
+1. Review issues targeted for FT-2021-1 
+1. Status of issues of other issues
+1. Update from WG-ACV
+1. AoB
 
 ## Location
 MS Teams
@@ -39,3 +41,4 @@ MS Teams
 ## Actions
 
 ## Next meeting
+* 
