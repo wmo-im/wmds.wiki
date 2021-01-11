@@ -30,8 +30,8 @@ MS Teams
 | Anna Milan |  |
 
 **WMO Secretariat**
-*Guest1
-*Guest2
+* Guest1
+* Guest2
 
 ## Minutes (draft)
 
