@@ -17,6 +17,71 @@ Volunteers (?):
 ---
 ## Notes
 
+### **Meeting, 07.01.2021**
+
+Participants: Gao Chen, Jörg Klausen, Franziska Stürzl
+
+**Observed variable in WIGOS Metadata Standard**
+
+Definition: “Variable indended to be measured, observed or derived, including the biogeophysical context”
+
+Currently the codelist for for observed vaiables (atmosphere) (table 1-01-01) is a mixture of constituants and constituants + certain conditions. This is a problem that needs to be resolved.
+
+Example: 
+The variable “\Atmosphere\Aerosol\Composition\Inorganic anions\Chloride (Cl-), PM1” consists of the name of the constituants itself: Chloride (Cl-) and the size cut-off PM1 as a modifier.
+
+Constituant + Size range + reference conditions (humidity, temperature, pressure)
+
+The code list for observed variables should be reduced to contain only the constituants. Size range and reference conditions are stored separately. The proposed approach in the issues (#111, #112) needs to be reviewed. 
+Idea: Create a new code table for size ranges, information on humidity, temperature and pressure should be expressed numerically without a code table. 
+
+**Approach for aerosol variables in the Atmospheric Composition Variable Standard Name Recommendations**
+
+Source: [https://www-air.larc.nasa.gov/missions/etc/AtmosphericCompositionVariableStandardNames.pdf](https://www-air.larc.nasa.gov/missions/etc/AtmosphericCompositionVariableStandardNames.pdf)
+
+Standard Name = MeasurementCategory_CoreName_MeasurementMode_DescriptiveAttributes
+
+The “CoreName” represents the constituant, while information on the size range and other conditions are provided as “DescriptiveAttributes”. Depending on the “MeasurementCategory” there are five tables for “DescriptiveAttributes”: Relative humidity, sizing technique, size range, wave length and reporting attributes.
+
+* Size ranges (Table 4.3.3)
+
+SizeRange | Description 
+-- | -- 
+Nucl | Nucleation-mode aerosols: 0.001-0.1 μm diameter
+Accu | Accumulation-mode aerosols: 0.1-1 μm diameter
+Coarse | Coarse-mode aerosols: greater than 1 μm diameter
+Bulk | No distinction in size of particle being measured
+PM1 | Submicron aerosols: less than 1 μm diameter
+PMx | Particles with diameter under X μm diameter
+XtoY | Size Range from X to Y, e.g., NucltoAccu
+
+Nucl + Accu = PM1
+
+A similar code table needs to be implemented in WIGOS (concrete proposal required!), including the following entries.
+
+PMx: PM2.5, PM10
+
+XtoY: PM10toPM1, PM10toPM2.5
+
+* Relative humidity (Table 4.3.1)
+
+MeasurementRH| Description 
+-- | -- 
+RHd | Reduced relative humidity in the sampling system, typically less than 40 %
+RHa | Relative humidity at ambient conditions
+RHsp | Sampling system relative humidity at specified level
+None| Not applicable to variable
+
+This is similar to the distiction between “ambient” and “heated” in the proposed table for the sampling procedure (#111). It is preferred to be able to give a numeric value specifying the relative humidity.
+
+* Sizing technique (Table 4.3.2)
+
+It needs to be determined whether these attributes are necessary in WIGOS.
+
+Actions:
+* create proposal for a size range table
+*
+
 ### **Meeting, 16.12.2020**
 
 Participants: Markus Fiebig, Jörg Klausen, Franziska Stürzl
