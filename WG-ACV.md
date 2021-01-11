@@ -80,7 +80,7 @@ It needs to be determined whether these attributes are necessary in WIGOS.
 
 Actions:
 * create proposal for a size range table
-*
+* determine other critical issues: variables for mixtures, treatment of other modifiers (not in the context  of aerosols)
 
 ### **Meeting, 16.12.2020**
 
