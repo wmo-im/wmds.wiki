@@ -21,12 +21,16 @@ MS Teams
 | Mr Rainer MAERZ ( Germany ) | |
 | Ms Ying WANG (China) | |
 
-**WMO Secretariate**
+**WMO Secretariat**
 | Name | Present |
 | ---- | ------- |
 | Enrico Fucile |  |
 | Xiaoxia Chen |  |
 | Anna Milan |  |
+
+**WMO Secretariat**
+*Guest1
+*Guest2
 
 ## Minutes (draft)
 
