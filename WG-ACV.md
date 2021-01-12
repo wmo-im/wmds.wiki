@@ -23,7 +23,8 @@ Participants: Gao Chen, Jörg Klausen, Franziska Stürzl
 
 **Observed variable in WIGOS Metadata Standard**
 
-Definition: “Variable indended to be measured, observed or derived, including the biogeophysical context” (GUIDE TO THE WMO INTEGRATED GLOBAL OBSERVING SYSTEM)
+Definition: “Variable indended to be measured, observed or derived, including the biogeophysical context” [[Guide to the WMO Integrated Global
+Observing System](https://library.wmo.int/doc_num.php?explnum_id=10040)]
 
 Currently the codelist for for observed vaiables (atmosphere) (table 1-01-01) is a mixture of constituents and constituents + certain conditions. Possible combinations of variables and observing conditions leads to a long list of observed variables.
 
