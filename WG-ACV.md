@@ -23,16 +23,16 @@ Participants: Gao Chen, Jörg Klausen, Franziska Stürzl
 
 **Observed variable in WIGOS Metadata Standard**
 
-Definition: “Variable indended to be measured, observed or derived, including the biogeophysical context”
+Definition: “Variable indended to be measured, observed or derived, including the biogeophysical context” (GUIDE TO THE WMO INTEGRATED GLOBAL OBSERVING SYSTEM)
 
-Currently the codelist for for observed vaiables (atmosphere) (table 1-01-01) is a mixture of constituants and constituants + certain conditions. This is a problem that needs to be resolved.
+Currently the codelist for for observed vaiables (atmosphere) (table 1-01-01) is a mixture of constituents and constituents + certain conditions. Possible combinations of variables and observing conditions leads to a long list of observed variables.
 
 Example: 
-The variable “\Atmosphere\Aerosol\Composition\Inorganic anions\Chloride (Cl-), PM1” consists of the name of the constituants itself: Chloride (Cl-) and the size cut-off PM1 as a modifier.
+The variable “\Atmosphere\Aerosol\Composition\Inorganic anions\Chloride (Cl-), PM1” consists of the name of the constituents itself: Chloride (Cl-) and the size cut-off PM1 as an attribute.
 
-Constituant + Size range + reference conditions (humidity, temperature, pressure)
+Constituent/physical quantity + Size range + reference conditions (humidity, temperature, pressure)
 
-The code list for observed variables should be reduced to contain only the constituants. Size range and reference conditions are stored separately. The proposed approach in the issues ([#111](https://github.com/wmo-im/wmds/issues/111), [#112](https://github.com/wmo-im/wmds/issues/112)) needs to be reviewed. 
+The code list for observed variables should be reduced to contain only the constituents. Size range and reference conditions are stored separately. The proposed approach in the issues ([#111](https://github.com/wmo-im/wmds/issues/111), [#112](https://github.com/wmo-im/wmds/issues/112)) needs to be reviewed. 
 Idea: Create a new code table for size ranges, information on humidity, temperature and pressure should be expressed numerically without a code table. 
 
 **Approach for aerosol variables in the Atmospheric Composition Variable Standard Name Recommendations**
@@ -41,7 +41,7 @@ Source: [https://www-air.larc.nasa.gov/missions/etc/AtmosphericCompositionVariab
 
 Standard Name = MeasurementCategory_CoreName_MeasurementMode_DescriptiveAttributes
 
-The “CoreName” represents the constituant, while information on the size range and other conditions are provided as “DescriptiveAttributes”. Depending on the “MeasurementCategory” there are five tables for “DescriptiveAttributes”: Relative humidity, sizing technique, size range, wave length and reporting attributes.
+The “CoreName” represents the constituent, while information on the size range and other conditions are provided as “DescriptiveAttributes”. Depending on the “MeasurementCategory” there are five tables for “DescriptiveAttributes”: Relative humidity, sizing technique, size range, wave length and reporting attributes.
 
 * Size ranges (Table 4.3.3)
 
