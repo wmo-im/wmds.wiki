@@ -17,6 +17,34 @@ Volunteers (?):
 ---
 ## Notes
 
+### **Meeting, 13.01.2021**
+
+Participants:
+Sebastien Villaume, Dagmar Kubistin, Gao Chen, John Nowak, Rebecca Hornbrook, Markus Fiebig, Jörg Klausen, Franziska Stürzl
+
+**Agenda:**
+
+Introduction of the participants (10’)
+
+Short explanation of the WIGOS model (jkl 5’)
+
+Goals of this group (stf 5’)
+-	Improve vocabulary for atmospheric composition variables
+-	Acceptance in other communities
+-	Ensure interoperability with other vocabularies
+
+Deficiencies in the WIGOS vocabulary for atmospheric variables (stf 5’)
+-	Combination observed variable + attributes in the variable name
+-	Variables without descriptions/definitions
+
+WIGOS vocabulary in relation to other vocabularies (stf 5’)
+-	CF Convention Standard Names, Common Code Table C-14 etc.
+
+Discussion and next steps (30’)
+-	Standard conditions (RH, T, P,…?) as code lists or by numbers?
+-	Assign experts to the relevant issues
+-	Next meeting (February)
+---
 ### **Meeting, 07.01.2021**
 
 Participants: Gao Chen, Jörg Klausen, Franziska Stürzl
@@ -82,7 +110,7 @@ It needs to be determined whether these attributes are necessary in WIGOS.
 Actions:
 * create proposal for a size range table
 * determine other critical issues: variables for mixtures, treatment of other modifiers (not in the context  of aerosols)
-
+---
 ### **Meeting, 16.12.2020**
 
 Participants: Markus Fiebig, Jörg Klausen, Franziska Stürzl
