@@ -24,6 +24,8 @@ Sebastien Villaume, Dagmar Kubistin, Gao Chen, John Nowak, Rebecca Hornbrook, Ma
 
 **Agenda:**
 
+Welcome
+
 Introduction of the participants (10’)
 
 Short explanation of the WIGOS model (jkl 5’)
