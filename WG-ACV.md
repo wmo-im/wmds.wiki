@@ -31,7 +31,7 @@ Introduction of the participants (10’)
 Short explanation of the WIGOS model (jkl 5’)
 
 Goals of this group (stf 5’)
--	Improve vocabulary for atmospheric composition variables
+-	Improve vocabulary for atmospheric composition variables (including a review of the path structure)
 -	Acceptance in other communities
 -	Ensure interoperability with other vocabularies
 
