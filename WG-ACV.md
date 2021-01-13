@@ -8,7 +8,6 @@ Volunteers (?):
 * Richard Eckman
 * Franziska Stürzl (@fstuerzl)
 * Markus Fiebig (@markusfiebig)
-* Lara Ferrighi (@ferrighi)
 * Sebastien Villaume (@sebvi)
 * Dagmar Kubistin 
 * Charles Brock
