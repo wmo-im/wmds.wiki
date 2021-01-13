@@ -45,6 +45,9 @@ Discussion and next steps (30’)
 -	Standard conditions (RH, T, P,…?) as code lists or by numbers?
 -	Assign experts to the relevant issues
 -	Next meeting (17.02.21?)
+
+https://schemas.wmo.int/wmdr/1.0/html/
+
 ---
 ### **Meeting, 07.01.2021**
 
