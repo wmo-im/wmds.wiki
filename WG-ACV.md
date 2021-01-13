@@ -44,7 +44,7 @@ WIGOS vocabulary in relation to other vocabularies (stf 5’)
 Discussion and next steps (30’)
 -	Standard conditions (RH, T, P,…?) as code lists or by numbers?
 -	Assign experts to the relevant issues
--	Next meeting (February)
+-	Next meeting (17.02.21?)
 ---
 ### **Meeting, 07.01.2021**
 
