@@ -3,15 +3,20 @@
 ---
 The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS vocabulary for atmospheric composition and make it interoperable with other vocabularies. Related issues can be found here: [Project on GitHub](https://github.com/wmo-im/wmds/projects/7)
 
-Volunteers (?):
+**Useful links**
+
+Code list: [Register: Observed variable - measurand (atmosphere)](https://codes.wmo.int/wmdr/ObservedVariableAtmosphere),
+csv-version of the code list: [Table 1-01-01](https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-01.csv),
+WIGOS model: [XML schema](https://schemas.wmo.int/wmdr/1.0/html/)
+
+**Volunteers**
 * Gao Chen (@gaochen-larc)
 * Richard Eckman
 * Franziska Stürzl (@fstuerzl)
 * Markus Fiebig (@markusfiebig)
 * Sebastien Villaume (@sebvi)
 * Dagmar Kubistin 
-* Charles Brock
-* Rebecca Hornbrook
+* Rebecca Hornbrook (@rhornbrook)
 * John Nowak
 ---
 ## Notes
@@ -46,7 +51,7 @@ Discussion and next steps (30’)
 -	Assign experts to the relevant issues
 -	Next meeting (17.02.21?)
 
-https://schemas.wmo.int/wmdr/1.0/html/
+
 
 ---
 ### **Meeting, 07.01.2021**
