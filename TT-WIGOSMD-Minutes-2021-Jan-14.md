@@ -29,8 +29,9 @@ MS Teams
 | Anna Milan | Y |
 
 **WMO Secretariat**
-* Guest1
-* Guest2
+* Tommaso Abrate
+* Rodica Nitu
+* Champika Gallage
 
 ## Minutes (draft)
 1. 196: Validated
@@ -43,7 +44,7 @@ MS Teams
 1. 197: Validated
 1. 198: Validated
 1. 187:
-1. 204: 
+1. 204: 11-03.csv change from "the following timestamp" to "the subsequent timestamp"
 ## Decisions
 
 ## Actions
