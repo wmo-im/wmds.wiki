@@ -37,8 +37,8 @@ MS Teams
 **Others**
 * Franziska Stürzl
 ## Minutes (draft)
-Part I: Approved the minutes on Dec.17,2020
-Part II: Issues review
+- Part I: Approved the minutes on Dec.17,2020
+- Part II: Issues review
 1. #196(https://github.com/wmo-im/wmds/issues/196): Validated
     discuss with Anna how to do with it in an administrative way
 1. #218(https://github.com/wmo-im/wmds/issues/218): In Validation
