@@ -34,6 +34,8 @@ MS Teams
 * Champika Gallage
 * Igor Zahumensky
 
+**Others**
+* Franziska Stürzl
 ## Minutes (draft)
 1. 196: Validated
     discuss with Anna how to do with it in an administrative way
