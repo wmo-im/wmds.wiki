@@ -32,6 +32,7 @@ MS Teams
 * Tommaso Abrate
 * Rodica Nitu
 * Champika Gallage
+* Igor Zahumensky
 
 ## Minutes (draft)
 1. 196: Validated
