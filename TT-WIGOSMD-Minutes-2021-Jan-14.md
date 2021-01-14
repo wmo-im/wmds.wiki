@@ -47,11 +47,18 @@ MS Teams
                02.csv, Gao to confirm it again
 1. #197: Validated
 1. #198: Validated
-1. #187:
+1. #187: In progress
 1. #204: 11-03.csv: Gao suggested to change from "the following timestamp" to "the 
         subsequent timestamp", Franziska to make the change, Gao and Rainer to confirm 
         the changes
-1. #213: 
+1. #213: Franziska to create a table for the variables
+1. #212: Gao: do some research on Total measurement (how many faces do you deal with, how many measurements do we need)
+1. #217: Some discussions there. 
+* Rodica, RBON, no value in adding, 
+* Joerg: recap the background on the issue. Either withdraw the issue or follow through with it. Secretariat to decide.
+* Anna: Possibility: to deprecate ANTON T, assign to ANTON. 
+
+    
 ## Decisions
 1. Validate #196, #218,#197, #198, 
 ## Actions
