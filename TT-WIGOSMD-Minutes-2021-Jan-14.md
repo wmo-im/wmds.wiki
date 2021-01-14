@@ -33,17 +33,17 @@ MS Teams
 * Guest2
 
 ## Minutes (draft)
-196: Validated
+1. 196: Validated
     discuss with Anna how to do with it in an administrative way
-218: (Anna): add description to NOAAGML, ESRLCCG
+1. 218: (Anna): add description to NOAAGML, ESRLCCG
      (Sturzl): ask John to add
-185: create 1-04-02.csv, Franziska
+1. 185: create 1-04-02.csv, Franziska
       Gao: Free Troposphere: change from 3-11 to 1-11
        Action: change to 1-11, move it to Validated, Gao to confirm it again
-197: Validated
-198: Validated
-187:
-204: 
+1. 197: Validated
+1. 198: Validated
+1. 187:
+1. 204: 
 ## Decisions
 
 ## Actions
