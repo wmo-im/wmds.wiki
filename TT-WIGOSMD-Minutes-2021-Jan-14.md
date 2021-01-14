@@ -37,32 +37,38 @@ MS Teams
 **Others**
 * Franziska Stürzl
 ## Minutes (draft)
-1. #196: Validated
+1. #196(https://github.com/wmo-im/wmds/issues/196): Validated
     discuss with Anna how to do with it in an administrative way
-1. #218: (Anna): add description to NOAAGML, ESRLCCG
-     (Sturzl): ask John to add
-1. #185: 1-04-02.csv, 
-      Gao: Free Troposphere: change from 3-11 to 1-11
-       Action: change to 1-11, move it to Validated, Franziska to make changes on 1-04- 
-               02.csv, Gao to confirm it again
-1. #197: Validated
-1. #198: Validated
-1. #187: In progress
-1. #204: 11-03.csv: Gao suggested to change from "the following timestamp" to "the 
-        subsequent timestamp", Franziska to make the change, Gao and Rainer to confirm 
-        the changes
-1. #213: Franziska to create a table for the variables
-1. #212: Gao: do some research on Total measurement (how many faces do you deal with, how many measurements do we need)
-1. #217: Some discussions there. 
-* Rodica, RBON, no value in adding, 
+1. #218(https://github.com/wmo-im/wmds/issues/218): In Validation
+* Anna: proposes to add a description to NOAAGML, ESRLCCG
+* Franziska: has asked John to add
+1. #185(https://github.com/wmo-im/wmds/issues/185): Validated, 1-04-02.csv, 
+*Gao: proposed the changes of Free Troposphere from 3-11 to 1-11
+*Joerg: agrees to change to 1-11, move it to Validated
+*Franziska:  to make changes on 1-04-02.csv 
+*Gao to confirm it again
+1. #197(https://github.com/wmo-im/wmds/issues/197): Validated
+1. #198(https://github.com/wmo-im/wmds/issues/198): Validated
+1. #187(https://github.com/wmo-im/wmds/issues/187): In Validation
+1. #204(https://github.com/wmo-im/wmds/issues/204): In Progress
+* 11-03.csv: Gao suggested to change from "the following timestamp" to "the 
+        subsequent timestamp"
+* Franziska to make the change 
+* Gao and Rainer to confirm the changes
+1. #213(https://github.com/wmo-im/wmds/issues/213): In Validation
+* Franziska to create a new table with another column (Alias) for the variables
+1. #212(https://github.com/wmo-im/wmds/issues/212): In Progress
+* Gao: to do some research on Total measurement (how many faces do you deal with, how many measurements do we need)
+1. #217(https://github.com/wmo-im/wmds/issues/217): Validated, but there are some discussions. 
+* Rodica: update the latest comment from Etienne, there is no need to add an entry ANTON(S) to the code list for programme affiliations.
 * Joerg: recap the background on the issue. Either withdraw the issue or follow through with it. Secretariat to decide.
 * Anna: Possibility: to deprecate ANTON T, assign to ANTON. 
-
     
 ## Decisions
-1. Validate #196, #218, #197, #198
+1. Validate #196, #185, #197, #198
 ## Actions
-1. Franziska to make changes on 1-04-02.csv and 11-03.csv
+1. Franziska to make changes on 1-04-02.csv and 11-03.csv, to create a new table with a new ALIAS column for WIGOS table variables(#213) 
 1. Gao and Rainer to confirm the changes
+
 ## Next meeting
 * Jan 25 13-14:30 UTC
