@@ -15,26 +15,35 @@ MS Teams
 | Name | Present |
 | ---- | ------- |
 | Jörg Klausen (Switzerland, Team Lead) | Yes |
-| Tom Kralidis (Canada, ET-Metadata Chair) | |
-| Dr Gao Chen (USA) | |
-| Dr Lara Ferrighi ( Norway ) | |
-| Dr Jörg KLAUSEN | |
-| Mr Rainer MAERZ ( Germany ) | |
-| Ms Ying WANG (China) | |
+| Tom Kralidis (Canada, ET-Metadata Chair) |No |
+| Dr Gao Chen (USA) |Yes |
+| Dr Lara Ferrighi ( Norway ) |Yes |
+| Mr Rainer MAERZ ( Germany ) |Yes |
+| Ms Ying WANG (China) | No|
 
 **WMO Secretariat**
 | Name | Present |
 | ---- | ------- |
-| Enrico Fucile |  |
-| Xiaoxia Chen |  |
-| Anna Milan |  |
+| Enrico Fucile | No |
+| Xiaoxia Chen | Y |
+| Anna Milan | Y |
 
 **WMO Secretariat**
 * Guest1
 * Guest2
 
 ## Minutes (draft)
-
+196: Validated
+    discuss with Anna how to do with it in an administrative way
+218: (Anna): add description to NOAAGML, ESRLCCG
+     (Sturzl): ask John to add
+185: create 1-04-02.csv, Franziska
+      Gao: Free Troposphere: change from 3-11 to 1-11
+       Action: change to 1-11, move it to Validated, Gao to confirm it again
+197: Validated
+198: Validated
+187:
+204: 
 ## Decisions
 
 ## Actions
