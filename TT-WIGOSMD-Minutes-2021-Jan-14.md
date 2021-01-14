@@ -37,7 +37,7 @@ MS Teams
 **Others**
 * Franziska Stürzl
 ## Minutes (draft)
-- Part I: Approved the minutes on Dec.17,2020
+- Part I: Approved the [Minutes-TT-WIGOSMD-3-2020-12-17](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EeMSoteBUGhOg8y03u4EMUQBkOc01MczOlqblf4bsFFkug?e=W09Lh7) on Dec.17,2020
 - Part II: Issues review
 1. #196(https://github.com/wmo-im/wmds/issues/196): Validated
     discuss with Anna how to do with it in an administrative way
