@@ -60,9 +60,9 @@ MS Teams
 
     
 ## Decisions
-1. Validate #196, #218,#197, #198, 
+1. Validate #196, #218, #197, #198
 ## Actions
-1. Franziska make changes on 1-04-02.csv, 11-03.csv
+1. Franziska to make changes on 1-04-02.csv and 11-03.csv
 1. Gao and Rainer to confirm the changes
 ## Next meeting
 * Jan 25 13-14:30 UTC
