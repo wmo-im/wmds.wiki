@@ -37,20 +37,25 @@ MS Teams
 **Others**
 * Franziska Stürzl
 ## Minutes (draft)
-1. 196: Validated
+1. #196: Validated
     discuss with Anna how to do with it in an administrative way
-1. 218: (Anna): add description to NOAAGML, ESRLCCG
+1. #218: (Anna): add description to NOAAGML, ESRLCCG
      (Sturzl): ask John to add
-1. 185: create 1-04-02.csv, Franziska
+1. #185: 1-04-02.csv, 
       Gao: Free Troposphere: change from 3-11 to 1-11
-       Action: change to 1-11, move it to Validated, Gao to confirm it again
-1. 197: Validated
-1. 198: Validated
-1. 187:
-1. 204: 11-03.csv change from "the following timestamp" to "the subsequent timestamp"
+       Action: change to 1-11, move it to Validated, Franziska to make changes on 1-04- 
+               02.csv, Gao to confirm it again
+1. #197: Validated
+1. #198: Validated
+1. #187:
+1. #204: 11-03.csv: Gao suggested to change from "the following timestamp" to "the 
+        subsequent timestamp", Franziska to make the change, Gao and Rainer to confirm 
+        the changes
+1. #213: 
 ## Decisions
-
+1. Validate #196, #218,#197, #198, 
 ## Actions
-
+1. Franziska make changes on 1-04-02.csv, 11-03.csv
+1. Gao and Rainer to confirm the changes
 ## Next meeting
 * Jan 25 13-14:30 UTC
