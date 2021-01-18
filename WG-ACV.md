@@ -53,6 +53,53 @@ Discussion and next steps (30’)
 -	Next meeting (17.02.21?)
 
 
+**Minutes TT-WIGOSMD WG-ACV-1**
+ 
+(JK) Welcome to all participants to the first meeting of WG-ACV, an ad-hoc group of experts supposed to advise the TT-WIGOSMD on the vocabulary for atmospheric composition measurements. The objective is to improve the vocabulary used in the WIGOS metadata standard and, where necessary, the standard itself, so that it becomes more useful for the wider community. Note that the proposals by this group should not only work for atmospheric composition, but essentially all observations in the scope of WIGOS.
+
+(FS) Previous discussions with Gao and Markus lead to the conclusion that attributes should be removed from the variable names and stored in a different way. It is our intention to normalise the table, and connect variables with more information to describe an observation by adding attributes from external code lists. The following definitions are suggested to foster a common understanding of terms:
+
+
+Term | Definition
+-- | -- 
+Observed variable | a biogeochemical species or physical quantity and an endpoint in a path (providing context but not a description of process of observation) 
+Process of observation | procedures involved in making an observation or measurement that may impact the result. Such procedures may include a specific observing methodology, conditions of sampling and processing the measurand etc. that may be viewed as characteristic attributes of an observation.
+Observation | Observed variable x process of observation x geometry of observation 
+ 
+
+Examples:
+* CO2 x dry air
+* Mg++ x PM2.5, 40% RH, 20°C, 1013 hPa
+* Scattering coefficient x PM10, 40% RH, 20°C, 1013 hPa, 525nm
+ 
+Characteristic attributes identified thus far that are at least relevant for aerosol observations: 
+* size range, 
+* pressure, temperature, humidity, 
+* wave length (range?)
+
+ (SV) The Common Code Table C-14 specifies only chemical species. Information on size range, wave length etc. come from other tables. Improving the communication between the team for C-14 and the WIGOS team will be appreciated and a benefit to both. 
+ 
+(MF) A generic approach for attributes (attribute category) is preferable, such as adding attributes as name-value pairs. This would avoid the problem that new attributes need to be added constantly. 
+Idea: (attribute type, attribute value) with a table for attribute types.
+ 
+(JK) This is a technical issue. First of all, we need to be concerned with which attributes are important. Another important aspect is the realisation in the application. This leads to questions such as: How would you like to see attributes in a station report? What does this mean for the search function?
+The model has the objective to define a metadata standard, which can document observations for adequate use of observational data now and in the future. A name-value approach is technically possible (in the schema), but contradicts the idea of a standard, if there are no limitations.
+ 
+(GC) The change from "Aerosol" to "Particle phase" is acceptable. Another important issue is the structure of the variables, which is too detailed.
+ 
+(JK) The structure of the variable tree is based on the way the GAW program was traditionally organized. The organisation of the variable structure can be changed, if the community thinks it needs to be changed!
+ 
+(MF) The number of levels in the variable tree should be limited, currently it seems to be overly structured.
+ 
+Actions
+* Presentation on C-14 and what attributes are used in BUFR to describe an observation (SV,  the next meeting)
+* Review definitions proposed above and improve if needed (all, for approval at next meeting)
+* Proposal for distinct attributes needed to meaningfully describe and group observations, e.g.  standard conditions (stable or variable) and how to include them in the WIGOS metadata model (FS, JK, for discussion at next meeting)
+
+ 
+Next meeting
+Feb 17, 15 - 16 UTC+1 
+
 
 ---
 ### **Meeting, 07.01.2021**
