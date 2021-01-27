@@ -18,6 +18,7 @@ WIGOS model: [XML schema](https://schemas.wmo.int/wmdr/1.0/html/)
 * Dagmar Kubistin 
 * Rebecca Hornbrook (@rhornbrook)
 * John Nowak
+* Charles Brock
 ---
 ## Notes
 
