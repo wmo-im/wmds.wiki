@@ -19,6 +19,7 @@ WIGOS model: [XML schema](https://schemas.wmo.int/wmdr/1.0/html/)
 * Rebecca Hornbrook (@rhornbrook)
 * John Nowak
 * Charles Brock
+* Ellsworth Judd Welton (@ejwelton)
 ---
 ## Notes
 
