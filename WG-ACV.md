@@ -21,6 +21,13 @@ WIGOS model: [XML schema](https://schemas.wmo.int/wmdr/1.0/html/)
 * Charles Brock
 * Ellsworth Judd Welton (@ejwelton)
 ---
-## Notes
+## Meetings
 
-[Meetings](https://github.com/wmo-im/wmds/wiki/Meeting-notes)
+Next meeting: 17 Feb 2021, 14 UTC
+
+Agenda:
+
+[Notes from previous meetings](https://github.com/wmo-im/wmds/wiki/Meeting-notes)
+
+## Notes
+[WIGOS metadata information model](https://github.com/wmo-im/wmds/wiki/WIGOS-metadata-information-model)
