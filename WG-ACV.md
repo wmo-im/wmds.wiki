@@ -26,8 +26,10 @@ WIGOS model: [XML schema](https://schemas.wmo.int/wmdr/1.0/html/)
 Next meeting: 17 Feb 2021, 14 UTC
 
 Agenda:
+1. Presentation on C-14 and what attributes are used in BUFR to describe an observation (SV)
+1. Review notes (definitions of elements to describe observations, proposals for particle size)
+1. Definitions of carbon variables (elemental_carbon, equivalent_black_carbon, equivalent_black_carbon_mass, total_carbon)
 
-[Notes from previous meetings](https://github.com/wmo-im/wmds/wiki/Meeting-notes)
 
 ## Notes
 [Overview of observations and sampling procedures](https://github.com/wmo-im/wmds/wiki/Observations,-observed-variables-and-sampling-procedures)
