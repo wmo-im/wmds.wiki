@@ -21,3 +21,8 @@ O&M (Observations and Measurements) defines a core set of properties for an obse
 The WMDR should be aligned with INSPIRE, an EU directive providing a framework for a spatial data infrastructure. 
 * [Guidelines for the use of Observations & Measurements and Sensor Web Enablement-related standards in INSPIRE](https://inspire.ec.europa.eu/id/document/tg/d2.9-o%26m-swe)
 * [INSPIRE Data Specification on Atmospheric Conditions and Meteorological Geographical Features – Technical Guidelines](https://inspire.ec.europa.eu/id/document/tg/ac)
+
+***
+
+Useful links:
+* https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_Mappings
