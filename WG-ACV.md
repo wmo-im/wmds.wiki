@@ -30,4 +30,6 @@ Agenda:
 [Notes from previous meetings](https://github.com/wmo-im/wmds/wiki/Meeting-notes)
 
 ## Notes
+[Overview on observations and sampling procedures](https://github.com/wmo-im/wmds/wiki/Observations,-observed-variables-and-sampling-procedures)
+
 [WIGOS metadata information model](https://github.com/wmo-im/wmds/wiki/WIGOS-metadata-information-model)
