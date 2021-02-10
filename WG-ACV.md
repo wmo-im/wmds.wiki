@@ -1,7 +1,7 @@
 # Ad-hoc Working Group on Atmospheric Composition Vocabulary (WG-ACV)
 
 ---
-The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS vocabulary for atmospheric composition and make it interoperable with other vocabularies. Related issues can be found here: [Project on GitHub](https://github.com/wmo-im/wmds/projects/7)
+The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS vocabulary for atmospheric composition and make it interoperable with other vocabularies. 
 
 **Useful links**
 
@@ -35,3 +35,5 @@ Agenda:
 [WIGOS metadata information model](https://github.com/wmo-im/wmds/wiki/WIGOS-metadata-information-model)
 
 [Vocabularies for atmospheric composition](https://github.com/wmo-im/wmds/wiki/Vocabularies-for-atmospheric-composition)
+
+All issues related to this working group can be found here: [Project on GitHub](https://github.com/wmo-im/wmds/projects/7)
