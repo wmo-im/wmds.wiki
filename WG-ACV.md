@@ -27,7 +27,10 @@ Next meeting: 17 Feb 2021, 14 UTC
 
 Agenda:
 1. Presentation on C-14 and what attributes are used in BUFR to describe an observation (SV)
-1. Review notes (definitions of elements to describe observations, proposals for particle size)
+1. Review notes 
+    1. definitions of elements to describe observations 
+    1. proposals for particle size
+    1. WIGOS metadata information model 
 1. Definitions of carbon variables (elemental_carbon, equivalent_black_carbon, equivalent_black_carbon_mass, total_carbon)
 
 
