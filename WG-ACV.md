@@ -37,8 +37,8 @@ Agenda:
 ## Notes
 [Overview of observations and sampling procedures](https://github.com/wmo-im/wmds/wiki/Observations,-observed-variables-and-sampling-procedures)
 
-[WIGOS metadata information model](https://github.com/wmo-im/wmds/wiki/WIGOS-metadata-information-model)
-
 [Vocabularies for atmospheric composition](https://github.com/wmo-im/wmds/wiki/Vocabularies-for-atmospheric-composition)
+
+[WIGOS metadata information model](https://github.com/wmo-im/wmds/wiki/WIGOS-metadata-information-model) (TT-WIGOSMD)
 
 All issues related to this working group can be found here: [Project on GitHub](https://github.com/wmo-im/wmds/projects/7)
