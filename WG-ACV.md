@@ -35,6 +35,7 @@ Agenda:
 1. Definitions of carbon variables (elemental_carbon, equivalent_black_carbon, equivalent_black_carbon_mass, total_carbon)
 (https://github.com/wmo-im/wmds/issues/168)
 
+[Notes from past meetings](https://github.com/wmo-im/wmds/wiki/Meeting-notes)
 
 ## Notes
 [Overview of observations and sampling procedures](https://github.com/wmo-im/wmds/wiki/Observations,-observed-variables-and-sampling-procedures)
