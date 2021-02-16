@@ -33,4 +33,4 @@ Agenda:
 1. Review notes (20')
     1. definitions of elements to describe observations (WIGOS metadata information model) 
     1. proposals for particle size
-    1. Review tree structure of observed variables 
+    1. Review tree structure of observed variables  ([overview, state 11/2020](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EVLdDDZFRRxClRk0UunaPEcBGCEZUPE_KKhv7tPhTHUQ3Q?e=bYS7P3))
