@@ -33,6 +33,4 @@ Agenda:
 1. Review notes (20')
     1. definitions of elements to describe observations (WIGOS metadata information model) 
     1. proposals for particle size
-    1. Review tree structure of observed variables ([overview, state 11/2020](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EVLdDDZFRRxClRk0UunaPEcBGCEZUPE_KKhv7tPhTHUQ3Q?e=bYS7P3))
-1. Definitions of carbon variables (elemental_carbon, equivalent_black_carbon, equivalent_black_carbon_mass, total_carbon)
-(https://github.com/wmo-im/wmds/issues/168)
+    1. Review tree structure of observed variables 
