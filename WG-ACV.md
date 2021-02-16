@@ -17,7 +17,7 @@ WIGOS model: [XML schema](https://schemas.wmo.int/wmdr/1.0/html/)
 * Sebastien Villaume (@sebvi)
 * Dagmar Kubistin 
 * Rebecca Hornbrook (@rhornbrook)
-* John Nowak
+* John Nowak (@jbnowak-larc)
 * Charles Brock
 * Ellsworth Judd Welton (@ejwelton)
 ---
