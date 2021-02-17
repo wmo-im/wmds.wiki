@@ -25,17 +25,15 @@ WIGOS model: [XML schema](https://schemas.wmo.int/wmdr/1.0/html/)
 
 [Notes from past meetings](https://github.com/wmo-im/wmds/wiki/Meeting-notes)
 
-Next meeting: 17 Feb 2021, 14 UTC
+Next meeting: 17 Mar 2021, 14 UTC
 
-Agenda:
-1. Presentation on C-14 and what attributes are used in BUFR to describe an observation (SV) + discussion (10')
-
-1. Review notes (20')
-    1. definitions of elements to describe observations (WIGOS metadata information model) 
-    1. proposals for particle size
-    1. Review tree structure of observed variables ([overview, state 11/2020](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EVLdDDZFRRxClRk0UunaPEcBGCEZUPE_KKhv7tPhTHUQ3Q?e=bYS7P3))
-1. Definitions of carbon variables (elemental_carbon, equivalent_black_carbon, equivalent_black_carbon_mass, total_carbon)
-(https://github.com/wmo-im/wmds/issues/168)
+Issues: 
+- Definitions of carbon variables (elemental_carbon, equivalent_black_carbon, equivalent_black_carbon_mass, total_carbon)
+[Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168)
+- [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182)
+- [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181)
+- [1-01-01 Add variables for radionuclides](https://github.com/wmo-im/wmds/issues/212)
+- [1-01-01 additional variables](https://github.com/wmo-im/wmds/issues/255)
 
 ## Notes
 [Overview of observations and sampling procedures](https://github.com/wmo-im/wmds/wiki/Observations,-observed-variables-and-sampling-procedures)
