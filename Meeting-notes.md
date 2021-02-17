@@ -1,3 +1,18 @@
+### **Meeting, 17.01.2021**
+
+Participants:
+Sebastien Villaume, Dagmar Kubistin, Gao Chen, Charles Brock, Judd Welton, John Nowak, Rebecca Hornbrook, Markus Fiebig, Jörg Klausen, Franziska Stürzl
+
+**Agenda:**
+1. Presentation on C-14 and what attributes are used in BUFR to describe an observation (SV) + discussion (all)
+
+1. Review notes (JK, FS)
+    1. definitions of elements to describe observations (WIGOS metadata information model) 
+    1. proposals for particle size
+    1. Review tree structure of observed variables ([overview, state 11/2020](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EVLdDDZFRRxClRk0UunaPEcBGCEZUPE_KKhv7tPhTHUQ3Q?e=bYS7P3)) _- postponed_
+1. Definitions of carbon variables (elemental_carbon, equivalent_black_carbon, equivalent_black_carbon_mass, total_carbon)
+(https://github.com/wmo-im/wmds/issues/168) _- postponed_
+
 ### **Meeting, 13.01.2021**
 
 Participants:
