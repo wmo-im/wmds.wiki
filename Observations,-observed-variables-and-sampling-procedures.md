@@ -1,12 +1,14 @@
 ## Elements to describe observations
 
-* observed variable = domain x subdomain(s) x variable
 * observation = observed variable x geometry x procedure
+* observed variable = domain x subdomain(s) x variable
 * procedure = sampling x processing x reporting
 * sampling = size x pressure x temperature x humidity
 * processing = sample treatment x method x method details x instrument x operator
 * method details = wave length(s) x free text
 * operator = an individual involved in making the observation
+
+Hence, to describe an observation, we must include many aspects. The various metadata models (ISO 19156, WMDS, etc) then re-group / organize these aspects in various feature types, thereby also creating dependencies and hierarchy.
 
 ### Observed variables
 
