@@ -1,5 +1,7 @@
-The Codes Registry is designed to provide immutable URLs to code values that users and systems can rely on. In general, **we should never consider removing a term**. However, sometimes it is important to no longer support a particular term or registry for various reasons and this guidance should be followed.
- 
+The WMO Codes Registry is designed to provide immutable URLs that users and systems can rely on. In general, **we should never consider removing a term or a registry**. However, when necessary, this guidance should be followed. 
+
+
+## Registry Status Values 
 
 | Label | Status       | Usage                       |   
 |-------|--------------|-----------------------------|  
@@ -9,3 +11,21 @@ The Codes Registry is designed to provide immutable URLs to code values that use
 | ![](https://user-images.githubusercontent.com/5168866/108332988-b6dcec00-71d0-11eb-9f37-9e8476a753cd.png) | superseded | remains in registry, visible to public, URL provides link preferred term or registry |
 | ![](https://user-images.githubusercontent.com/5168866/108332753-72e9e700-71d0-11eb-96db-f232e2ad7257.png)| retired | remains in registry, visible to public with label | 
 | ![](https://user-images.githubusercontent.com/5168866/108332393-08d14200-71d0-11eb-912f-20395d894acf.png)| invalid | remains in registry, not visible to public, URL returns a 404 | 
+
+## Registry Actions
+1. Edit 
+   * administrator runs a program to programmatically add or update from GitHub, this action is not used manually in the UI
+   * new codes get a status of experimental
+   * status of updated codes do not change 
+1. Set status
+   * administrator uses UI to change status 
+   * submitted ==> experimental, stable, or invalid
+   * experimental ==> stable, invalid, or retired   
+   * stable ==> invalid, retired, or superseded
+   * superseded ==> invalid
+   * retired ==> invalid
+   * invalid ==> cannot change or reverse
+1. Delete
+   * **Not recommended**
+   * programmatic updates do not delete anything, manual action only  
+   * Results in hard removal of content and URL returns a 404 
