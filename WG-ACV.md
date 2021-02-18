@@ -34,6 +34,7 @@ Issues:
 - [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181)
 - [1-01-01 Add variables for radionuclides](https://github.com/wmo-im/wmds/issues/212)
 - [1-01-01 additional variables](https://github.com/wmo-im/wmds/issues/255)
+- [6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
 
 ## Notes
 [Overview of observations and sampling procedures](https://github.com/wmo-im/wmds/wiki/Observations,-observed-variables-and-sampling-procedures)
