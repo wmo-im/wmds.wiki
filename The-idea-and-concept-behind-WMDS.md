@@ -6,8 +6,63 @@ Two complementary types of metadata are required: discovery metadata and station
 
 The WIGOS metadata should describe the observing facility, the observed variable, the conditions under which it was observed, how it was measured, and how the data have been processed, in order to provide users with confidence that the data are appropriate for their application. The WIGOS Metadata Standard ([WMO-No. 1192](https://library.wmo.int/index.php?lvl=notice_display&id=19925)) is a semantic standard that specifies the metadata elements for observations that can be recorded and exchanged. It applies to all WIGOS component observing systems.
 
-The Standard is expressed formally as a [UML model](https://schemas.wmo.int/wmdr/1.0/html/), expressed as the [WMDR XML Schema Definition](https://schemas.wmo.int/wmdr/1.0/), and implemented in [OSCAR/Surface](https://oscar.wmo.int/surface), which is the WMO official authoritative repository of metadata on surface-based meteorological, climatological, hydrological and other related environmental observations that are required for international exchange.
-
 The further development of the WIGOS Metadata Standard ([WMO-No. 1192](https://library.wmo.int/index.php?lvl=notice_display&id=19925)) is under responsibility of the [Standing Committee on Information Management and Technology (SC-IMT)](https://community.wmo.int/governance/commission-membership/commission-observation-infrastructures-and-information-systems-infcom/commission-infrastructure-officers/infcom-management-group/standing-committee-information-management-and-technology-sc-imt) of the Infrastructure Commission.
 
 More information: https://community.wmo.int/activity-areas/wigos
+
+# WIGOS Metadata Representation (WMDR): definition and implementation
+
+The Standard is expressed formally as a [UML model](https://schemas.wmo.int/wmdr/1.0/html/), expressed as the [WMDR XML Schema Definition](https://schemas.wmo.int/wmdr/1.0/), and implemented in [OSCAR/Surface](https://oscar.wmo.int/surface), which is the WMO official authoritative repository of metadata on surface-based meteorological, climatological, hydrological and other related environmental observations that are required for international exchange.
+
+## WIGOS metadata information model
+
+To evolve the [WMDR UML model](https://schemas.wmo.int/wmdr/1.0/html/) ([documentation](https://schemas.wmo.int/wmdr/1.0/documentation/WMDR_ModelAndSchemaSpecification.pdf)), a coherent definition of terminology is needed. The objective of the WMDS is to describe observations comprehensively, to 'enable adequate use of observations'. The WMDS was developed with this in mind. Going back to the basics, we need to agree on the metadata elements relevant to meet this objective, compare the existing WMDS against them, and expand, or perhaps in part better define terms in use in the WMDS. We can draw inspiration from the existing approaches by others. 
+
+
+### Requirements 
+
+The WMDR must be compliant with **ISO 19156** (Geographic information — Observations and measurements). 
+An observation is an _act that results in the estimation of the value of a feature property_, and involves application of a specified procedure, such as a sensor, instrument, algorithm or process chain. The procedure may be applied in-situ, remotely, or ex-situ with respect to the sampling location. Use of a common model for observation metadata allows data to be combined unambiguously, across discipline boundaries. Observation details are also important for data discovery and for data quality estimation. An observation is defined in terms of the set of properties that support these applications.
+ 
+Feature property, examples:
+* Temperature of the atmosphere at a specified distance from the ground
+* Mole fraction of sodium in the upper ocean
+* Cloud type 
+* Mass concentration of sulphate in the PM1 to PM2.5 size range of ambient aerosol in the free troposhere
+ 
+**O&M** (Observations and Measurements) defines a core set of properties for an observation:
+* feature of interest, e.g., the free troposphere
+* observed property, e.g., Mass concentration of sulphate in the PM1 to PM2.5 size range of ambient aerosol
+* procedure – the instrument, algorithm or process used (which may be described using SensorML)
+* phenomenon time – the real-world time associated with the result
+* result
+* result time – the time when the result was generated
+* valid time – the period during which the result may be used
+
+The WMDR should be aligned with **INSPIRE**, an EU directive providing a framework for a spatial data infrastructure. 
+* [Guidelines for the use of Observations & Measurements and Sensor Web Enablement-related standards in INSPIRE](https://inspire.ec.europa.eu/id/document/tg/d2.9-o%26m-swe)
+* [INSPIRE Data Specification on Atmospheric Conditions and Meteorological Geographical Features – Technical Guidelines](https://inspire.ec.europa.eu/id/document/tg/ac)
+
+### Elements to describe observations
+
+To describe an observation, it is useful to split it up into different aspects or dimensions (Observation = domain x subdomain(s) x variable x geometry x size x pressure x temperature x humidity x sample treatment x method x wave length(s)/frequency x instrument x operator). A metadata model such as WMDS re-groups and organizes all aspects in various feature types, thereby also creating dependencies and hierarchy.
+
+* observation = observed variable x geometry x procedure
+* observed variable = domain x subdomain(s) x variable
+* procedure = sampling x processing x reporting
+* sampling = size x pressure x temperature x humidity
+* processing = sample treatment x method x method details x instrument x operator
+* method details = wave length(s) x free text
+* operator = an individual involved in making the observation
+
+**Observed variables**
+
+* domain = {atmosphere, terrestrial, ocean, outer space} 
+* sub-domain(s) involves concepts like matrix and further grouping of variables, "matrix" refers to concepts like "gas", "particle phase", "total atmospheric deposition" etc.
+* variable = biogeochemical species or physical quantity
+
+The observed variable is represented in the WIGOS metadata standard as a category "Observed variables - measurand" (1-01), which consists of four code tables, one for each domain. The code tables 1-01-0x provide a variable ID (here called "notation"), a path representing the hirachy (syntax: \\[domain]\\[sub-domain_1]\ ... \\[sub-domain_n]\\[variable name]), the variable name itself and a description.
+
+***
+Useful links:
+* https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_Mappings
