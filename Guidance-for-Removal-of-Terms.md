@@ -1,9 +1,22 @@
-The WMO Codes Registry is designed to provide immutable URLs that users and systems can rely on. In general, **we should never consider removing a term or a registry**. However, when necessary, this guidance should be followed. 
+# Use Cases and Recommendations
 
+The WMO Codes Registry is designed to provide immutable URLs that users and systems can rely on. In general, a term or a registry should **never be removed**! However, when necessary, this guidance should be followed. 
 
-## Registry Status Values 
+| Use Case | Recommendation|   
+|-------|--------------|
+| code needs typographical edits or additional information to add and the notation does not change  | edit code |
+| code needs updates and the concept remains the same, but edits will change the 'notation' that becomes part of the URL | supersede with new code|
+| code needs edits _and_ the fundamental concept or definition changes  | keep code and create new code with new concept|
+| code is too broad and needs to be broken up into more precise terms  | keep code and create new more precise terms (it is impossible to supersede one code by many|
+| multiple codes are too narrow and there needs to be broader term | supersede multiples codes with one code |
+| two codes represent the same concept  | supersede one of them| 
+| code is no longer relevant and there is no substitute  | change status to retired |
+| code is _obviously_ wrong or is an error and there is no substitute  | change status to invalid (this should be very rare)|   
 
-| Label | Status       | Usage                       |   
+# WMO Codes Registry Details
+## Status Values 
+
+| Label | Status       | Application                       |   
 |-------|--------------|-----------------------------|  
 | ![](https://user-images.githubusercontent.com/5168866/108332565-374f1d00-71d0-11eb-969a-f8e31efdeca0.png)| submitted | for initial inclusion of a term or registry, not used in production registry | 
 | ![](https://user-images.githubusercontent.com/5168866/108332095-b8f27b00-71cf-11eb-9d92-c3392c27088b.png)| experimental | not yet approved or operational | 
@@ -12,9 +25,9 @@ The WMO Codes Registry is designed to provide immutable URLs that users and syst
 | ![](https://user-images.githubusercontent.com/5168866/108332753-72e9e700-71d0-11eb-96db-f232e2ad7257.png)| retired | remains in registry, visible to public with label | 
 | ![](https://user-images.githubusercontent.com/5168866/108332393-08d14200-71d0-11eb-912f-20395d894acf.png)| invalid | remains in registry, not visible to public, URL returns a 404 | 
 
-## Registry Actions
+## Actions
 1. Edit 
-   * administrator runs a program to programmatically add or update from GitHub, this action is not used manually in the UI
+   * administrator runs a program to programmatically add or update from GitHub (don't use the UI edit function manually!)
    * new codes get a status of experimental
    * status of updated codes do not change 
 1. Set status
@@ -26,6 +39,5 @@ The WMO Codes Registry is designed to provide immutable URLs that users and syst
    * retired ==> invalid
    * invalid ==> cannot change or reverse
 1. Delete
-   * **Not recommended**
+   * **Not recommended** - results in hard removal of content and the URL returns a 404 
    * programmatic updates do not delete anything, manual action only  
-   * Results in hard removal of content and URL returns a 404 
