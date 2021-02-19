@@ -5,6 +5,7 @@ Sebastien Villaume, Dagmar Kubistin, Gao Chen, Charles Brock, Judd Welton, John 
 
 **Agenda:**
 1. Presentation on C-14 and what attributes are used in BUFR to describe an observation (SV) + discussion (all)
+    - [Presentation slides](https://wmoomm.sharepoint.com/:p:/s/wmocpdb/EVFvDlek9DFEkeuF3XlG-rkBI4pHXyJfvy_gBFwy7rlKNg?e=tIhWUE)
 
 1. Review notes (JK, FS)
     1. definitions of elements to describe observations (WIGOS metadata information model) 
