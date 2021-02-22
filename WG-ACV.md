@@ -47,19 +47,51 @@ Therefore the discussion focuses on the following dimensions of an observation (
 
 **Observed variables**
 * variable = biogeochemical species or physical quantity
-* domains and subdomains (table in progress)
+* Domains: 
+    * Atmosphere
+    * Terrestrial
+    * Ocean
+    * Outer Space
 
-|Domain| Subdomain_1 | Subdomain_2 | Subdomain_3 | Subdomain_4|
+The group's "Work area" are the following branches: 
+|Domain| Subdomain_1 | Subdomain_2 | Subdomain_3 | _Comment_|
 |-|-|-|-|-|
-|Atmosphere | | | | |
-|Atmosphere | Aerosol | | | |
-|Atmosphere | Gas| | | |
-|Atmosphere | POPs| | | |
+|Atmosphere | Aerosol |  |  | _Proposal to change the term "Aerosol" to "Particle phase":_ [#181](https://github.com/wmo-im/wmds/issues/181)|
+|Atmosphere | Aerosol | Composition |  | _Branch overstructured?_ [#257](https://github.com/wmo-im/wmds/issues/257) |
+|Atmosphere | Aerosol | Composition | Inorganic anions | |
+|Atmosphere | Aerosol | Composition | Inorganic carbonaceous | |
+|Atmosphere | Aerosol | Composition | Inorganic cations | |
+|Atmosphere | Aerosol | Composition | Inorganic nitrogen species | |
+|Atmosphere | Aerosol | Composition | Major inorganic components | |
+|Atmosphere | Aerosol | Composition | Organic anions | |
+|Atmosphere | Aerosol | Composition | Organic carbonaceous | |
+|Atmosphere | Aerosol | Composition | Trace elements| |
+|Atmosphere | Aerosol | Optical properties | | |
+|Atmosphere | Aerosol | Physical properties - primary | | _Distinction between primary and secondary physical particle properties_ [#182](https://github.com/wmo-im/wmds/issues/182) |
+|Atmosphere | Aerosol | Physical properties - primary | Volcanic ash | |
+|Atmosphere | Aerosol | Physical properties - primary | Dust | |
+|Atmosphere | Aerosol | Physical properties - secondary | | |
+|Atmosphere | Gas| Greenhouse gas | CFCs | |
+|Atmosphere | Gas| Greenhouse gas | Halocarbons | |
+|Atmosphere | Gas| Greenhouse gas | Halon | |
+|Atmosphere | Gas| Greenhouse gas | HCFCs | |
+|Atmosphere | Gas| Greenhouse gas | HFCs| |
+|Atmosphere | Gas| Greenhouse gas | PFCs| |
+|Atmosphere | Gas| Other gas  | | |
+|Atmosphere | Gas| Ozone | | |
+|Atmosphere | Gas| Reactive gas| Nitrogen containing compounds | |
+|Atmosphere | Gas| Reactive gas| Sulfur containing compounds | |
+|Atmosphere | Gas| Reactive gas| VOC | |
+|Atmosphere | POPs| PAH | | |
+|Atmosphere | POPs| POP | | |
 |Atmosphere | Radionuclide| | | |
-|Atmosphere | Total Atmospheric Deposition| | | |
-|Terrestrial| | | | |
-|Ocean | | | | |
-|Outer Space | | | | |
+|Atmosphere | Total Atmospheric Deposition| Inorganic acid | | |
+|Atmosphere | Total Atmospheric Deposition| Inorganic anions | | |
+|Atmosphere | Total Atmospheric Deposition| Inorganic cations | | |
+|Atmosphere | Total Atmospheric Deposition| Inorganic nitrogen species | | |
+|Atmosphere | Total Atmospheric Deposition| Organic acid | | |
+|Atmosphere | Total Atmospheric Deposition| Trace elements | | |
+
 
 ### Work plan
 Issues: 
@@ -71,6 +103,7 @@ Issues:
 - [1-01-01 additional variables](https://github.com/wmo-im/wmds/issues/255)
 - [6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
 - Aerosol speciation 
+- [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
 
 For ideas regarding sampling attributes (code tables for e. g. size range), please feel free to edit this page: [Overview of observations and sampling procedures](https://github.com/wmo-im/wmds/wiki/Observations,-observed-variables-and-sampling-procedures)
 
