@@ -102,7 +102,7 @@ Issues:
 - [1-01-01 Add variables for radionuclides](https://github.com/wmo-im/wmds/issues/212)
 - [1-01-01 additional variables](https://github.com/wmo-im/wmds/issues/255)
 - [6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
-- Aerosol speciation 
+- [1-01-01 Inclusion of aerosol speciation from remote sensing](https://github.com/wmo-im/wmds/issues/258) 
 - [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
 
 For ideas regarding sampling attributes (code tables for e. g. size range), please feel free to edit this page: [Overview of observations and sampling procedures](https://github.com/wmo-im/wmds/wiki/Observations,-observed-variables-and-sampling-procedures)
