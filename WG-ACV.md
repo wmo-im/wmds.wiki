@@ -27,6 +27,18 @@ WIGOS model: [XML schema](https://schemas.wmo.int/wmdr/1.0/html/)
 
 Next meeting: 17 Mar 2021, 14 UTC
 
+
+Agenda:
+1. Progress report on issues
+1. Proposals 
+    * particle size
+    * relative humidity
+    * temperature
+    * pressure
+    * wave length/frequency
+
+
+
 ## Objectives
 ### Overview
 The main objective of this group is to improve characteristic aspects of an observation in WIGOS:
