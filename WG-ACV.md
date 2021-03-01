@@ -100,11 +100,11 @@ Issues:
 [Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168)
 - [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182)
 - [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181)
-- [1-01-01 Add variables for radionuclides](https://github.com/wmo-im/wmds/issues/212)
-- [1-01-01 additional variables](https://github.com/wmo-im/wmds/issues/255)
 - [6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
 - [1-01-01 Inclusion of aerosol speciation from remote sensing](https://github.com/wmo-im/wmds/issues/258) 
 - [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
+- [1-01-01 Add variables for radionuclides](https://github.com/wmo-im/wmds/issues/212)
+- [1-01-01 additional variables](https://github.com/wmo-im/wmds/issues/255)
 
 For ideas regarding sampling attributes (code tables for e. g. size range), please feel free to edit this page: [Overview of observations and sampling procedures](https://github.com/wmo-im/wmds/wiki/Observations,-observed-variables-and-sampling-procedures)
 
