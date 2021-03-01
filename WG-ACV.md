@@ -50,6 +50,7 @@ Therefore the discussion focuses on the following dimensions of an observation (
 * Domains: 
     * Atmosphere
     * Terrestrial
+    * Earth
     * Ocean
     * Outer Space
 
