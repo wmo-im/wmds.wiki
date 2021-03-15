@@ -51,14 +51,14 @@ The main objective of this group is to improve characteristic aspects of an obse
 Therefore the discussion focuses on the following dimensions of an observation (marked in **bold**): 
 * observation = observed variable x geometry x procedure
 * **observed variable = domain x subdomain(s) x variable** 
-* procedure = **sampling** x processing x reporting
+* procedure = **sampling** x processing x **reporting**
 * **sampling = size cut-off x sizing methodology x pressure x temperature x humidity**
 * processing = sample treatment x method x **method details** x instrument (x operator)
 * method = bio/physico/chemical principle
 * **method details = wave length(s) x free text**
 * instrument = manufacturer x model x serial number
 * operator = an individual involved in making the observation
-* reporting
+* reporting = pressure x temperature x humidity x measurement unit x ... 
 
 **Observed variables**
 * variable = biogeochemical species or physical quantity
