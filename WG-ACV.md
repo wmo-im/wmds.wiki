@@ -30,6 +30,17 @@ Next meeting: 17 Mar 2021, 14 UTC
 
 Agenda:
 1. Progress report on issues
+    * @markusfiebig
+        * [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181)
+        * [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
+        * [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182)
+        * [Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168)
+        * [1-01-01 additional variables](https://github.com/wmo-im/wmds/issues/255)
+    * @ejwelton
+        * [1-01-01 Inclusion of aerosol speciation from remote sensing](https://github.com/wmo-im/wmds/issues/258)
+    * @joergklausen
+        * [6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112) 
+
 1. Assign responsible persons to specify the requirements for describing the following aspects of an observation: 
     * particle size, sizing methodology 
     * relative humidity
