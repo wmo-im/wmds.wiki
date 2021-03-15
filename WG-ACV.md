@@ -52,7 +52,7 @@ Therefore the discussion focuses on the following dimensions of an observation (
 * observation = observed variable x geometry x procedure
 * **observed variable = domain x subdomain(s) x variable** 
 * procedure = **sampling** x processing x **reporting**
-* **sampling = size cut-off x sizing methodology x pressure x temperature x humidity**
+* **sampling = size cut-off x sizing methodology x pressure x temperature x humidity x wave length**
 * processing = sample treatment x method x **method details** x instrument (x operator)
 * method = bio/physico/chemical principle
 * **method details = wave length(s) x free text**
