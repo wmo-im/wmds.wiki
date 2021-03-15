@@ -28,7 +28,7 @@ WIGOS model: [XML schema](https://schemas.wmo.int/wmdr/1.0/html/)
 Next meeting: 17 Mar 2021, 14 UTC
 
 
-Agenda:
+### Agenda:
 1. Progress report on issues
     * @markusfiebig
         * [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181)
