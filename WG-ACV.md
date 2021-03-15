@@ -51,7 +51,7 @@ Next meeting: 17 Mar 2021, 14 UTC
     * wave length/frequency
 
 
-
+---
 ## Objectives
 ### Overview
 The main objective of this group is to improve characteristic aspects of an observation in WIGOS:
