@@ -40,6 +40,8 @@ Agenda:
         * [1-01-01 Inclusion of aerosol speciation from remote sensing](https://github.com/wmo-im/wmds/issues/258)
     * @joergklausen
         * [6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112) 
+    * Dagmar, Rebecca, John
+        * issues for gas variables needed?
 
 1. Assign responsible persons to specify the requirements for describing the following aspects of an observation: 
     * particle size, sizing methodology 
