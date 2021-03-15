@@ -35,7 +35,7 @@ Next meeting: 17 Mar 2021, 14 UTC
         * [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
         * [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182)
         * [Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168)
-        * [1-01-01 additional variables](https://github.com/wmo-im/wmds/issues/255)
+        * [1-01-01 additional variables (mostly originating from EBAS)](https://github.com/wmo-im/wmds/issues/255)
     * @ejwelton
         * [1-01-01 Inclusion of aerosol speciation from remote sensing](https://github.com/wmo-im/wmds/issues/258)
     * @joergklausen
