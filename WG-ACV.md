@@ -30,8 +30,8 @@ Next meeting: 17 Mar 2021, 14 UTC
 
 Agenda:
 1. Progress report on issues
-1. Assign responsible persons for the following topics: 
-    * particle size, sizing methodology
+1. Assign responsible persons to specify the requirements for describing the following aspects of an observation: 
+    * particle size, sizing methodology 
     * relative humidity
     * temperature
     * pressure
