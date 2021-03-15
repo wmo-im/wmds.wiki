@@ -30,8 +30,8 @@ Next meeting: 17 Mar 2021, 14 UTC
 
 Agenda:
 1. Progress report on issues
-1. Proposals 
-    * particle size
+1. Assign responsible persons for the following topics: 
+    * particle size, sizing methodology
     * relative humidity
     * temperature
     * pressure
@@ -52,10 +52,13 @@ Therefore the discussion focuses on the following dimensions of an observation (
 * observation = observed variable x geometry x procedure
 * **observed variable = domain x subdomain(s) x variable** 
 * procedure = **sampling** x processing x reporting
-* **sampling = size x pressure x temperature x humidity**
-* processing = sample treatment x method x **method details** x instrument x operator
+* **sampling = size cut-off x sizing methodology x pressure x temperature x humidity**
+* processing = sample treatment x method x **method details** x instrument (x operator)
+* method = bio/physico/chemical principle
 * **method details = wave length(s) x free text**
+* instrument = manufacturer x model x serial number
 * operator = an individual involved in making the observation
+* reporting
 
 **Observed variables**
 * variable = biogeochemical species or physical quantity
