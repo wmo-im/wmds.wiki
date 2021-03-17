@@ -3,17 +3,32 @@
 Participants:
 Sebastien Villaume, Gao Chen, Charles Brock, John Nowak, Rebecca Hornbrook, Markus Fiebig, Richard Eckman, Jörg Klausen, Franziska Stürzl
 
-**Agenda**
+**Minutes (Summary)**
 1. Welcome (JK)
 1. Progress report on issues
-    * @markusfiebig
-        * [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181)
-        * [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
-        * [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182)
-        * [Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168) _postponed_
+    * [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181)
+
+        (MF) Introduction to the purpose of this issue: The term "aerosol" is defined as a system of gas and particle phase. The variables with the path \Atmosphere\Aerosol refer only to the particle phase. Therefore the subdomain should be names "Particle phase" or "Particulate matter" instead.
+
+        (JW) proposes to use "Aerosol particle". For remote sensing observations the term "particle phase" is too specific as the particles itself cannot be measured with these observing method.
+
+        (JK) To define an observed variable, what matters is the intention of the observation.
+
+        (MF) Possible compromise: Rename the paths to "Particle phase", but keep the term "aerosol" in the variable name, where it makes sense. E.g. \Atmosphere\Particle phase\Optical properties\Aerosol optical depth
+
+        (JK) Decision to suggest "Particle phase" to the TT, MF will update the issue.
+
+    * [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
+
+        (JK) Discussion about subdomain_3 in the branch \Atmosphere\Particle phase\Composition\..., the intention behind the categories such as "Inorganic anions", "Inorganic cations" etc. was to facilitate the search for variables in the OSCAR/Surface application, but also to provide context about the intention behind an observation.
+
+        (MF) The separation in subdomain_3 is ambiguous. If the categories are supposed to help with the search, it needs to be unique. Remark, that the ambiguity is already there in subdomain_1, because many variables under \Atmosphere\Particle phase also belong into the \Atmosphere\Precipitation branch.
+
+    * [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182)
+    * [Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168) _postponed_
         * [1-01-01 additional variables (mostly originating from EBAS)](https://github.com/wmo-im/wmds/issues/255) _postponed_
     * @ejwelton
-        * [1-01-01 Inclusion of aerosol speciation from remote sensing](https://github.com/wmo-im/wmds/issues/258)
+        * [1-01-01 Inclusion of aerosol typing from remote sensing](https://github.com/wmo-im/wmds/issues/258)
     * @joergklausen
         * [6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
         _postponed_
@@ -26,6 +41,7 @@ Sebastien Villaume, Gao Chen, Charles Brock, John Nowak, Rebecca Hornbrook, Mark
     * temperature
     * pressure
     * wave length/frequency
+---
 
 ### **Meeting, 17.02.2021**
 
@@ -42,6 +58,7 @@ Sebastien Villaume, Dagmar Kubistin, Gao Chen, Charles Brock, Judd Welton, John 
     1. Review tree structure of observed variables ([overview, state 11/2020](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/EVLdDDZFRRxClRk0UunaPEcBGCEZUPE_KKhv7tPhTHUQ3Q?e=bYS7P3)) _- postponed_
 1. Definitions of carbon variables (elemental_carbon, equivalent_black_carbon, equivalent_black_carbon_mass, total_carbon)
 (https://github.com/wmo-im/wmds/issues/168) _- postponed_
+---
 
 ### **Meeting, 13.01.2021**
 
@@ -73,7 +90,6 @@ Discussion and next steps (30’)
 -	Standard conditions (RH, T, P,…?) as code lists or by numbers?
 -	Assign experts to the relevant issues
 -	Next meeting (17.02.21?)
-
 
 **Minutes TT-WIGOSMD WG-ACV-1**
  
