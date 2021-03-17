@@ -15,7 +15,7 @@ WIGOS model: [XML schema](https://schemas.wmo.int/wmdr/1.0/html/)
 * Franziska Stürzl (@fstuerzl)
 * Markus Fiebig (@markusfiebig)
 * Sebastien Villaume (@sebvi)
-* Dagmar Kubistin 
+* Dagmar Kubistin (@dkubisti) 
 * Rebecca Hornbrook (@rhornbrook)
 * John Nowak (@jbnowak-larc)
 * Charles Brock
