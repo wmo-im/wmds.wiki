@@ -16,7 +16,7 @@ Sebastien Villaume, Gao Chen, Charles Brock, John Nowak, Rebecca Hornbrook, Mark
 
         (MF) Possible compromise: Rename the paths to "Particle phase", but keep the term "aerosol" in the variable name, where it makes sense. E.g. \Atmosphere\Particle phase\Optical properties\Aerosol optical depth
 
-        (JK) Decision to suggest "Particle phase" to the TT, MF will update the issue.
+        (JK) Decision to suggest "Particle phase" to the Task Team, (MF) will update the issue.
 
     * [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
 
@@ -44,13 +44,25 @@ Sebastien Villaume, Gao Chen, Charles Brock, John Nowak, Rebecca Hornbrook, Mark
 
     * [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182)
 
-        (JK) We need specific proposals, MF will update the issues [#181](https://github.com/wmo-im/wmds/issues/181), [#257](https://github.com/wmo-im/wmds/issues/257) and [#182](https://github.com/wmo-im/wmds/issues/182).
+        (JK) We need specific proposals, (MF) will update the issues [#181](https://github.com/wmo-im/wmds/issues/181), [#257](https://github.com/wmo-im/wmds/issues/257) and [#182](https://github.com/wmo-im/wmds/issues/182).
 
-    * [Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168) _postponed_
-    * [1-01-01 additional variables (mostly originating from EBAS)](https://github.com/wmo-im/wmds/issues/255) _postponed_
+    * _[Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168)_, _postponed_
+    * _[1-01-01 additional variables (mostly originating from EBAS)](https://github.com/wmo-im/wmds/issues/255)_, _postponed_
     * [1-01-01 Inclusion of aerosol typing from remote sensing](https://github.com/wmo-im/wmds/issues/258)
 
+        (JW) Issue is an approach to add "Aerosol types" such as "Smoke", "Dust", "Sea Salt" etc. to the codelist and find a way to include physical properties retrieved from remote sensing (variables which are inferred from optical properties).
+
+        (JK) We need suggestions for a vocabulary and where to place this grouping. (JW) should develop a proposal including a list of variables.
+
+        (JW) Related issue: The variable "[Aerosol effective radius](https://codes.wmo.int/wmdr/ObservedVariableAtmosphere/_362)" is sorted into the subdomain "Physical properties", but it is retrieved from optical properties and should belong to this subdomain.
+
+        (CB), (JK) object, because the radius is in fact a physical property.
+
+        (MF) The retrieval from optical properties is an information on the observing method and should not be stored in the variable name.
+
     * Difference between code lists and domains
+
+        (JK) Domains and subdomains are firstly a way to organise the code lists (see variable tree in OSCAR/Surface). If we establish code lists of subdomains, we create a new vocabulary, that needs to be agreed on, including definitions how elements of the codelists can be combined (consider CF as a combination of many code lists). Therefore the vocabulary can be interpreted as a multidimensional matrix. If all combinations of subdomains and variables are allowed, every matrix entry can be populated. If only useful combination are made possible, we get a sparse matrix. 
 
     * [6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
         _postponed_
@@ -66,7 +78,7 @@ Sebastien Villaume, Gao Chen, Charles Brock, John Nowak, Rebecca Hornbrook, Mark
     * pressure
     * wave length/frequency
 
-    (JK) We need to advance this as soon as possible
+    (JK) We need to advance this as soon as possible... Deadline for proposals: June, 24 (see: [Fast Track Schedule](https://github.com/wmo-im/wmo-im.github.io/wiki/Fast-Track-Schedules))
 
 1. Next meeting in two weeks (31 March, 14 UTC) on MS Teams
 ---
