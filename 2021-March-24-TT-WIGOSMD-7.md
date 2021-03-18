@@ -1,6 +1,6 @@
 # Details 
 
-24 March 2021, 1300-1430 CET, Microsoft Teams
+24 March 2021, 1200-1330 UTC, Microsoft Teams
 
 # Agenda 
 
