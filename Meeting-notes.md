@@ -22,18 +22,42 @@ Sebastien Villaume, Gao Chen, Charles Brock, John Nowak, Rebecca Hornbrook, Mark
 
         (JK) Discussion about subdomain_3 in the branch \Atmosphere\Particle phase\Composition\..., the intention behind the categories such as "Inorganic anions", "Inorganic cations" etc. was to facilitate the search for variables in the OSCAR/Surface application, but also to provide context about the intention behind an observation.
 
-        (MF) The separation in subdomain_3 is ambiguous. If the categories are supposed to help with the search, it needs to be unique. Remark, that the ambiguity is already there in subdomain_1, because many variables under \Atmosphere\Particle phase also belong into the \Atmosphere\Precipitation branch.
+        (MF) The separation in subdomain_3 is ambiguous. If the categories are supposed to help with the search, it needs to be unique. Remark, that the ambiguity is already there in subdomain_1, because many variables under \Atmosphere\Particle phase also belong into the \Atmosphere\Precipitation branch. 
+        
+        (GC) stresses the importance of having variable descriptions, because the variable name alone cannot include all information.
+
+        (MF) Path structure is the attempt to create an ontology, which is a difficult effort. The problem is the strict hierarchy, because there are many variables, which belong into more than one subdomain. That leads to an overcrowded code list, if a variable is included multiple times with all possible paths. It is better to consider creating separate code lists for subdomains.
+
+        (JK) Clarification of terms (subdomain_1): "Gas" and "Aerosol"/"Particle phase" refer to constituents IN the atmosphere,"Total atmospheric deposition" variables describe particles in the atmosphere, which accumulate on a surface. A variable like "Ammonium" can appear in "Particle Phase", "Total atmospheric deposition" and "Precipitation". It is one variable, but it needs to be combined with a specific subdomain to describe an observation properly (variable = biogeochemical species or physical quantity, observed variable = domain x subdomain(s) x variable).
+
+        (GC) Approach: Subdomains as attributes coming from a fixed codelist (compare [Atmospheric Composition Variable Standard Name Recommendations](https://www-air.larc.nasa.gov/missions/etc/AtmosphericCompositionVariableStandardNames.pdf)) 
+
+        (JK) leads the focus back to the original issue: Are categories like "Inorganic anions" etc. an important concept or can it be dropped (subdomain_3)? Do we need to sort particle phase variables into "Composition", "Optical properties" and "Physical properties" (subdomain_2)?
+
+        (MF),(GC) agree, that subdomain_3 is unneccessary.
+
+        (JK) Consequences for the practical use in OSCAR/Surface ([link to the application](https://oscar.wmo.int/surface)): Without subdomain_3, the variable tree will have more than 100 endpoints under Atmosphere -> Particle phase -> Composition.
+
+        (RH),(MF) If a cateorisation is ambiguous or too difficult to make, a longer list is preferable.
+
+        (JW) The same issue applies to the category "Physical properties", the discussion can be extend to subdomain_3 under "Physical properties - primary".
 
     * [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182)
+
+        (JK) We need specific proposals, MF will update the issues [#181](https://github.com/wmo-im/wmds/issues/181), [#257](https://github.com/wmo-im/wmds/issues/257) and [#182](https://github.com/wmo-im/wmds/issues/182).
+
     * [Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168) _postponed_
-        * [1-01-01 additional variables (mostly originating from EBAS)](https://github.com/wmo-im/wmds/issues/255) _postponed_
-    * @ejwelton
-        * [1-01-01 Inclusion of aerosol typing from remote sensing](https://github.com/wmo-im/wmds/issues/258)
-    * @joergklausen
-        * [6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
+    * [1-01-01 additional variables (mostly originating from EBAS)](https://github.com/wmo-im/wmds/issues/255) _postponed_
+    * [1-01-01 Inclusion of aerosol typing from remote sensing](https://github.com/wmo-im/wmds/issues/258)
+
+    * Difference between code lists and domains
+
+    * [6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
         _postponed_
-    * Dagmar, Rebecca, John
-        * issues for gas variables needed? _postponed_
+
+    * Issues for gas variables needed? 
+
+        (RH) has prepared a list of questions and will open an issue for discussion (see: [#261](https://github.com/wmo-im/wmds/issues/261))
 
 1. Assign responsible persons to specify the requirements for describing the following aspects of an observation: 
     * particle size, sizing methodology 
@@ -41,6 +65,10 @@ Sebastien Villaume, Gao Chen, Charles Brock, John Nowak, Rebecca Hornbrook, Mark
     * temperature
     * pressure
     * wave length/frequency
+
+    (JK) We need to advance this as soon as possible
+
+1. Next meeting in two weeks (31 March, 14 UTC) on MS Teams
 ---
 
 ### **Meeting, 17.02.2021**
