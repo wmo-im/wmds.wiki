@@ -63,7 +63,7 @@ The information of WIGOS is a profile of ISO/OGC Observations and Measurements (
  
 |Domain| Subdomain_1 | Subdomain_2 | Subdomain_3 | _Comment_|
 |-|-|-|-|-|
-|Atmosphere | Aerosol |  |  | _Proposal to change the term "Aerosol" to "Particle phase":_ [#181](https://github.com/wmo-im/wmds/issues/181)|
+|Atmosphere | Aerosol |  |  | _Proposal to change the term "Aerosol" to "Particle phase":_ [#181](https://github.com/wmo-im/wmds/issues/181); _Aerosol typing from remote sensing:_ [#258](https://github.com/wmo-im/wmds/issues/258) |
 |Atmosphere | Aerosol | Composition |  | _Branch overstructured?_ [#257](https://github.com/wmo-im/wmds/issues/257) |
 |Atmosphere | Aerosol | Composition | Inorganic anions | |
 |Atmosphere | Aerosol | Composition | Inorganic carbonaceous | |
@@ -78,6 +78,8 @@ The information of WIGOS is a profile of ISO/OGC Observations and Measurements (
 |Atmosphere | Aerosol | Physical properties - primary | Volcanic ash | |
 |Atmosphere | Aerosol | Physical properties - primary | Dust | |
 |Atmosphere | Aerosol | Physical properties - secondary | | |
+|Atmosphere | Gas|  |  | _General questions and discussion:_ [#261](https://github.com/wmo-im/wmds/issues/261)|
+|Atmosphere | Gas| Greenhouse gas |  | |
 |Atmosphere | Gas| Greenhouse gas | CFCs | |
 |Atmosphere | Gas| Greenhouse gas | Halocarbons | |
 |Atmosphere | Gas| Greenhouse gas | Halon | |
@@ -86,12 +88,15 @@ The information of WIGOS is a profile of ISO/OGC Observations and Measurements (
 |Atmosphere | Gas| Greenhouse gas | PFCs| |
 |Atmosphere | Gas| Other gas  | | |
 |Atmosphere | Gas| Ozone | | |
+|Atmosphere | Gas| Reactive gas|  | |
 |Atmosphere | Gas| Reactive gas| Nitrogen containing compounds | |
 |Atmosphere | Gas| Reactive gas| Sulfur containing compounds | |
 |Atmosphere | Gas| Reactive gas| VOC | |
+|Atmosphere | POPs|  | | |
 |Atmosphere | POPs| PAH | | |
 |Atmosphere | POPs| POP | | |
-|Atmosphere | Radionuclide| | | |
+|Atmosphere | Radionuclide| | | _New variables:_ [#212](https://github.com/wmo-im/wmds/issues/212) |
+|Atmosphere | Total Atmospheric Deposition|  | | |
 |Atmosphere | Total Atmospheric Deposition| Inorganic acid | | |
 |Atmosphere | Total Atmospheric Deposition| Inorganic anions | | |
 |Atmosphere | Total Atmospheric Deposition| Inorganic cations | | |
@@ -102,15 +107,15 @@ The information of WIGOS is a profile of ISO/OGC Observations and Measurements (
 ---
 ## Priorities of EG-ACV
 The following issues were identified as priorities: 
-- Definitions of carbon variables (elemental_carbon, equivalent_black_carbon, equivalent_black_carbon_mass, total_carbon)
-[Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168)
-- [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182)
-- [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181)
-- [6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
-- [1-01-01 Inclusion of aerosol speciation from remote sensing](https://github.com/wmo-im/wmds/issues/258) 
-- [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
-- [1-01-01 Add variables for radionuclides](https://github.com/wmo-im/wmds/issues/212)
-- [1-01-01 additional variables](https://github.com/wmo-im/wmds/issues/255)
+- #112 [6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
+- #168 [Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168)
+- #181 [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181)
+- #182 [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182)
+- #212 [1-01-01 Add variables for radionuclides](https://github.com/wmo-im/wmds/issues/212)
+- #255 [1-01-01 additional variables (mostly originating from EBAS)](https://github.com/wmo-im/wmds/issues/255)
+- #257 [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
+- #258 [1-01-01 Inclusion of aerosol typing from remote sensing](https://github.com/wmo-im/wmds/issues/258) 
+- #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261)
 
 For ideas regarding sampling attributes (code tables for e. g. size range), please feel free to edit this page: [Overview of observations and sampling procedures](https://github.com/wmo-im/wmds/wiki/Observations,-observed-variables-and-sampling-procedures)
 
