@@ -41,3 +41,15 @@ The WMO Codes Registry is designed to provide immutable URLs that users and syst
 1. Delete
    * **Not recommended** - results in hard removal of content and the URL returns a 404 
    * programmatic updates do not delete anything, manual action only  
+
+### Preparation of branches
+
+Case: Entry is considered "invalid" ==> remove entry from table  
+
+Case: Entry is considered "retired" ==> remove entry from table  
+
+Case: Entry is superseded by another entry ==> remove entry from table and include the superseded entry in the file `superseded.txt`  
+    Example:  
+> `URL from, URL to`  
+> `https://codes.wmo.int/wmdr/ObservingMethodAtmosphere/260,https://codes.wmo.int/wmdr/ObservingMethodTerrestial/260`
+
