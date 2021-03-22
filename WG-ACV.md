@@ -3,7 +3,8 @@
 ---
 The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS vocabulary for atmospheric composition and make it interoperable with other vocabularies. 
 
-**Volunteers**
+**Members**
+* Jörg Klausen (@joergklausen)
 * Gao Chen (@gaochen-larc)
 * Richard Eckman
 * Franziska Stürzl (@fstuerzl)
