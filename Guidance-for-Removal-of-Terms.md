@@ -51,5 +51,5 @@ Case: Entry is considered "retired" ==> remove entry from table
 Case: Entry is superseded by another entry ==> remove entry from table and include the superseded entry in the file `superseded.txt`  
     Example:  
 > `URL from, URL to`  
-> `https://codes.wmo.int/wmdr/ObservingMethodAtmosphere/260,https://codes.wmo.int/wmdr/ObservingMethodTerrestial/260`
+> `https://codes.wmo.int/wmdr/ObservingMethodAtmosphere/326,https://codes.wmo.int/wmdr/ObservingMethodAtmosphere/183`
 
