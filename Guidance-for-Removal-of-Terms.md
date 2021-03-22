@@ -6,12 +6,12 @@ The WMO Codes Registry is designed to provide immutable URLs that users and syst
 |-------|--------------|
 | Entry needs typographical edits or additional information to add and the notation does not change  | edit entry |
 | Entry needs updates and the concept remains the same, but edits will change the 'notation' that becomes part of the URL | supersede with new entry |
-| Entry needs edits _and_ the fundamental concept or definition changes  | keep entry and create new entry with new concept|
+| Entry needs edits _and_ the fundamental concept or definition changes  | keep entry and create a new entry with new concept|
 | Entry is too broad and needs to be broken up into more precise terms  | keep entry and create new more precise terms (it is impossible to supersede one entry by many)|
-| multiple entries are too narrow and there needs to be a broader term | supersede multiples entries with one entry |
-| two entries represent the same concept | supersede one of them with other | 
+| Multiple entries are too narrow and there needs to be a broader term | supersede multiples entries with one entry |
+| Two entries represent the same concept | supersede one of them with other | 
 | Entry is no longer relevant and there is no substitute  | change status to retired |
-| Entry is _obviously_ wrong or is an error and there is no substitute  | change status to invalid (this should be very rare)|   
+| Entry is _obviously_ wrong or is an error and there is no substitute  | change the status to invalid (this should be very rare)|   
 
 # WMO Codes Registry Details
 ## Status Values 
