@@ -21,7 +21,7 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
 
 ### Next Meeting
 
-31 Mar 2021, 14 UTC
+31 Mar 2021, 13 UTC
 
 #### Agenda:
 1. Progress report on issues
