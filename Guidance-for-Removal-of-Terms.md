@@ -4,14 +4,14 @@ The WMO Codes Registry is designed to provide immutable URLs that users and syst
 
 | Use Case | Recommendation|   
 |-------|--------------|
-| code needs typographical edits or additional information to add and the notation does not change  | edit code |
-| code needs updates and the concept remains the same, but edits will change the 'notation' that becomes part of the URL | supersede with new code|
-| code needs edits _and_ the fundamental concept or definition changes  | keep code and create new code with new concept|
-| code is too broad and needs to be broken up into more precise terms  | keep code and create new more precise terms (it is impossible to supersede one code by many|
-| multiple codes are too narrow and there needs to be broader term | supersede multiples codes with one code |
-| two codes represent the same concept  | supersede one of them| 
-| code is no longer relevant and there is no substitute  | change status to retired |
-| code is _obviously_ wrong or is an error and there is no substitute  | change status to invalid (this should be very rare)|   
+| Entry needs typographical edits or additional information to add and the notation does not change  | edit entry |
+| Entry needs updates and the concept remains the same, but edits will change the 'notation' that becomes part of the URL | supersede with new entry |
+| Entry needs edits _and_ the fundamental concept or definition changes  | keep entry and create new entry with new concept|
+| Entry is too broad and needs to be broken up into more precise terms  | keep entry and create new more precise terms (it is impossible to supersede one entry by many|
+| multiple entries are too narrow and there needs to be a broader term | supersede multiples entries with one entry |
+| two entries represent the same concept | supersede one of them with other | 
+| Entry is no longer relevant and there is no substitute  | change status to retired |
+| Entry is _obviously_ wrong or is an error and there is no substitute  | change status to invalid (this should be very rare)|   
 
 # WMO Codes Registry Details
 ## Status Values 
