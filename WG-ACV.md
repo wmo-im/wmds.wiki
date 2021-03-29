@@ -29,7 +29,7 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
     1. Gas phase variables (RH), (DK):
         - #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261)
         - #253 [1-01-01 Observed variables (atmosphere), corrections](https://github.com/wmo-im/wmds/issues/253), confirmation needed
-    * Variables and methods for remote sensing (JW)
+    1. Variables and methods for remote sensing (JW)
         - #258 [1-01-01 Inclusion of aerosol typing from remote sensing](https://github.com/wmo-im/wmds/issues/258)
         - #263 [Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263)
         - #266 [Lidar in Measurement/Observing Method (atmosphere)](https://github.com/wmo-im/wmds/issues/266) 
