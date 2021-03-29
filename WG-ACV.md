@@ -26,6 +26,13 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
 
 #### Agenda:
 1. Progress report on issues
+    1. Gas phase variables (RH), (DK):
+        - #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261)
+        - #253 [1-01-01 Observed variables (atmosphere), corrections](https://github.com/wmo-im/wmds/issues/253), confirmation needed
+    * Variables and methods for remote sensing (JW)
+        - #258 [1-01-01 Inclusion of aerosol typing from remote sensing](https://github.com/wmo-im/wmds/issues/258)
+        - #263 [Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263)
+        - #266 [Lidar in Measurement/Observing Method (atmosphere)](https://github.com/wmo-im/wmds/issues/266) 
 
 ---
 ## Objectives of WG-ACV
@@ -117,6 +124,10 @@ The following issues were identified as priorities:
 - #257 [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
 - #258 [1-01-01 Inclusion of aerosol typing from remote sensing](https://github.com/wmo-im/wmds/issues/258) 
 - #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261)
+- #263 [Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263)
+- #264 [Height of the top of the PBL](https://github.com/wmo-im/wmds/issues/264)
+- #265 [Cloud variable modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/265)
+- #266 [Lidar in Measurement/Observing Method (atmosphere)](https://github.com/wmo-im/wmds/issues/266)
 
 For ideas regarding sampling attributes (code tables for e. g. size range), please feel free to edit this page: [Overview of observations and sampling procedures](https://github.com/wmo-im/wmds/wiki/Observations,-observed-variables-and-sampling-procedures)
 
