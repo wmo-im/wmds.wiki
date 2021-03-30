@@ -25,6 +25,10 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
 31 Mar 2021, 13 UTC
 
 #### Agenda:
+1. Welcome
+1. Approval of minutes
+1. Vocabulary building
+    - Example: [BODC Vocabulary builder](https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/csmodel/)
 1. Progress report on issues
     1. Gas phase variables (RH), (DK):
         - #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261)
