@@ -34,6 +34,13 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
         - #263 [Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263)
         - #266 [Lidar in Measurement/Observing Method (atmosphere)](https://github.com/wmo-im/wmds/issues/266) 
 
+### Later
+- Progress report (MF)
+    - #181 [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181)
+    - #257 [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
+    - #182 [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182)
+- Presentation on GCMD
+
 ---
 ## Objectives of WG-ACV
 ### Overview
