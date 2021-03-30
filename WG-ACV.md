@@ -124,7 +124,7 @@ The information of WIGOS is a profile of ISO/OGC Observations and Measurements (
 |Atmosphere | Total Atmospheric Deposition| Trace elements | | |
 
 ---
-## Priorities of EG-ACV
+## Priorities of WG-ACV
 The following issues were identified as priorities: 
 - #112 [6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
 - #168 [Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168)
