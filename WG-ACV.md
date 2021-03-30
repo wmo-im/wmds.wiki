@@ -136,8 +136,6 @@ The following issues were identified as priorities:
 - #258 [1-01-01 Inclusion of aerosol typing from remote sensing](https://github.com/wmo-im/wmds/issues/258) 
 - #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261)
 - #263 [Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263)
-- #264 [Height of the top of the PBL](https://github.com/wmo-im/wmds/issues/264)
-- #265 [Cloud variable modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/265)
 - #266 [Lidar in Measurement/Observing Method (atmosphere)](https://github.com/wmo-im/wmds/issues/266)
 
 For ideas regarding sampling attributes (code tables for e. g. size range), please feel free to edit this page: [Overview of observations and sampling procedures](https://github.com/wmo-im/wmds/wiki/Observations,-observed-variables-and-sampling-procedures)
