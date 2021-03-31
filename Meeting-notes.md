@@ -1,7 +1,7 @@
 ### **Meeting, 31.03.2021**
 
 Participants:
-Sebastien Villaume, Dagmar Kubistin,  Gao Chen, Charles Brock, Rebecca Hornbrook, Alex Vermeulen, Jörg Klausen, Franziska Stürzl
+Sebastien Villaume, Dagmar Kubistin, Judd Welton, Gao Chen, Charles Brock, Rebecca Hornbrook, Alex Vermeulen, Jörg Klausen, Franziska Stürzl
 
 **Minutes (Summary)**
 1. Welcome (JK)
@@ -21,7 +21,7 @@ Sebastien Villaume, Dagmar Kubistin,  Gao Chen, Charles Brock, Rebecca Hornbrook
 ### **Meeting, 17.03.2021**
 
 Participants:
-Sebastien Villaume, Gao Chen, Charles Brock, John Nowak, Rebecca Hornbrook, Markus Fiebig, Richard Eckman, Jörg Klausen, Franziska Stürzl
+Sebastien Villaume, Judd Welton, Gao Chen, Charles Brock, John Nowak, Rebecca Hornbrook, Markus Fiebig, Richard Eckman, Jörg Klausen, Franziska Stürzl
 
 **Minutes (Summary)**
 1. Welcome (JK)
