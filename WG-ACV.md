@@ -22,27 +22,17 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
 
 ### Next Meeting
 
-31 Mar 2021, 13 UTC
+26 Apr 2021, 13 UTC
 
 #### Agenda:
 1. Welcome
 1. Approval of minutes
-1. Vocabulary building
-    - Example: [BODC Vocabulary builder](https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/csmodel/)
-1. Progress report on issues
-    1. Gas phase variables (RH), (DK):
-        - #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261)
-        - #253 [1-01-01 Observed variables (atmosphere), corrections](https://github.com/wmo-im/wmds/issues/253), confirmation needed
-    1. Variables and methods for remote sensing (JW)
-        - #258 [1-01-01 Inclusion of aerosol typing from remote sensing](https://github.com/wmo-im/wmds/issues/258)
-        - #263 [Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263)
-        - #266 [Lidar in Measurement/Observing Method (atmosphere)](https://github.com/wmo-im/wmds/issues/266) 
+1. Progress report on issues 
+    1. #181 [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181)
+    1. #257 [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
+    1. #182 [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182)
 
 ### Later
-- Progress report (MF)
-    - #181 [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181)
-    - #257 [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
-    - #182 [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182)
 - Presentation on GCMD
 
 ---
