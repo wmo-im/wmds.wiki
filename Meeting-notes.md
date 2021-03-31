@@ -1,3 +1,23 @@
+### **Meeting, 31.03.2021**
+
+Participants:
+Sebastien Villaume, Dagmar Kubistin,  Gao Chen, Charles Brock, Rebecca Hornbrook, Alex Vermeulen, Jörg Klausen, Franziska Stürzl
+
+**Minutes (Summary)**
+1. Welcome (JK)
+1. Approval of minutes (all)
+1. Vocabulary building
+    - Example: [BODC Vocabulary builder](https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/csmodel/)
+1. Progress report on issues
+    1. Gas phase variables (RH), (DK):
+        - #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261)
+        - #253 [1-01-01 Observed variables (atmosphere), corrections](https://github.com/wmo-im/wmds/issues/253), confirmation needed
+    1. Variables and methods for remote sensing (JW)
+        - #258 [1-01-01 Inclusion of aerosol typing from remote sensing](https://github.com/wmo-im/wmds/issues/258)
+        - #263 [Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263)
+        - #266 [Lidar in Measurement/Observing Method (atmosphere)](https://github.com/wmo-im/wmds/issues/266)
+---
+
 ### **Meeting, 17.03.2021**
 
 Participants:
