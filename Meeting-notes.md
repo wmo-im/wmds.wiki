@@ -87,6 +87,18 @@ WIGOS information model: vocabulary consists of meaningful combinations of "doma
 
         - #263 [Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263)
 
+            OSCAR Requirements variables: https://www.wmo-sat.info/oscar/variables
+
+            (JW) Issue is closely related to the issues set up by Markus Fiebig ([#173](https://github.com/wmo-im/wmds/issues/173), [#181](https://github.com/wmo-im/wmds/issues/181)). There are too many information in the variable name (modifiers, layer); as a data provider it is difficult to determine which variable to use.
+
+            (GC) Variable "Aerosol Effective Radius" (6.) should be renamed to "Aerosol Effective Size" (less specific)
+
+            (JK) agrees that "Vertical Distribution of Properties" (5.) should be removed (or provided with a meaningful definition, if possible). Regarding OSCAR Requirements, there will never be a requirement for all elements in the WIGOS code lists for Observed variables. The OSCAR Requirements variables are a subset of the Observed variables.
+
+            (JW) stresses the difficulty for a user to find a suitable variable if they are not defined and do not have an entry in the requirements table. 
+
+            (JK) Observed layer (new table proposed in [#185](https://github.com/wmo-im/wmds/issues/185)) has some overlap to the existing table "[Geometry](https://codes.wmo.int/wmdr/Geometry)" with entries "Point", "Line", "Area", "Volume", "Vertical profile", "Total column". The observed layer could be an additional attribute indicating where the measurement was made.          
+
         - #266 [Lidar in Measurement/Observing Method (atmosphere)](https://github.com/wmo-im/wmds/issues/266)
 
             (JK) Issue is caused by path structure of method table intended to simplify the search for methods in OSCAR/Surface.
