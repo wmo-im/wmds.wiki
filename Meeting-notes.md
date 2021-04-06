@@ -5,13 +5,48 @@ Sebastien Villaume, Dagmar Kubistin, Judd Welton, Gao Chen, Charles Brock, Rebec
 
 **Minutes (Summary)**
 1. Welcome (JK)
+
+    (JK) introduces Alex Vermeulen as Chair of WMO GAW SAG on Greenhouse Gases
+
 1. Approval of minutes (all)
+
 1. Vocabulary building
     - Example: [BODC Vocabulary builder](https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/csmodel/)
+
+        (JK) BODC vocabulary builder is a useful tool to build terms by combining various elements of a term (e.g. chemical substance, matrix, sample preparation), similar to the approach in WIGOS.
+WIGOS information model: vocabulary consists of meaningful combinations of "domain" + "variable" as observed variables, listed in the codes registry. The subdomains are not visible in the registry, only in [OSCAR/Surface](https://oscar.wmo.int/surface) or in the csv files on GitHub)
+ 
+        |Domain|Codes Registry Table| csv Table on GitHub (master)|
+        |---|---|---|
+        |Atmosphere|https://codes.wmo.int/wmdr/ObservedVariableAtmosphere|https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-01.csv|
+        |Earth|https://codes.wmo.int/wmdr/ObservedVariableEarth|https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-02.csv|
+        |Ocean|https://codes.wmo.int/wmdr/ObservedVariableOcean|https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-03.csv|
+        |OuterSpace|https://codes.wmo.int/wmdr/ObservedVariableOuterSpace|https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-04.csv|
+        |Terrestial|https://codes.wmo.int/wmdr/ObservedVariableTerrestrial|https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-05.csv|
+
+        Our intention is to improve the equation **observed variable = domain x subdomain(s) x variable** with the constraint to the domain "atmosphere".
+
 1. Progress report on issues
+
     1. Gas phase variables (RH), (DK):
         - #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261)
+
+            (GC) mentions grouping in [Global Change Master Directory (GCMD) Keywords](https://earthdata.nasa.gov/earth-observation-data/find-data/idn/gcmd-keywords) and  [GCMD Keyword Viewer](https://gcmd.earthdata.nasa.gov/KeywordViewer/scheme/all?gtm_scheme=all)
+
+            Issue: Identification of constituents; flexibility is important, users need to be able to find the same variable using different names. One possible solution is to have CAS numbers as unique identifiers.
+
+            (RH) Goals: harmonise and normalise vocabulary to improve the searchability and usability for the end user.
+
+            (DK) searchability: focus on the user, who defines how he is looking for a variable
+
+            (RH) table is a living document, people continuously need new variables, driven by what is measured
+
+            (JK) addition of new terms is possible - with a time lag of approx. 6 months due to the fast track procedure  
+
         - #253 [1-01-01 Observed variables (atmosphere), corrections](https://github.com/wmo-im/wmds/issues/253), confirmation needed
+
+            (DK) will take a look at it.
+
     1. Variables and methods for remote sensing (JW)
         - #258 [1-01-01 Inclusion of aerosol typing from remote sensing](https://github.com/wmo-im/wmds/issues/258)
         - #263 [Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263)
