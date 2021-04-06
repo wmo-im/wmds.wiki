@@ -13,20 +13,20 @@ Sebastien Villaume, Dagmar Kubistin, Judd Welton, Gao Chen, Charles Brock, Rebec
 1. Vocabulary building
     - Example: [BODC Vocabulary builder](https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/csmodel/)
 
-        (JK) BODC vocabulary builder is a useful tool to build terms by combining various elements of a term (e.g. chemical substance, matrix, sample preparation), similar to the approach in WIGOS.
+    (JK) BODC vocabulary builder is a useful tool to build terms by combining various elements of a term (e.g. chemical substance, matrix, sample preparation), similar to the approach in WIGOS.
 WIGOS information model: vocabulary consists of meaningful combinations of "domain" + "variable" as observed variables, listed in the codes registry. The subdomains are not visible in the registry, only in [OSCAR/Surface](https://oscar.wmo.int/surface) or in the csv files on GitHub)
  
-        |Domain|Codes Registry Table| csv Table on GitHub (master)|
-        |---|---|---|
-        |Atmosphere|https://codes.wmo.int/wmdr/ObservedVariableAtmosphere|https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-01.csv|
-        |Earth|https://codes.wmo.int/wmdr/ObservedVariableEarth|https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-02.csv|
-        |Ocean|https://codes.wmo.int/wmdr/ObservedVariableOcean|https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-03.csv|
-        |OuterSpace|https://codes.wmo.int/wmdr/ObservedVariableOuterSpace|https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-04.csv|
-        |Terrestial|https://codes.wmo.int/wmdr/ObservedVariableTerrestrial|https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-05.csv|
+    |Domain|Codes Registry Table| csv Table on GitHub (master)|
+    |---|---|---|
+    |Atmosphere|https://codes.wmo.int/wmdr/ObservedVariableAtmosphere|https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-01.csv|
+    |Earth|https://codes.wmo.int/wmdr/ObservedVariableEarth|https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-02.csv|
+    |Ocean|https://codes.wmo.int/wmdr/ObservedVariableOcean|https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-03.csv|
+    |OuterSpace|https://codes.wmo.int/wmdr/ObservedVariableOuterSpace|https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-04.csv|
+    |Terrestial|https://codes.wmo.int/wmdr/ObservedVariableTerrestrial|https://github.com/wmo-im/wmds/blob/master/tables_en/1-01-05.csv|
 
-        Our intention is to improve the equation **observed variable = domain x subdomain(s) x variable** with the constraint to the domain "atmosphere".
+    Our intention is to improve the equation **observed variable = domain x subdomain(s) x variable** with the constraint to the domain "atmosphere".
 
-        (AV) refers to mapping effort made by the working group I-ADOPT (InteroperAble Descriptions of Observable Property Terminology, [case statement](https://www.rd-alliance.org/sites/default/files/I-ADOPT%20WG%20case%20statement_1.pdf))
+    (AV) refers to mapping effort made by the working group I-ADOPT (InteroperAble Descriptions of Observable Property Terminology, [case statement](https://www.rd-alliance.org/sites/default/files/I-ADOPT%20WG%20case%20statement_1.pdf))
 
 1. Progress report on issues
 
