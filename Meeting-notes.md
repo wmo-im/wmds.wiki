@@ -26,6 +26,8 @@ WIGOS information model: vocabulary consists of meaningful combinations of "doma
 
         Our intention is to improve the equation **observed variable = domain x subdomain(s) x variable** with the constraint to the domain "atmosphere".
 
+        (AV) refers to mapping effort made by the working group I-ADOPT (InteroperAble Descriptions of Observable Property Terminology, [case statement](https://www.rd-alliance.org/sites/default/files/I-ADOPT%20WG%20case%20statement_1.pdf))
+
 1. Progress report on issues
 
     1. Gas phase variables (RH), (DK):
@@ -47,7 +49,7 @@ WIGOS information model: vocabulary consists of meaningful combinations of "doma
 
             (JK) Revision of paths is necessary if the distinction between "Greenhouse Gas" and "Reactive Gas" is not meaningful. Alternative approach?
 
-            (GC),(CB) in favour of introducing tags instead of a fixed hierarchy  
+            (GC), (CB) in favour of introducing tags instead of a fixed hierarchy  
 
             (JK) Consequence is a radical change from a tree structure to a "skos-like" structure, which is significantly more challenging in terms of implementation. We need a decision considering costs and benefits!
 
@@ -63,16 +65,35 @@ WIGOS information model: vocabulary consists of meaningful combinations of "doma
 
             (AV) proposes to include tags in the description in a fixed structure, e.g. encoded in json for harvesting information.
 
-            (JK) Action item: Explore the possibility of adding tags to the description and how to deal with that in OSCAR.
+            (JK) Action items: Explore the possibility of adding tags to the description and how to deal with that in OSCAR, establish and review a vocabulary of terms, which can also be growing in the future. 
+
+            (RH), (DK) are assigened on GitHub to bring the issue forward considering our results from today's discussion.
 
         - #253 [1-01-01 Observed variables (atmosphere), corrections](https://github.com/wmo-im/wmds/issues/253), confirmation needed
 
             (DK) will take a look at it.
 
     1. Variables and methods for remote sensing (JW)
+
         - #258 [1-01-01 Inclusion of aerosol typing from remote sensing](https://github.com/wmo-im/wmds/issues/258)
+
+            (JW) Purpose: Introduce variables for aerosol types into the code list. In the communities there is no consensus regarding names and definitions.
+
+            (JK) What is the actual endpoint of the observation, "Aerosol Type" or a specific type e.g. "Aerosol Type Marine"? If you are making an observation of aerosol types resulting in a time series with certain fractions of smoke, dust, marine, then I would only add "Aerosol Type" as an Observed variable. 
+
+            (JW) Aerosol types are retrieved from remote sensing by considering optical parameters. Adding "Aerosol Type" to the code list could work.
+
+            (JK) assigns (JW) to review the updates in the branch.
+
         - #263 [Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263)
+
         - #266 [Lidar in Measurement/Observing Method (atmosphere)](https://github.com/wmo-im/wmds/issues/266)
+
+            (JK) Issue is caused by path structure of method table intended to simplify the search for methods in OSCAR/Surface.
+
+            (JW) From a data provider's perspective the grouping makes the choice of a method more difficult.
+
+            _further discussion postponed to next meeting_       
 ---
 
 ### **Meeting, 17.03.2021**
