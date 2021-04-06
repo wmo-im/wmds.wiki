@@ -41,7 +41,29 @@ WIGOS information model: vocabulary consists of meaningful combinations of "doma
 
             (RH) table is a living document, people continuously need new variables, driven by what is measured
 
-            (JK) addition of new terms is possible - with a time lag of approx. 6 months due to the fast track procedure  
+            (JK) addition of new terms is possible - with a time lag of approx. 6 months due to the fast track procedure.  What we need to resolve today: elements in the path, that have been put in question, namely the subdivision into "Greenhouse Gas", "Reactive Gas", "Ozone" and "Other Gas" with their respective subgroups. (Purpose: improve searchability by breaking down a long list of species into smaller parts)
+
+            (AV) The category "Reactive Gases" is arbitrary - reactivty depends on the time scale... Subdividions only represent the SAG groups on an organisational level and support the search for variables. 
+
+            (JK) Revision of paths is necessary if the distinction between "Greenhouse Gas" and "Reactive Gas" is not meaningful. Alternative approach?
+
+            (GC),(CB) in favour of introducing tags instead of a fixed hierarchy  
+
+            (JK) Consequence is a radical change from a tree structure to a "skos-like" structure, which is significantly more challenging in terms of implementation. We need a decision considering costs and benefits!
+
+            (AV) SAG is not against changing the groups. From an architectural point of view, the WMO codes registry should allow the implementation of skos concepts via sparql to enable tagging.   
+
+            (JK) Even though the tool allows it, changes in the codes registry (hosted by UK Met Office) are not to be expected soon. At the moment, we can only work on name, notation and description. 
+
+            |element | purpose/structure|
+            |---|---|
+            |notation| unique id across all domains|
+            |name (= label)| chemical formula (some names)|
+            |description (= definition) |IUPAC: ..., PubChem CID: ..., CAS Number: ... (not yet included)
+
+            (AV) proposes to include tags in the description in a fixed structure, e.g. encoded in json for harvesting information.
+
+            (JK) Action item: Explore the possibility of adding tags to the description and how to deal with that in OSCAR.
 
         - #253 [1-01-01 Observed variables (atmosphere), corrections](https://github.com/wmo-im/wmds/issues/253), confirmation needed
 
