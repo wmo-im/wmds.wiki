@@ -22,15 +22,21 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
 
 ### Next Meeting
 
-26 Apr 2021, 13 UTC
+26 Apr 2021, 13 - 14.30 UTC
 
 #### Agenda:
-1. Welcome
-1. Approval of minutes
+1. Welcome (5')
+1. Approval of minutes (5')
+1. Review: new structure of atmosphere vocabulary (tagging approach) (30')
+    - Matrices and tags
+    - Consequences for code table ObservedVariablesAtmosphere and representation in OSCAR/Surface
+    - Discussion
 1. Progress report on issues 
-    1. #181 [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181)
-    1. #257 [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
-    1. #182 [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182)
+    1. #181 [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181) (MF)
+    1. #257 [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257) (MF)
+    1. #182 [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182) (MF)
+    1. #269 [Creation of a Wavelength feature type](https://github.com/wmo-im/wmds/issues/269) (JW)
+    1. #270 [6-01-01 Creation of a new code table ParticleSizeRange](https://github.com/wmo-im/wmds/issues/270) (FS, GC)
 
 ### Later
 - Presentation on GCMD
