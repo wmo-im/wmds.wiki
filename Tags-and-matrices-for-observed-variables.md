@@ -47,25 +47,25 @@ Soil||||||x|
 |Total deposition||x|||||
 
 ## Matrix tags
-|Tag |Gas phase |Particle phase |Aerosol |Dry deposition |Wet deposition |Total deposition |
-|---|---|---|---|---|---|---|
-|Greenhouse Gas|x||||||
-|Reactive Gas|x||||||
-|VOC|x||||||
-|POP|x|x|x|x|x|x|
-|PAH|x|x|x|x|x|x|
-|Alkane|x||||||
-|Alkene|x||||||
-|Alkyne|x||||||
-|Inorganic anions||x|||||
-|Inorganic cations||x|||||
-|Major inorganic components||x|||||
-|Organic anions||x|||||
-|Organic cations||x|||||
-|Trace elements||x|x|x|x|x|
-Carbon species|x|x|||||
-Nitrogen containing compound|x|x|||||
-Phosporus containing compond|x|x|||||
-Sulphur containing compond||x|||||
-Inrganic acid|||||x|x|
-Organic acid|||||x|x|
+|Tag |Definition|Gas phase |Particle phase |Aerosol |Dry deposition |Wet deposition |Total deposition |
+|---|---|---|---|---|---|---|---|
+|Greenhouse Gas||x||||||
+|Reactive Gas||x||||||
+|VOC||x||||||
+|POP||x|x|x|x|x|x|
+|PAH||x|x|x|x|x|x|
+|Alkane||x||||||
+|Alkene||x||||||
+|Alkyne||x||||||
+|Inorganic anions|||x|||||
+|Inorganic cations|||x|||||
+|Major inorganic components|||x|||||
+|Organic anions|||x|||||
+|Organic cations|||x|||||
+|Trace elements|||x|x|x|x|x|
+Carbon species||x|x|||||
+Nitrogen containing compound||x|x|||||
+Phosporus containing compond||x|x|||||
+Sulphur containing compond|||x|||||
+Inrganic acid||||||x|x|
+Organic acid||||||x|x|
