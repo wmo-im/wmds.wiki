@@ -1,3 +1,6 @@
+# Concept
+
+# Vocabulary
 ## Domains
 
 |Domain|Definition|
