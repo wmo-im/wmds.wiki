@@ -85,7 +85,7 @@ Terrestrial|
 |Temperature||x|||||
 |Visibility||x|||||
 |Wind||x||x|||
-|Basic Physical Properties||||x|||
+|Physical Properties||||x|||
 |Biology|||||x|||
 |Cryosphere||||x||x|
 |Currents||||x|||
@@ -97,6 +97,13 @@ Terrestrial|
 |River||||||x|
 |Land surface||||||x|
 |Soil||||||x|
+
+Tags with sub-tags:
+- Bioaerosols: {Pollen: {...}, Fungi}
+- Clouds: {Position, Ice, Liquid water, Type, Optical properties}
+- Lightning: {Position}
+- Ratiation: {Solar, IR, UV}
+- Visibility: {Obscurations}
 
 ## Matrices 
 |Matrix |Definition| Atmosphere |Earth |Ocean |Outer Space |Terrestrial |
@@ -131,3 +138,9 @@ Terrestrial|
 |Sulphur containing compond|||x|||||
 |Inrganic acid||||||x|x|
 |Organic acid||||||x|x|
+|Physical Properties|||x||||
+|Optical Properties||||x|||
+
+
+Tags with sub-tags:
+- Greenhouse Gas: {CFC, HFC, HCFC, Halon, Halocarbon, PFC}
