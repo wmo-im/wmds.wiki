@@ -13,6 +13,17 @@ Tags are categories that group variables on domain or matrix level. To maintain 
 |Chemical composition|[id]|[molecular formula (names)] in [matrix] |IUPAC: [...], PubChem CID: [...], CAS Number: [...] {"tags": {[...]}}
 
 ### Examples
+**Variable: Direct solar radiation**
+- current path structure
+    |notation|path|
+    |---|---|
+    572|\Atmosphere\Radiation\Solar\Direct solar radiation
+- new approach with tags:
+    domain: atmosphere, no matrix, tag: Radiation: {Solar}
+    |notation|name|description|
+    |---|---|---|
+    |572|Direct solar radiation| {"tags": {"Radiation": {"Solar"}}}|
+
 
 **Variable: Cl-**
 - variables, which are currently in the code list:
@@ -25,7 +36,7 @@ Tags are categories that group variables on domain or matrix level. To maintain 
     617|\Atmosphere\Aerosol\Composition\Inorganic anions\Chloride (Cl-), total aerosol
     539|\Atmosphere\Total Atmospheric Deposition\Inorganic anions\Chloride (Cl-)
 - new approach
-    1.  domain: atmosphere, matrix: Particle phase, tags: Inorganic anions
+    1. domain: atmosphere, matrix: Particle phase, tags: Inorganic anions
     1. domain: atmosphere, matrix: Total deposition, tags: Inorganic anions
 
     |notation|name|description|
