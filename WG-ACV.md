@@ -35,7 +35,6 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
     1. #181 [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181) (MF)
     1. #257 [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257) (MF)
     1. #182 [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182) (MF)
-    1. #269 [Creation of a Wavelength feature type](https://github.com/wmo-im/wmds/issues/269) (JW)
     1. #270 [6-01-01 Creation of a new code table ParticleSizeRange](https://github.com/wmo-im/wmds/issues/270) (FS, GC)
 
 ### Later
