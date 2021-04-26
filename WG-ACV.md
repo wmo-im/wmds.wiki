@@ -13,7 +13,7 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
 * Dagmar Kubistin (@dkubisti) 
 * Rebecca Hornbrook (@rhornbrook)
 * John Nowak (@jbnowak-larc)
-* Charles Brock
+* Charles Brock (@charlesabrock) 
 * Ellsworth Judd Welton (@ejwelton)
 ---
 ## Meetings
