@@ -28,7 +28,7 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
 1. Welcome (5')
 1. Approval of minutes (5')
 1. Review: new structure of atmosphere vocabulary (tagging approach) (30')
-    - Matrices and tags
+    - [Matrices and tags](https://github.com/wmo-im/wmds/wiki/Tags-and-matrices-for-observed-variables)
     - Consequences for code table ObservedVariablesAtmosphere and representation in OSCAR/Surface
     - Discussion
 1. Progress report on issues 
