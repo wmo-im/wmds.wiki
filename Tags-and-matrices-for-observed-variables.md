@@ -1,4 +1,38 @@
 # Concept
+An observed variable is defined by the following equation: Observed variable = Domain x Matrix x Tags x Species. A chemical species appears multiple times in the list of observed variables, when it can occur in more than one domain or matrix. The existing path structure will be replaced by tags to prevent abiguities in the categorisation but still allow the user to search for certain groups of variables.  
+
+There are five domains provided by the WIGOS vocabulary. They have different tables in the codes registry, but the entries have unique ids over all tables.
+A "matrix" in this context is the medium to which the observation or measurment refer to. Same species in different matrices go into the code list as different observed variables with individual ids. To avoid confusion, the label (= name) or description of an observed variable should contain information on the matrix.
+Tags are categories that group variables on domain or matrix level. To maintain the hierarchical structure the tags can be nested. 
+
+### Syntax
+
+||notation|name|description|
+|---|---|---|---|
+|General|[id]|[variable name (quantity)]|[definition]  {"tags": {[...]}}
+|Chemical composition|[id]|[molecular formula (names)] in [matrix] |IUPAC: [...], PubChem CID: [...], CAS Number: [...] {"tags": {[...]}}
+
+### Examples
+
+Variable (species): Cl-
+- variables, which are currently in the code list:
+
+    |notation|path|
+    |---|---|
+    614|\Atmosphere\Aerosol\Composition\Inorganic anions\Chloride (Cl-), PM1
+    615|\Atmosphere\Aerosol\Composition\Inorganic anions\Chloride (Cl-), PM10
+    616|\Atmosphere\Aerosol\Composition\Inorganic anions\Chloride (Cl-), PM2.5
+    617|\Atmosphere\Aerosol\Composition\Inorganic anions\Chloride (Cl-), total aerosol
+    539|\Atmosphere\Total Atmospheric Deposition\Inorganic anions\Chloride (Cl-)
+- new approach
+    1.  domain: atmosphere, matrix: Particle phase, tags: Inorganic anions
+    1. domain: atmosphere, matrix: Total deposition, tags: Inorganic anions
+
+    |notation|name|description|
+    |---|---|---|
+    |new id|Chloride (Cl-) in particle phase|IUPAC: chloride, PubChem CID: 312, CAS Number: 16887-00-6 {"tags": {"Inorganic anions"}}|
+    |539|Chloride (Cl-) in total deposition|IUPAC: chloride, PubChem CID: 312, CAS Number: 16887-00-6 {"tags": {"Inorganic anions"}}|
+
 
 # Vocabulary
 ## Domains
