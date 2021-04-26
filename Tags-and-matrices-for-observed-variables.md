@@ -1,5 +1,5 @@
 # Concept
-An observed variable is defined by the following equation: Observed variable = Domain x Matrix x Tags x Species. A chemical species appears multiple times in the list of observed variables, when it can occur in more than one domain or matrix. The existing path structure will be replaced by tags to prevent abiguities in the categorisation but still allow the user to search for certain groups of variables.  
+An observed variable is defined by the following equation: **Observed variable = Domain x Matrix x Species** (with a unique id/notation). A chemical species appears multiple times in the list of observed variables, when it can occur in more than one domain or matrix. The existing path structure will be replaced by tags to prevent abiguities in the categorisation but still allow the user to search for certain groups of variables.  
 
 There are five domains provided by the WIGOS vocabulary. They have different tables in the codes registry, but the entries have unique ids over all tables.
 A "matrix" in this context is the medium to which the observation or measurment refer to. Same species in different matrices go into the code list as different observed variables with individual ids. To avoid confusion, the label (= name) or description of an observed variable should contain information on the matrix.
