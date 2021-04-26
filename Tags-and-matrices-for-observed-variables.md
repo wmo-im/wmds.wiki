@@ -86,17 +86,17 @@ Terrestrial|
 |Visibility||x|||||
 |Wind||x||x|||
 |Basic Physical Properties||||x|||
-Biology|||||x|||
-Cryosphere||||x||x|
-Currents||||x|||
-Topography||||x|||
-Transmissivity||||x|||
-Waves||||x|||
-Ground water||||||x|
-Lake||||||x|
-River||||||x|
-Land surface||||||x|
-Soil||||||x|
+|Biology|||||x|||
+|Cryosphere||||x||x|
+|Currents||||x|||
+|Topography||||x|||
+|Transmissivity||||x|||
+|Waves||||x|||
+|Ground water||||||x|
+|Lake||||||x|
+|River||||||x|
+|Land surface||||||x|
+|Soil||||||x|
 
 ## Matrices per domain
 |Matrix |Definition| Atmosphere |Earth |Ocean |Outer Space |Terrestrial |
@@ -125,9 +125,9 @@ Soil||||||x|
 |Organic anions|||x|||||
 |Organic cations|||x|||||
 |Trace elements|||x|x|x|x|x|
-Carbon species||x|x|||||
-Nitrogen containing compound||x|x|||||
-Phosporus containing compond||x|x|||||
-Sulphur containing compond|||x|||||
-Inrganic acid||||||x|x|
-Organic acid||||||x|x|
+|Carbon species||x|x|||||
+|Nitrogen containing compound||x|x|||||
+|Phosporus containing compond||x|x|||||
+|Sulphur containing compond|||x|||||
+|Inrganic acid||||||x|x|
+|Organic acid||||||x|x|
