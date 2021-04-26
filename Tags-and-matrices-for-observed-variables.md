@@ -98,7 +98,7 @@ Terrestrial|
 |Land surface||||||x|
 |Soil||||||x|
 
-## Matrices per domain
+## Matrices 
 |Matrix |Definition| Atmosphere |Earth |Ocean |Outer Space |Terrestrial |
 |---|---|---|---|---|---|---|
 |Gas phase||x|x|x|x|x|
