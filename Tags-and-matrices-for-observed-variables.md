@@ -14,7 +14,7 @@ Tags are categories that group variables on domain or matrix level. To maintain 
 
 ### Examples
 
-Variable (species): Cl-
+**Variable: Cl-**
 - variables, which are currently in the code list:
 
     |notation|path|
@@ -30,8 +30,22 @@ Variable (species): Cl-
 
     |notation|name|description|
     |---|---|---|
-    |new id|Chloride (Cl-) in particle phase|IUPAC: chloride, PubChem CID: 312, CAS Number: 16887-00-6 {"tags": {"Inorganic anions"}}|
-    |539|Chloride (Cl-) in total deposition|IUPAC: chloride, PubChem CID: 312, CAS Number: 16887-00-6 {"tags": {"Inorganic anions"}}|
+    |new id|Cl- (chloride) in particle phase|IUPAC: chloride, PubChem CID: 312, CAS Number: 16887-00-6 {"tags": {"Inorganic anions"}}|
+    |539|Cl- (chloride) in total deposition|IUPAC: chloride, PubChem CID: 312, CAS Number: 16887-00-6 {"tags": {"Inorganic anions"}}|
+
+**Variable: CH4**
+- variables, which is currently in the code list:
+
+    |notation|path|
+    |---|---|
+    192| \Atmosphere\Gas\Greenhouse Gas\CH4
+
+- new approach
+    1.  domain: atmosphere, matrix: Gas phase, tags: Greenhouse gas, Reactive gas, VOC, Alkane
+
+    |notation|name|description|
+    |---|---|---|
+    |new id|CH4 (methane) in gas phase|IUPAC: methane, PubChem CID: 297, CAS Number: 74-82-8 {"tags": {"Greenhouse gas", "Reactive gas", "VOC", "Alkane"}}|
 
 
 # Vocabulary
