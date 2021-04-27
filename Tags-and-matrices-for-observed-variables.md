@@ -56,7 +56,7 @@ Tags are categories that group variables on domain or matrix level. To maintain 
 
     |notation|name|description|
     |---|---|---|
-    |new id|CH4 (methane) in gas phase|IUPAC: methane, PubChem CID: 297, CAS Number: 74-82-8 {"tags": {"Greenhouse gas", "Reactive gas", "VOC", "Alkane"}}|
+    |192|CH4 (methane) in gas phase|IUPAC: methane, PubChem CID: 297, CAS Number: 74-82-8 {"tags": {"Greenhouse gas", "Reactive gas", "VOC", "Alkane"}}|
 
 
 # Vocabulary
