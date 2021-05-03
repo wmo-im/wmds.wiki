@@ -113,7 +113,9 @@ Tags with sub-tags:
 |Aerosol|Gas + particle phase|x|||||
 |Dry deposition||x|||||
 |Wet deposition||x|||||
-|Total deposition||x|||||
+|Total deposition|Dry + wet deposition|x|||||
+|Cloud particle|Ice + liquid cloud droplets|x|||||
+|...|||||||
 
 ## Matrix tags
 |Tag |Definition|Gas phase |Particle phase |Aerosol |Dry deposition |Wet deposition |Total deposition |
