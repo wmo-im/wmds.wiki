@@ -147,4 +147,4 @@ Tags with sub-tags:
 
 
 _Tags with sub-tags:_
-_- Greenhouse Gas: {CFC, HFC, HCFC, Halon, Halocarbon, PFC}_
+- _Greenhouse Gas: {CFC, HFC, HCFC, Halon, Halocarbon, PFC}_
