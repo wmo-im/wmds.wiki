@@ -119,6 +119,8 @@ Tags with sub-tags:
 |Cloud particle|Ice + liquid cloud droplets|x|||||
 |...|||||||
 
+Issue [#278 1-06-02 New code list "Matrix"](https://github.com/wmo-im/wmds/issues/278) contains a proposal to include this table in the WIGOS Metadata Standard in Category 1: Observed variable.
+
 ## Matrix tags
 |Tag |Definition|Gas phase |Particle phase |Aerosol |Dry deposition |Wet deposition |Total deposition |
 |---|---|---|---|---|---|---|---|
