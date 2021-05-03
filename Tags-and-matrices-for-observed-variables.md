@@ -70,6 +70,8 @@ Ocean|
 Outer Space|
 Terrestrial|
 
+Issue [#277 1-06-01 New code list "Domain"](https://github.com/wmo-im/wmds/issues/277) contains a proposal to include this table in the WIGOS Metadata Standard in Category 1: Observed variable.
+
 ## Domain tags
 
 |Tag |Definition|Atmosphere |Earth |Ocean |Outer Space |Terrestrial |
