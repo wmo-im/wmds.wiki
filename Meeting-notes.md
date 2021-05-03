@@ -12,6 +12,13 @@ Sebastien Villaume, Dagmar Kubistin, Markus Fiebig, Judd Welton, Gao Chen, Charl
     - [Matrices and tags](https://github.com/wmo-im/wmds/wiki/Tags-and-matrices-for-observed-variables)
     - Consequences for code table ObservedVariablesAtmosphere and representation in OSCAR/Surface
     - Discussion (for comments use issue [#273](https://github.com/wmo-im/wmds/issues/273))
+
+    Conclusions:
+    - A unique observed variable is defined by the following equation **Observerd variable = domain x matrix x species** and gets a notation (unique id)
+    - Tags do not affect the identity of a variable, but represent certain "baskets" in which the variables can be sorted.
+    - Avoid mix of definitions and tags in the description, no combination of json and csv format in the tables on GitHub
+    - (AM) recommends a new column for tags on GitHub (instead of paths?) or allow multiple tags for one observed variable; no mix between hierarchy and tags
+
 1. Progress report on issues _postponed_
     1. #181 [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181) (MF)
     1. #257 [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257) (MF)
