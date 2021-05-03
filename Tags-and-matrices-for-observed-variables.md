@@ -3,7 +3,7 @@ An observed variable is defined by the following equation: **Observed variable =
 
 There are five domains provided by the WIGOS vocabulary. They have different tables in the codes registry, but the entries have unique ids over all tables.
 A "matrix" in this context is the medium to which the observation or measurment refer to. Same species in different matrices go into the code list as different observed variables with individual ids. To avoid confusion, the label (= name) or description of an observed variable should contain information on the matrix.
-Tags are categories that group variables on domain or matrix level. To maintain the hierarchical structure the tags can be nested. 
+Tags are categories that group variables on domain or matrix level. _To maintain the hierarchical structure the tags can be nested._
 
 ### Syntax
 
@@ -146,5 +146,5 @@ Tags with sub-tags:
 |Optical Properties||||x|||
 
 
-Tags with sub-tags:
-- Greenhouse Gas: {CFC, HFC, HCFC, Halon, Halocarbon, PFC}
+_Tags with sub-tags:_
+_- Greenhouse Gas: {CFC, HFC, HCFC, Halon, Halocarbon, PFC}_
