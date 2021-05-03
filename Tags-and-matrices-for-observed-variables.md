@@ -110,7 +110,7 @@ Tags with sub-tags:
 |---|---|---|---|---|---|---|
 |Gas phase||x|x|x|x|x|
 |Particle phase||x|x|x|x|x|
-|Aerosol||x|||||
+|Aerosol|Gas + particle phase|x|||||
 |Dry deposition||x|||||
 |Wet deposition||x|||||
 |Total deposition||x|||||
