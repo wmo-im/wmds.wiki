@@ -7,10 +7,11 @@ Tags are categories that group variables on domain or matrix level. _To maintain
 
 ### Syntax
 
-||notation|name|description|
-|---|---|---|---|
-|General|[id]|[variable name (quantity)]|[definition]  {"tags": {[...]}}
-|Chemical composition|[id]|[molecular formula (names)] in [matrix] |IUPAC: [...], PubChem CID: [...], CAS Number: [...] {"tags": {[...]}}
+||notation|name|description|tags|
+|---|---|---|---|---|
+|General|[id]|[variable name (quantity)]|[definition] |[tag1, tag2,...]|
+|Chemical composition|[id]|[molecular formula (names)] in [matrix] |IUPAC: [...], PubChem CID: [...], CAS Number: [...]|[tag1, tag2,...]|
+
 
 ### Examples
 **Variable: Direct solar radiation**
@@ -20,9 +21,9 @@ Tags are categories that group variables on domain or matrix level. _To maintain
     572|\Atmosphere\Radiation\Solar\Direct solar radiation
 - new approach with tags:
     domain: atmosphere, no matrix, tag: Radiation: {Solar}
-    |notation|name|description|
-    |---|---|---|
-    |572|Direct solar radiation| {"tags": {"Radiation": {"Solar"}}}|
+    |notation|name|description|tags|
+    |---|---|---|---|
+    |572|Direct solar radiation| |Radiation, Solar|
 
 
 **Variable: Cl-**
@@ -39,10 +40,10 @@ Tags are categories that group variables on domain or matrix level. _To maintain
     1. domain: atmosphere, matrix: Particle phase, tags: Inorganic anions
     1. domain: atmosphere, matrix: Total deposition, tags: Inorganic anions
 
-    |notation|name|description|
-    |---|---|---|
-    |new id|Cl- (chloride) in particle phase|IUPAC: chloride, PubChem CID: 312, CAS Number: 16887-00-6 {"tags": {"Inorganic anions"}}|
-    |539|Cl- (chloride) in total deposition|IUPAC: chloride, PubChem CID: 312, CAS Number: 16887-00-6 {"tags": {"Inorganic anions"}}|
+    |notation|name|description|tags|
+    |---|---|---|---|
+    |new id|Cl- (chloride) in particle phase|IUPAC: chloride, PubChem CID: 312, CAS Number: 16887-00-6|Inorganic anions|
+    |539|Cl- (chloride) in total deposition|IUPAC: chloride, PubChem CID: 312, CAS Number: 16887-00-6| Inorganic anions|
 
 **Variable: CH4**
 - variables, which is currently in the code list:
@@ -54,9 +55,9 @@ Tags are categories that group variables on domain or matrix level. _To maintain
 - new approach
     1.  domain: atmosphere, matrix: Gas phase, tags: Greenhouse gas, Reactive gas, VOC, Alkane
 
-    |notation|name|description|
-    |---|---|---|
-    |192|CH4 (methane) in gas phase|IUPAC: methane, PubChem CID: 297, CAS Number: 74-82-8 {"tags": {"Greenhouse gas", "Reactive gas", "VOC", "Alkane"}}|
+    |notation|name|description|tags|
+    |---|---|---|---|
+    |192|CH4 (methane) in gas phase|IUPAC: methane, PubChem CID: 297, CAS Number: 74-82-8| Greenhouse gas, Reactive gas, VOC, Alkane}|
 
 
 # Vocabulary
@@ -147,6 +148,3 @@ Issue [#278 1-06-02 New code list "Matrix"](https://github.com/wmo-im/wmds/issue
 |Physical Properties|||x||||
 |Optical Properties||||x|||
 
-
-_Tags with sub-tags:_
-- _Greenhouse Gas: {CFC, HFC, HCFC, Halon, Halocarbon, PFC}_
