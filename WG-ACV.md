@@ -37,6 +37,8 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
         -> a few more reviews needed, discuss question regarding "Hygroscopic growth factor, x μm equivalent" variable
     1. #280 [1-01-01 Remove particle size range from variable name](https://github.com/wmo-im/wmds/issues/280) 
         -> revision of branch needed
+    1. #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261) -> reminder: revision of variable description and list of tags needed, next step: assign tags to variables
+1. Date for meeting
 
 
 ### Later
