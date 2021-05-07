@@ -34,10 +34,9 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
     1. #275 [1-01-01 Addition of variables from WDCGG](https://github.com/wmo-im/wmds/issues/275)
         -> confirmation by experts required
     1. #270 [6-01-01 Creation of a new code table ParticleSizeRange](https://github.com/wmo-im/wmds/issues/270)
-        -> a few more reviews needed
+        -> a few more reviews needed, discuss question regarding "Hygroscopic growth factor, x μm equivalent" variable
     1. #280 [1-01-01 Remove particle size range from variable name](https://github.com/wmo-im/wmds/issues/280) 
         -> revision of branch needed
-
 
 
 ### Later
