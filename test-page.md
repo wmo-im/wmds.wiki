@@ -1,1 +1,0 @@
-wmds home page (test)
