@@ -60,12 +60,11 @@ Tags are categories that group variables on domain or matrix level. _To maintain
     |192|CH4 (methane) in gas phase|IUPAC: methane, PubChem CID: 297, CAS Number: 74-82-8| Greenhouse gas, Reactive gas, VOC, Alkane}|
 
 
-# Vocabulary
-## Domains
-Issue [#277 1-06-01 New code list "Domain"](https://github.com/wmo-im/wmds/issues/277) contains a proposal to include this table in the WIGOS Metadata Standard in Category 1: Observed variable.
+# Tags
+## Tags on the Domain level
+Issue [#277 1-06-01 New code list "Domain"](https://github.com/wmo-im/wmds/issues/277) contains a proposal to include a table for domains in the WIGOS Metadata Standard in Category 1: Observed variable. Similar to other tags, domain tags are 'classifiers' for variables. They can be assigned to variables for which the concept of 'matrix' is not defined. 
 
-### Domain tags
-Similar to other tags, domain tags are 'classifiers' for variables. They can be assigned to variables for which the concept of 'matrix' is not defined. **Q: Should a tag be assigned if it is part of the variable name?**
+**Q: Should a tag be assigned if it is part of the variable name?**
 
 |Tag |Definition|Atmosphere |Earth |Ocean |Outer Space |Terrestrial | Status |
 |---|---|---|---|---|---|---|---|
@@ -102,19 +101,7 @@ Tags with sub-tags:
 - Visibility: {Obscurations}
 
 ## Matrices 
-|Matrix |Definition| Atmosphere |Earth |Ocean |Outer Space |Terrestrial | Status |
-|---|---|---|---|---|---|---|---|
-|Gas phase|Also called vapour. Molecules are sufficiently far apart to overcome attractive forces and to fill all available space almost uniformly.|x|x|x|x|x|uncontroversial|
-|Particle phase|Also called solid. Molecules are arranged in regular pattern, firmly held in place and only able to vibrate within a limited space.  |x|x|x|x|x|defintion needs revision|
-|Cloud particle|Ice + liquid cloud droplets|x|||||uncontroversial|
-|Liquid phase|Molecules flow easily around each other but are held together by attractive forces. Liquids assume the shape of their containers.|x|x|x|x|x|uncontroversial|
-|Aerosol|Gas + particle phase of a multi-phase system where the gas phase dominates the volume. |x|||||uncontroversial|
-|Dry deposition|The free fall to Earth directly from the atmosphere of atmospheric trace gases and particulate matter. source: WMO/GAW|x|||||uncontroversial|
-|Wet deposition|The process whereby atmospheric gases mix with suspended water in the atmosphere and are then washed out through rain, snow or fog. source: WMO/GAW|x|||||uncontroversial|
-|Total deposition|Dry + wet deposition|x|||||uncontroversial|
-|...||||||||
-
-Issue [#278 1-06-02 New code list "Matrix"](https://github.com/wmo-im/wmds/issues/278) contains a proposal to include this table in the WIGOS Metadata Standard in Category 1: Observed variable.
+See Issue [#278 1-06-02 New code list "Matrix"](https://github.com/wmo-im/wmds/issues/278).
 
 ## Matrix tags
 |Tag |Definition|Gas phase |Particle phase |Aerosol |Dry deposition |Wet deposition |Total deposition | Status |
