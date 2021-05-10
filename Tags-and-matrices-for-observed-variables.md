@@ -85,12 +85,13 @@ Similar to other tags, domain tags are 'classifiers' for variables. They can be 
 |Precipitation||x|||||uncontroversial|
 |Pressure||x|||||uncontroversial|
 |Radiation||x||x|||uncontroversial|
-|Radionuclides||x|||||uncontroversial|
+|Radionuclide||x|||||uncontroversial|
 |Temperature||x|||||uncontroversial|
 |Visibility||x|||||uncontroversial|
 |Wind||x||x|||uncontroversial|
-|Physical Properties||||x|||uncontroversial|
-|Biology|||||x||?needed?|
+|Physical property||||x|||uncontroversial|
+|Biogeochemical property||||x|||uncontroversial|
+|Biology|||||x||Rename to Biological properties?|
 |Cryosphere||||x||x|uncontroversial|
 |Currents||||x|||uncontroversial|
 |Topography||||x|||uncontroversial|
@@ -150,7 +151,7 @@ Issue [#278 1-06-02 New code list "Matrix"](https://github.com/wmo-im/wmds/issue
 |Acid||||||x|x|uncontroversial|
 |Physical Properties|||x||||
 |Optical Properties||||x|||
-|Composition||||x|||
+|Composition||||x||||Could be viewed as domain tag|
 |Carbonaceous||||x|||
 |POP|persistent organic pollutant||||||||
 |PAH|polyaromatic hydrocarbon||||||||
