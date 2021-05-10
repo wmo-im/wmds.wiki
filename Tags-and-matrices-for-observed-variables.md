@@ -90,7 +90,7 @@ Similar to other tags, domain tags are 'classifiers' for variables. They can be 
 |Visibility||x|||||uncontroversial|
 |Wind||x||x|||uncontroversial|
 |Physical Properties||||x|||uncontroversial|
-|Biology|||||x|||?needed?|
+|Biology|||||x||?needed?|
 |Cryosphere||||x||x|uncontroversial|
 |Currents||||x|||uncontroversial|
 |Topography||||x|||uncontroversial|
@@ -110,42 +110,61 @@ Tags with sub-tags:
 - Visibility: {Obscurations}
 
 ## Matrices 
-|Matrix |Definition| Atmosphere |Earth |Ocean |Outer Space |Terrestrial |
-|---|---|---|---|---|---|---|
-|Gas phase||x|x|x|x|x|
-|Particle phase||x|x|x|x|x|
-|Aerosol|Gas + particle phase|x|||||
-|Dry deposition||x|||||
-|Wet deposition||x|||||
-|Total deposition|Dry + wet deposition|x|||||
-|Cloud particle|Ice + liquid cloud droplets|x|||||
-|...|||||||
+|Matrix |Definition| Atmosphere |Earth |Ocean |Outer Space |Terrestrial | Status |
+|---|---|---|---|---|---|---|---|
+|Gas phase|Also called vapour. Molecules are sufficiently far apart to overcome attractive forces and to fill all available space almost uniformly.|x|x|x|x|x|uncontroversial|
+|Particle phase|Also called solid. Molecules are arranged in regular pattern, firmly held in place and only able to vibrate within a limited space. |x|x|x|x|x|uncontroversial|
+|Liquid phase|Molecules flow easily around each other but are held together by attractive forces. Liquids assume the shape of their containers.|x|x|x|x|x|uncontroversial|
+|Aerosol|Gas + liquid + particle phase of a multi-phase system where the gas phase dominates the volume. |x|||||uncontroversial|
+|Dry deposition|The free fall to Earth directly from the atmosphere of atmospheric trace gases and particulate matter. source: WMO/GAW|x|||||uncontroversial|
+|Wet deposition|The process whereby atmospheric gases mix with suspended water in the atmosphere and are then washed out through rain, snow or fog. source: WMO/GAW|x|||||uncontroversial|
+|Total deposition|Dry + wet deposition|x|||||uncontroversial|
+|Cloud particle|Ice + liquid cloud droplets|x|||||uncontroversial|
+|...||||||||
 
 Issue [#278 1-06-02 New code list "Matrix"](https://github.com/wmo-im/wmds/issues/278) contains a proposal to include this table in the WIGOS Metadata Standard in Category 1: Observed variable.
 
 ## Matrix tags
-|Tag |Definition|Gas phase |Particle phase |Aerosol |Dry deposition |Wet deposition |Total deposition |
-|---|---|---|---|---|---|---|---|
-|Greenhouse Gas||x||||||
-|Reactive Gas||x||||||
-|VOC||x||||||
-|POP||x|x|x|x|x|x|
-|PAH||x|x|x|x|x|x|
-|Alkane||x||||||
-|Alkene||x||||||
-|Alkyne||x||||||
-|Inorganic anions|||x|||||
-|Inorganic cations|||x|||||
-|Major inorganic components|||x|||||
-|Organic anions|||x|||||
-|Organic cations|||x|||||
-|Trace elements|||x|x|x|x|x|
-|Carbon species||x|x|||||
-|Nitrogen containing compound||x|x|||||
-|Phosporus containing compond||x|x|||||
-|Sulphur containing compond|||x|||||
-|Inrganic acid||||||x|x|
-|Organic acid||||||x|x|
+|Tag |Definition|Gas phase |Particle phase |Aerosol |Dry deposition |Wet deposition |Total deposition | Status |
+|---|---|---|---|---|---|---|---|---|
+|Greenhouse Gas||x||||||uncontroversial|
+|Reactive Gas||x||||||?useful?|
+|VOC||x||||||uncontroversial|
+|POP||x|x|x|x|x|x|uncontroversial|
+|PAH||x|x|x|x|x|x|uncontroversial|
+|Alkane||x||||||uncontroversial|
+|Alkene||x||||||uncontroversial|
+|Alkyne||x||||||uncontroversial|
+|Inorganic|||x||||x|uncontroversial|
+|Organic|||x||||x|uncontroversial|
+|Major inorganic components|||x|||||?needed|
+|Anion|||x|||||uncontroversial|
+|Cation|||x|||||uncontroversial|
+|Trace element|||x|x|x|x|x|uncontroversial|
+|Carbon species||x|x|||||uncontroversial|
+|Nitrogen containing compound||x|x|||||simplify, e.g., 'N species'?|
+|Phosporus containing compond||x|x|||||simplify, e.g., 'P species'?|
+|Sulphur containing compond|||x|||||simplify, e.g., 'S species'?|
+|Oxygen containing compond|||x|||||simplify, e.g., 'O species'?|
+|Hydrogen containing compond|||x|||||simplify, e.g., 'O species'?|
+|Acid||||||x|x|uncontroversial|
 |Physical Properties|||x||||
 |Optical Properties||||x|||
-
+|POP|persistent organic pollutant||||||||
+|PAH|polyaromatic hydrocarbon||||||||
+|CFC|chlorinated fluorinated compound||||||||
+|HCFC|hydro chlorinated fluorinated compound||||||||
+|HFC|hydro fluorinated compound||||||||
+|PFC|perfluorinated compound||||||||
+|Halocarbon|halogenated compound||||||||
+|Halon|organohalogen compounds containing bromine and fluorine and one or two carbons||||||||
+|Aromatic|organic compound with cyclic, planar structure with pi-bonds in resonance||||||||
+|Aldehyde|organic compound that has a -CHO functional group||||||||
+|Ketone|organic compound that has a -C-(C=O)-C- functional group||||||||
+|Ether|organic compound that has a -C-O-C- functional group||||||||
+|Ester|organic compound that has a -C(O)-O-C- functional group||||||||
+|Alcohol|organic compound that has a -C-OH functional group||||||||
+|Terpene|organic compounds with the formula (C5H8)n||||||||
+|OVOC|oxygenated volatile organic compound||||||||
+|BVOC|biological volatile organic compound||||||||
+|Nitrile/cyano|organic compound that has a -C≡N functional group||||||||
