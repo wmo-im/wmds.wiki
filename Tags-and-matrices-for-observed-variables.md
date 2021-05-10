@@ -62,18 +62,9 @@ Tags are categories that group variables on domain or matrix level. _To maintain
 
 # Vocabulary
 ## Domains
-
-|Domain|Definition|
-|---|---|
-Atmosphere|Space extending from the Earth surface towards but excluding Outer Space|
-Earth|Space extending from the solid Earth surface inwards|
-Ocean|Space of the Earth surface covered with water but excluding water bodies surrounded by land masses|
-Outer Space|Space above the Atmosphere around Earth|
-Terrestrial|Space normally not covered by the Ocean, comprised of land masses, lakes, rivers, glaciers and ice sheets|
-
 Issue [#277 1-06-01 New code list "Domain"](https://github.com/wmo-im/wmds/issues/277) contains a proposal to include this table in the WIGOS Metadata Standard in Category 1: Observed variable.
 
-## Domain tags
+### Domain tags
 Similar to other tags, domain tags are 'classifiers' for variables. They can be assigned to variables for which the concept of 'matrix' is not defined. **Q: Should a tag be assigned if it is part of the variable name?**
 
 |Tag |Definition|Atmosphere |Earth |Ocean |Outer Space |Terrestrial | Status |
