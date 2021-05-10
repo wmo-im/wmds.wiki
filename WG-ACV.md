@@ -39,7 +39,8 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
         -> revision of branch needed
     1. #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261) -> reminder: revision of variable description and list of tags needed, next step: assign tags to variables
     1. #257 [1-01-01 Path structure and tags of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257) -> revision of tags needed
-1. Date for meeting
+1. Next meeting
+    1. suggested: 19 May, 12-13:30 UTC
 
 
 ### Later
