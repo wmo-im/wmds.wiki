@@ -114,13 +114,13 @@ Tags with sub-tags:
 |Matrix |Definition| Atmosphere |Earth |Ocean |Outer Space |Terrestrial | Status |
 |---|---|---|---|---|---|---|---|
 |Gas phase|Also called vapour. Molecules are sufficiently far apart to overcome attractive forces and to fill all available space almost uniformly.|x|x|x|x|x|uncontroversial|
-|Particle phase|Also called solid. Molecules are arranged in regular pattern, firmly held in place and only able to vibrate within a limited space. |x|x|x|x|x|uncontroversial|
+|Particle phase|Also called solid. Molecules are arranged in regular pattern, firmly held in place and only able to vibrate within a limited space.  |x|x|x|x|x|defintion needs revision|
+|Cloud particle|Ice + liquid cloud droplets|x|||||uncontroversial|
 |Liquid phase|Molecules flow easily around each other but are held together by attractive forces. Liquids assume the shape of their containers.|x|x|x|x|x|uncontroversial|
-|Aerosol|Gas + liquid + particle phase of a multi-phase system where the gas phase dominates the volume. |x|||||uncontroversial|
+|Aerosol|Gas + particle phase of a multi-phase system where the gas phase dominates the volume. |x|||||uncontroversial|
 |Dry deposition|The free fall to Earth directly from the atmosphere of atmospheric trace gases and particulate matter. source: WMO/GAW|x|||||uncontroversial|
 |Wet deposition|The process whereby atmospheric gases mix with suspended water in the atmosphere and are then washed out through rain, snow or fog. source: WMO/GAW|x|||||uncontroversial|
 |Total deposition|Dry + wet deposition|x|||||uncontroversial|
-|Cloud particle|Ice + liquid cloud droplets|x|||||uncontroversial|
 |...||||||||
 
 Issue [#278 1-06-02 New code list "Matrix"](https://github.com/wmo-im/wmds/issues/278) contains a proposal to include this table in the WIGOS Metadata Standard in Category 1: Observed variable.
