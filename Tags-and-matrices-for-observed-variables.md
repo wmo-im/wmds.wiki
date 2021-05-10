@@ -74,38 +74,39 @@ Terrestrial|
 Issue [#277 1-06-01 New code list "Domain"](https://github.com/wmo-im/wmds/issues/277) contains a proposal to include this table in the WIGOS Metadata Standard in Category 1: Observed variable.
 
 ## Domain tags
+Similar to other tags, domain tags are 'classifiers' for variables. They can be assigned to variables for which the concept of 'matrix' is not defined. **Q: Should a tag be assigned if it is part of the variable name?**
 
-|Tag |Definition|Atmosphere |Earth |Ocean |Outer Space |Terrestrial |
-|---|---|---|---|---|---|---|
-|Bioaerosols||x|||||
-|Clouds||x|||||
-|Humidity||x|||||
-|Lightning||x|||||
-|Precipitation||x|||||
-|Pressure||x|||||
-|Radiation||x||x|||
-|Radionuclides||x|||||
-|Temperature||x|||||
-|Visibility||x|||||
-|Wind||x||x|||
-|Physical Properties||||x|||
-|Biology|||||x|||
-|Cryosphere||||x||x|
-|Currents||||x|||
-|Topography||||x|||
-|Transmissivity||||x|||
-|Waves||||x|||
-|Ground water||||||x|
-|Lake||||||x|
-|River||||||x|
-|Land surface||||||x|
-|Soil||||||x|
+|Tag |Definition|Atmosphere |Earth |Ocean |Outer Space |Terrestrial | Status |
+|---|---|---|---|---|---|---|---|
+|Bioaerosols|aerosols of biological origin|x|||||uncontroversial|
+|Clouds|condensed water in the atmosphere|x|||||uncontroversial|
+|Humidity||x|||||?needed?|
+|Lightning||x|||||uncontroversial|
+|Precipitation||x|||||uncontroversial|
+|Pressure||x|||||uncontroversial|
+|Radiation||x||x|||uncontroversial|
+|Radionuclides||x|||||uncontroversial|
+|Temperature||x|||||uncontroversial|
+|Visibility||x|||||uncontroversial|
+|Wind||x||x|||uncontroversial|
+|Physical Properties||||x|||uncontroversial|
+|Biology|||||x|||?needed?|
+|Cryosphere||||x||x|uncontroversial|
+|Currents||||x|||uncontroversial|
+|Topography||||x|||uncontroversial|
+|Transmissivity||||x|||?needed?|
+|Waves||||x|||uncontroversial|
+|Ground water||||||x|uncontroversial|
+|Lake||||||x|uncontroversial|
+|River||||||x|uncontroversial|
+|Land surface||||||x|uncontroversial|
+|Soil||||||x|uncontroversial|
 
 Tags with sub-tags:
 - Bioaerosols: {Pollen: {...}, Fungi}
 - Clouds: {Position, Ice, Liquid water, Type, Optical properties}
 - Lightning: {Position}
-- Ratiation: {Solar, IR, UV}
+- Radiation: {Solar, IR, UV}
 - Visibility: {Obscurations}
 
 ## Matrices 
