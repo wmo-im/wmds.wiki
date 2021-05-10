@@ -147,7 +147,7 @@ Issue [#278 1-06-02 New code list "Matrix"](https://github.com/wmo-im/wmds/issue
 |Phosporus containing compond||x|x|||||simplify, e.g., 'P species'?|
 |Sulphur containing compond|||x|||||simplify, e.g., 'S species'?|
 |Oxygen containing compond|||x|||||simplify, e.g., 'O species'?|
-|Hydrogen containing compond|||x|||||simplify, e.g., 'O species'?|
+|Hydrogen containing compond|||x|||||simplify, e.g., 'H species'?|
 |Acid||||||x|x|uncontroversial|
 |Physical Properties|||x||||
 |Optical Properties||||x|||
