@@ -91,7 +91,7 @@ Similar to other tags, domain tags are 'classifiers' for variables. They can be 
 |Wind||x||x|||uncontroversial|
 |Physical property||||x|||uncontroversial|
 |Biogeochemical property||||x|||uncontroversial|
-|Biology|||||x||Rename to Biological properties?|
+|Biology||||x|||Rename to Biological properties?|
 |Cryosphere||||x||x|uncontroversial|
 |Currents||||x|||uncontroversial|
 |Topography||||x|||uncontroversial|
