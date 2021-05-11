@@ -20,7 +20,7 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
 
 ### [Notes from past meetings](https://github.com/wmo-im/wmds/wiki/Meeting-notes)
 
-### Next Meeting
+### Current Meeting
 
 10 May 2021, 13 - 14.30 UTC
 
@@ -50,8 +50,8 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
 ### Overview
 The main objective of this group is to improve the vocabulary on atmospheric composition. This vocabulary is used in the WIGOS metadata representation. The overarching objective of the WIGOS metadata standard, for which the WIGOS metadata representation provides the information model, is to 'document observations to enable adequate use'. Therefore, the WIGOS information model endeavors to capture the characteristic aspects of an observation.
 
-### Specific tasks
-- Variables and path structures of atmospheric variables (Code table for observed variables with domain "Atmosphere": 1-01-01)
+### Scope and specific tasks
+- Variables, path structures of atmospheric variables (Code table for observed variables with domain "Atmosphere": 1-01-01)
     - Review existing subdomains
     - Identify missing variables and suggest how they can be organized
     - Provide descriptions that define the variables unambiguously
@@ -62,9 +62,9 @@ The main objective of this group is to improve the vocabulary on atmospheric com
 The information of WIGOS is a profile of ISO/OGC Observations and Measurements (O&M). It models an observation as a combination of various aspects of an observation that may influence the result, combined here using an operator 'x' (the current focus of WG-ACV are the aspects marked in **bold**):
 
 * observation = observed variable x geometry x procedure
-* **observed variable = domain x subdomain(s) x variable** 
+* **observed variable = domain x matrix x variable** 
 * domain = {Atmosphere|Terrestrial|Earth|Ocean|Outer Space}
-* **subdomain(s)** = groupings of variables providing more context
+* **matrix** = the specific physical phase of interest for the observation
 * **variable** = biogeochemical species or physical quantity
 * geometry = {point|line|area|volume|vertical profile|total column} as defined in [Geometry](http://codes.wmo.int/wmdr/Geometry)
 * procedure = **sampling** x processing x **reporting**
@@ -76,11 +76,9 @@ The information of WIGOS is a profile of ISO/OGC Observations and Measurements (
 * operator = an individual involved in making the observation
 * reporting = pressure x temperature x humidity x unit x ... 
 
-
-
 ---
 ## Priority issues for WG-ACV
-All issues related to this working group can be found here: [Project on GitHub](https://github.com/wmo-im/wmds/projects/7)
+All issues related to this working group can be at: [Project on GitHub](https://github.com/wmo-im/wmds/projects/7)
 
 ---
 ## Notes and useful links
