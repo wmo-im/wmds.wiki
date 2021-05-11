@@ -1,16 +1,20 @@
-# Concept
-An observed variable is defined by the following equation: **Observed variable = Domain x Matrix (optional) x Species or state variables** (with a unique id/notation). A chemical species appears multiple times in the list of observed variables, when it can occur in more than one domain or matrix. The existing path structure will be replaced by tags to prevent ambiguities in the categorisation but still allow the user to search for certain groups of variables.  
+# Concept for code tables "1-01-x Observed variable" and tags
+Five domains are defined in the context of the WIGOS Metadata Standard. Observed variables are distributed over five tables according to these domains in the codes registry, but the entries have unique ids (=notations) across all tables. 
 
-There are five domains provided by the WIGOS vocabulary. They have different tables in the codes registry, but the entries have unique ids over all tables.
-A "matrix" in this context is the medium to which the observation or measurment refer to. Same species in different matrices go into the code list as different observed variables with individual ids. To avoid confusion, the label (= name) or description of an observed variable should contain information on the matrix.
-Tags are categories that group variables on domain or matrix level. _To maintain the hierarchical structure the tags can be nested._
+An observed variable is thus defined as: **Observed variable = Domain x Matrix (optional) x Species/State variable** (with a unique id/notation), where the domain is implicit in the name of the code table. A chemical species or state variable can appear multiple times in these code tables in case it defined for more than one domain or matrix. NB: In a future revision, the approach of breaking up the code table 1-01 into five separate tables 1-01-x may be revisited.
 
-### Syntax
+A **matrix** is the medium to which the observation or measurement refers to. The same chemical species contained in different matrices are listed in the code tables as different observed variables with individual ids. To avoid ambiguity, the label (= name) and description of an observed variable should contain information on the matrix.
+
+**Tags** are categories that group variables on domain or matrix level. They provide ancillary information and replace the currently (2021) existing path structure, whereby a variable is connected to a domain through a unique path. Tags prevent ambiguities in the categorization but still allow applications to represent all variables in a hierarchical structure to facilitate search and navigation. _To describe hierarchies, tags can be nested._
+
+In addition, some variables are listed in the code table with specific size information or information on the relative humidity at the time of sampling. This information is important to interpret observations, however, it will no longer be included in the name of an observed variable. Size information will be specified using a new code list (see [ref issue]()). Other specific conditions of the observation will be specified elsewhere (discussion and modeling still ongoing). 
+
+### Syntax for construction of names for the code tables 1-01-x
 
 ||notation|name|description|tags|
 |---|---|---|---|---|
-|General|[id]|[variable name (quantity)]|[definition] |[tag1, tag2,...]|
-|Chemical composition|[id]|[molecular formula (names)] in [matrix] |IUPAC: [...], PubChem CID: [...], CAS Number: [...]|[tag1, tag2,...]|
+|State variable|[id]|[variable name (quantity)]|[definition] |[tag1, tag2,...]|
+|Chemical composition or other property|[id]|[molecular formula (names)] [in] [matrix] |IUPAC: [...], PubChem CID: [...], CAS Number: [...]|[tag1, tag2,...]|
 
 
 ### Examples
@@ -20,14 +24,14 @@ Tags are categories that group variables on domain or matrix level. _To maintain
     |---|---|
     572|\Atmosphere\Radiation\Solar\Direct solar radiation
 - new approach with tags:
-    domain: atmosphere, no matrix, tag: Radiation: {Solar}
+    domain: atmosphere (implicit), matrix: n/a, tag: Radiation {Solar}
     |notation|name|description|tags|
     |---|---|---|---|
-    |572|Direct solar radiation| |Radiation, Solar|
+    |572|Direct solar radiation| |Radiation {Solar}|
 
 
 **Variable: Cl-**
-- variables, which are currently in the code list:
+- variables currently in the code list:
 
     |notation|path|
     |---|---|
@@ -37,13 +41,13 @@ Tags are categories that group variables on domain or matrix level. _To maintain
     617|\Atmosphere\Aerosol\Composition\Inorganic anions\Chloride (Cl-), total aerosol
     539|\Atmosphere\Total Atmospheric Deposition\Inorganic anions\Chloride (Cl-)
 - new approach
-    1. domain: atmosphere, matrix: Particle phase, tags: Inorganic anions
-    1. domain: atmosphere, matrix: Total deposition, tags: Inorganic anions
+    1. domain: atmosphere, matrix: Particle phase, tags: Inorganic, Anion
+    1. domain: atmosphere, matrix: Total deposition, tags: Inorganic, Anion
 
     |notation|name|description|tags|
     |---|---|---|---|
-    |new id|Cl- (chloride) in particle phase|IUPAC: chloride, PubChem CID: 312, CAS Number: 16887-00-6|Inorganic anions|
-    |539|Cl- (chloride) in total deposition|IUPAC: chloride, PubChem CID: 312, CAS Number: 16887-00-6| Inorganic anions|
+    |new id|Cl- (chloride) in particle phase|IUPAC: chloride, PubChem CID: 312, CAS Number: 16887-00-6|Inorganic, Anion|
+    |539|Cl- (chloride) in total deposition|IUPAC: chloride, PubChem CID: 312, CAS Number: 16887-00-6|Inorganic, Anion|
 
 **Variable: CH4**
 - variables, which is currently in the code list:
@@ -57,8 +61,9 @@ Tags are categories that group variables on domain or matrix level. _To maintain
 
     |notation|name|description|tags|
     |---|---|---|---|
-    |192|CH4 (methane) in gas phase|IUPAC: methane, PubChem CID: 297, CAS Number: 74-82-8| Greenhouse gas, Reactive gas, VOC, Alkane}|
+    |192|CH4 (methane) in gas phase|IUPAC: methane, PubChem CID: 297, CAS Number: 74-82-8| Greenhouse gas, Reactive gas, VOC, Alkane|
 
+    NB: The tag "Reactive gas" is not confirmed.
 
 # Tags
 ## Tags on the Domain level
