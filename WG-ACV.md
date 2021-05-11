@@ -81,25 +81,6 @@ The information of WIGOS is a profile of ISO/OGC Observations and Measurements (
 
 ---
 ## Priority issues for WG-ACV
-The following issues were identified as priorities: 
-- #111 [6-01 Sampling procedure (new codelist)](https://github.com/wmo-im/wmds/issues/111)
-- #112 [6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
-- #168 [Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168)
-- #181 [1-01-01: Use of term "aerosol" in observed variable table](https://github.com/wmo-im/wmds/issues/181)
-- #182 [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182)
-- #212 [1-01-01 Add variables for radionuclides](https://github.com/wmo-im/wmds/issues/212)
-- #255 [1-01-01 additional variables (mostly originating from EBAS)](https://github.com/wmo-im/wmds/issues/255)
-- #257 [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257)
-- #258 [1-01-01 Inclusion of aerosol typing from remote sensing](https://github.com/wmo-im/wmds/issues/258) 
-- #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261)
-- #263 [Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263)
-- #266 [Lidar in Measurement/Observing Method (atmosphere)](https://github.com/wmo-im/wmds/issues/266)
-- #268 [1-01-0x Remove spatial extent from variable name](https://github.com/wmo-im/wmds/issues/268)
-- #268 [Creation of a Wavelength feature type](https://github.com/wmo-im/wmds/issues/269)
-- #270 [6-01-01 Creation of a new code table ParticleSizeRange](https://github.com/wmo-im/wmds/issues/270)
-
-For ideas regarding sampling attributes (code tables for e. g. size range), please feel free to edit this page: [Overview of observations and sampling procedures](https://github.com/wmo-im/wmds/wiki/Observations,-observed-variables-and-sampling-procedures)
-
 All issues related to this working group can be found here: [Project on GitHub](https://github.com/wmo-im/wmds/projects/7)
 
 ---
