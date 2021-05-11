@@ -108,8 +108,8 @@ Tags with sub-tags:
 - Radiation: {Solar, IR, UV}
 - Visibility: {Obscurations}
 
-## Tags on the matrix level 
-These tags are intended for use for variables where the concept of matrix is defined. See Issue [#278 1-06-02 New code list "Matrix"](https://github.com/wmo-im/wmds/issues/278).
+## Tags on the matrix level, specifically for matrices defined in the domain "Atmosphere"
+These tags are intended for use for variables where the concept of matrix is defined, but they are not restricted to the context of matrix. See Issue [#278 1-06-02 New code list "Matrix"](https://github.com/wmo-im/wmds/issues/278).
 
 |Tag |Definition|Gas phase |Particle phase |Aerosol |Dry deposition |Wet deposition |Total deposition | Status |
 |---|---|---|---|---|---|---|---|---|
@@ -154,3 +154,4 @@ These tags are intended for use for variables where the concept of matrix is def
 |Optical property||x|x|||x||useful/needed?|
 |Composition||x|x|x|x|x|x|useful/needed?|
 |Carbonaceous material||x|x|x|x|x|x|useful/needed?|
+|Isotopologue|Chemical compound with a specific isotopic signature|x|x|x|x|x|x|uncontroversial|
