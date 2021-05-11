@@ -78,54 +78,9 @@ The information of WIGOS is a profile of ISO/OGC Observations and Measurements (
 * reporting = pressure x temperature x humidity x unit x ... 
 
 
----
-## Current organization of [variables in the atmospheric domain](http://codes.wmo.int/wmdr/ObservedVariableAtmosphere)
- 
-|Domain| Subdomain_1 | Subdomain_2 | Subdomain_3 | _Comment_|
-|-|-|-|-|-|
-|Atmosphere | Aerosol |  |  | _Proposal to change the term "Aerosol" to "Particle phase":_ [#181](https://github.com/wmo-im/wmds/issues/181); _Aerosol typing from remote sensing:_ [#258](https://github.com/wmo-im/wmds/issues/258) |
-|Atmosphere | Aerosol | Composition |  | _Branch overstructured?_ [#257](https://github.com/wmo-im/wmds/issues/257) |
-|Atmosphere | Aerosol | Composition | Inorganic anions | |
-|Atmosphere | Aerosol | Composition | Inorganic carbonaceous | |
-|Atmosphere | Aerosol | Composition | Inorganic cations | |
-|Atmosphere | Aerosol | Composition | Inorganic nitrogen species | |
-|Atmosphere | Aerosol | Composition | Major inorganic components | |
-|Atmosphere | Aerosol | Composition | Organic anions | |
-|Atmosphere | Aerosol | Composition | Organic carbonaceous | |
-|Atmosphere | Aerosol | Composition | Trace elements| |
-|Atmosphere | Aerosol | Optical properties | | |
-|Atmosphere | Aerosol | Physical properties - primary | | _Distinction between primary and secondary physical particle properties_ [#182](https://github.com/wmo-im/wmds/issues/182) |
-|Atmosphere | Aerosol | Physical properties - primary | Volcanic ash | |
-|Atmosphere | Aerosol | Physical properties - primary | Dust | |
-|Atmosphere | Aerosol | Physical properties - secondary | | |
-|Atmosphere | Gas|  |  | _General questions and discussion:_ [#261](https://github.com/wmo-im/wmds/issues/261)|
-|Atmosphere | Gas| Greenhouse gas |  | |
-|Atmosphere | Gas| Greenhouse gas | CFCs | |
-|Atmosphere | Gas| Greenhouse gas | Halocarbons | |
-|Atmosphere | Gas| Greenhouse gas | Halon | |
-|Atmosphere | Gas| Greenhouse gas | HCFCs | |
-|Atmosphere | Gas| Greenhouse gas | HFCs| |
-|Atmosphere | Gas| Greenhouse gas | PFCs| |
-|Atmosphere | Gas| Other gas  | | |
-|Atmosphere | Gas| Ozone | | |
-|Atmosphere | Gas| Reactive gas|  | |
-|Atmosphere | Gas| Reactive gas| Nitrogen containing compounds | |
-|Atmosphere | Gas| Reactive gas| Sulfur containing compounds | |
-|Atmosphere | Gas| Reactive gas| VOC | |
-|Atmosphere | POPs|  | | |
-|Atmosphere | POPs| PAH | | |
-|Atmosphere | POPs| POP | | |
-|Atmosphere | Radionuclide| | | _New variables:_ [#212](https://github.com/wmo-im/wmds/issues/212) |
-|Atmosphere | Total Atmospheric Deposition|  | | |
-|Atmosphere | Total Atmospheric Deposition| Inorganic acid | | |
-|Atmosphere | Total Atmospheric Deposition| Inorganic anions | | |
-|Atmosphere | Total Atmospheric Deposition| Inorganic cations | | |
-|Atmosphere | Total Atmospheric Deposition| Inorganic nitrogen species | | |
-|Atmosphere | Total Atmospheric Deposition| Organic acid | | |
-|Atmosphere | Total Atmospheric Deposition| Trace elements | | |
 
 ---
-## Priorities of WG-ACV
+## Priority issues for WG-ACV
 The following issues were identified as priorities: 
 - #111 [6-01 Sampling procedure (new codelist)](https://github.com/wmo-im/wmds/issues/111)
 - #112 [6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
