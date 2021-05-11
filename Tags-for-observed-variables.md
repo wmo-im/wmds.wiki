@@ -111,43 +111,41 @@ These tags are intended for use for variables where the concept of matrix is def
 |Greenhouse Gas||x||||||uncontroversial|
 |Reactive Gas||x||||||?useful?|
 |VOC||x||||||uncontroversial|
-|POP||x|x|x|x|x|x|uncontroversial|
-|PAH||x|x|x|x|x|x|uncontroversial|
+|POP|persistent organic pollutant|x|x|x|x|x|x|uncontroversial|
+|PAH|polyaromatic hydrocarbon|x|x|x|x|x|x|uncontroversial|
 |Alkane||x||||||uncontroversial|
 |Alkene||x||||||uncontroversial|
 |Alkyne||x||||||uncontroversial|
-|Inorganic|||x||||x|uncontroversial|
-|Organic|||x||||x|uncontroversial|
-|Major inorganic components|||x|||||?needed|
-|Anion|||x|||||uncontroversial|
-|Cation|||x|||||uncontroversial|
+|Inorganic species|Chemical compound that typically lacks C-H bonds|x|x|x|x|x|x|uncontroversial|
+|Organic species|Chemical compound that typically contains C-H bonds |x|x|x|x|x|x|uncontroversial|
+|Major inorganic components|||x|x|x|x|x|?needed|
+|Anion|Negatively charged chemical species||x|x|x|x|x|uncontroversial|
+|Cation|Positively charged chemical species||x|x|x|x|x|uncontroversial|
 |Trace element|||x|x|x|x|x|uncontroversial|
-|Carbon species||x|x|||||uncontroversial|
-|N species|Molecules containing nitrogen|x|x|||||uncontroversial|
-|P species|Molecules containing phosphorous|x|x|||||uncontroversial|
-|S species|Molecules containing sulphur||x|||||uncontroversial|
-|O species|Molecules containing oxygen||x|||||useful/needed?|
-|H species|Molecules containing hydrogen||x|||||useful/needed?|
-|Acid||||||x|x|uncontroversial|
-|Physical property|||x|||useful/needed?|
-|Optical property||||x||useful/needed?|
-|Composition||||x||||useful/needed?|
-|Carbonaceous||||x||useful/needed?|
-|POP|persistent organic pollutant|||||||uncontroversial|
-|PAH|polyaromatic hydrocarbon|||||||uncontroversial|
-|CFC|chlorinated fluorinated compound|||||||uncontroversial|
-|HCFC|hydro chlorinated fluorinated compound|||||||uncontroversial|
-|HFC|hydro fluorinated compound|||||||uncontroversial|
-|PFC|perfluorinated compound|||||||uncontroversial|
-|Halocarbon|halogenated compound|||||||uncontroversial|
-|Halon|organohalogen compounds containing bromine and fluorine and one or two carbons|||||||uncontroversial|
-|Aromatic|organic compound with cyclic, planar structure with pi-bonds in resonance|||||||uncontroversial|
-|Aldehyde|organic compound that has a -CHO functional group|||||||uncontroversial|
-|Ketone|organic compound that has a -C-(C=O)-C- functional group|||||||uncontroversial|
-|Ether|organic compound that has a -C-O-C- functional group|||||||uncontroversial|
-|Ester|organic compound that has a -C(O)-O-C- functional group|||||||uncontroversial|
-|Alcohol|organic compound that has a -C-OH functional group|||||||uncontroversial|
-|Terpene|organic compounds with the formula (C5H8)n|||||||uncontroversial|
-|OVOC|oxygenated volatile organic compound|||||||uncontroversial|
-|BVOC|biological volatile organic compound|||||||uncontroversial|
-|Nitrile/cyano|organic compound that has a -C≡N functional group|||||||uncontroversial|
+|N species|Chemical compound containing nitrogen|x|x|x|x|x|x|uncontroversial|
+|P species|Chemical compound containing phosphorous|x|x|x|x|x|x|uncontroversial|
+|S species|Chemical compound containing sulphur|x|x|x|x|x|x|uncontroversial|
+|Acid|Chemical compound that can donate a proton or accept an electron pair|x|x|x|x|x|x|uncontroversial|
+|CFC|Chlorinated fluorinated compound|x||||||uncontroversial|
+|HCFC|Hydro chlorinated fluorinated compound|x||||||uncontroversial|
+|HFC|Hydro fluorinated compound|x||||||uncontroversial|
+|PFC|Perfluorinated compound|x||||||uncontroversial|
+|Halocarbon|Halogenated compound|x||||||uncontroversial|
+|Halon|Organohalogen compounds containing bromine and fluorine and one or two carbons|x||||||uncontroversial|
+|Aromatic|Organic compound with cyclic, planar structure with pi-bonds in resonance|x|x|x|x|x|x|uncontroversial|
+|Aldehyde|Organic compound that has a -CHO functional group|x|x|x|x|x|x|uncontroversial|
+|Ketone|Organic compound that has a -C-(C=O)-C- functional group|x|x|x|x|x|x|uncontroversial|
+|Ether|Organic compound that has a -C-O-C- functional group|x|x|x|x|x|x|uncontroversial|
+|Ester|Organic compound that has a -C(O)-O-C- functional group|x|x|x|x|x|x|uncontroversial|
+|Alcohol|Organic compound that has a -C-OH functional group|x|x|x|x|x|x|uncontroversial|
+|Terpene|Organic compounds with the formula (C5H8)n|x|x|x|x|x|x|uncontroversial|
+|OVOC|Oxygenated volatile organic compound|x||||||uncontroversial|
+|BVOC|Biological volatile organic compound|x||||||uncontroversial|
+|Nitrile/cyano|Organic compound that has a -C≡N functional group|x|x|x|x|x|x|uncontroversial|
+|C species|Chemical compound containing carbon|x|x|x|x|x|x|useful/needed?|
+|H species|Chemical compound containing hydrogen|x|x|x|x|x|x|useful/needed?|
+|O species|Chemical compound containing oxygen|x|x|x|x|x|x|useful/needed?|
+|Physical property||x|x||x|||useful/needed?|
+|Optical property||x|x|||x||useful/needed?|
+|Composition||x|x|x|x|x|x|useful/needed?|
+|Carbonaceous material||x|x|x|x|x|x|useful/needed?|
