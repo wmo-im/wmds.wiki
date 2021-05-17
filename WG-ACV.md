@@ -22,24 +22,13 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
 
 ### Current Meeting
 
-10 May 2021, 13 - 14.30 UTC
+19 May 2021, 12 - 13:30 UTC
 
 #### Agenda:
 1. Welcome (5')
 1. Approval of minutes (5')
-1. Progress on issues
-    1. #277 [1-06-01 New code list "Domain"](https://github.com/wmo-im/wmds/issues/277)
-    1. #278 [1-06-01 New code list "Matrix"](https://github.com/wmo-im/wmds/issues/278)
-        -> Proposals for other entries (with definition)? 
-    1. #275 [1-01-01 Addition of variables from WDCGG](https://github.com/wmo-im/wmds/issues/275)
-        -> confirmation by experts required
-    1. #270 [6-01-01 Creation of a new code table ParticleSizeRange](https://github.com/wmo-im/wmds/issues/270)
-        -> a few more reviews needed, discuss question regarding "Hygroscopic growth factor, x μm equivalent" variable
-    1. #280 [1-01-01 Remove particle size range from variable name](https://github.com/wmo-im/wmds/issues/280) 
-        -> revision of branch needed
-    1. #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261) -> reminder: revision of variable description and list of tags needed, next step: assign tags to variables
-    1. #257 [1-01-01 Path structure and tags of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257) -> revision of tags needed
-1. Next meeting: 19 May, 12-13:30 UTC
+
+1. Next meeting: 
 
 
 ### Later
