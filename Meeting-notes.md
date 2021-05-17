@@ -8,15 +8,41 @@ Sebastien Villaume, Dagmar Kubistin, Markus Fiebig, Judd Welton, Gao Chen, Rebec
 
 1. Welcome 
 1. Approval of minutes 
-
+1. Review of Wiki page necessary
+     - Section "Current organization of variables in the atmospheric domain" is outdated
+     - Consult project board for priorities of WG-ACV
 1. Progress on issues
     1. #277 [1-06-01 New code list "Domain"](https://github.com/wmo-im/wmds/issues/277)
+
+        (JK) added definitions to the terms, asks team to review the proposal.
+
+        (SV) addresses  the problem of  overlapping domains, e.g. "Sea surface temperature" fits into both "Atmosphere" and "Ocean" domain.
+
+        (JK) Origin of the five WIGOS domains is unclear, the intention was to break up the code list for observed variables into smaller parts. Changing the domains or adding new ones is a fundamental change. **Action: Research, where the domains came from and if they can be changed.**
+
+        (GC) Use "spatial extent" instead of "space" in the definitions, (JK) and (RH) agree.
+
+        (RH) proposes to include the term "soil" in the definition of "Terrestrial", to better distinguish this domain from the "Earth" domain.
+
+        (JK) will discuss this issue with the TT-WIGOSMD
+
     1. #278 [1-06-01 New code list "Matrix"](https://github.com/wmo-im/wmds/issues/278)
-        -> Proposals for other entries (with definition)? 
+
+        (JK) added definitions to the terms in the proposal. **Action: Include an overview in which domains a matrix is meaningful.** For definitions of tags the Wiki page [Tags for observed variables](https://github.com/wmo-im/wmds/wiki/Tags-for-observed-variables) was created.
+
+        (MF) agrees to the contents of the page in general with a minor correction to the definition of "Particle phase" (Particle: liquid or solid). The term "Aerosol" is correctly defined, but maybe we should avoid the term altogether?!
+
+        **Action: Review proposal and leave comments in the issue; revise definition of "Particle phase".** 
+        
     1. #275 [1-01-01 Addition of variables from WDCGG](https://github.com/wmo-im/wmds/issues/275)
-        -> confirmation by experts required
+
+         (DK) and (RH) assign themseves to the issue.
+
     1. #270 [6-01-01 Creation of a new code table ParticleSizeRange](https://github.com/wmo-im/wmds/issues/270)
         -> a few more reviews needed, discuss question regarding "Hygroscopic growth factor, x μm equivalent" variable
+
+        (MF) "PM" always refers to the aerodynamic diameter, so sizes smaller than 1 do not make sense. 
+
     1. #280 [1-01-01 Remove particle size range from variable name](https://github.com/wmo-im/wmds/issues/280) 
         -> revision of branch needed
     1. #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261) -> reminder: revision of variable description and list of tags needed, next step: assign tags to variables
