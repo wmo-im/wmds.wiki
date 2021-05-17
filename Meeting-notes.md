@@ -10,7 +10,8 @@ Sebastien Villaume, Dagmar Kubistin, Markus Fiebig, Judd Welton, Gao Chen, Rebec
 1. Approval of minutes 
 1. Review of Wiki page necessary
      - Section "Current organization of variables in the atmospheric domain" is outdated
-     - Consult project board for priorities of WG-ACV
+     - Consult [project board](https://github.com/wmo-im/wmds/projects/7) for priorities of WG-ACV
+
 1. Progress on issues
     1. #277 [1-06-01 New code list "Domain"](https://github.com/wmo-im/wmds/issues/277)
 
@@ -39,14 +40,39 @@ Sebastien Villaume, Dagmar Kubistin, Markus Fiebig, Judd Welton, Gao Chen, Rebec
          (DK) and (RH) assign themseves to the issue.
 
     1. #270 [6-01-01 Creation of a new code table ParticleSizeRange](https://github.com/wmo-im/wmds/issues/270)
-        -> a few more reviews needed, discuss question regarding "Hygroscopic growth factor, x μm equivalent" variable
 
         (MF) "PM" always refers to the aerodynamic diameter, so sizes smaller than 1 do not make sense. 
 
+        **Action: review proposal**
+
     1. #280 [1-01-01 Remove particle size range from variable name](https://github.com/wmo-im/wmds/issues/280) 
-        -> revision of branch needed
+ 
+        (JK) Hygroscopic growth factor needs to be expanded, the migration needs help from data center
+
     1. #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261) -> reminder: revision of variable description and list of tags needed, next step: assign tags to variables
+
+        (RH) prefers the terms "N species". The tags "C species", "H species", "O species" might be obsolete. It is less likely that a user searches for  e.g. all carbon species.
+
+        (GC) suggests to include HxOy as a tag.
+
+        (RH) will look into this proposal and consider if the community would use this tag.
+
+        (MF) suggests using a IUPAC approach. (JK) counters that the IUPAC system is not necessarily user driven, which the tags should be.
+
+        (RH) Is "acid" as a tag enough or should we distinguish between "organic acid" and "inorganic acid"? (DK) The tag "acid" is sufficient.
+
+        (RH) suggests to add the tag "Isotopologue".
+
     1. #257 [1-01-01 Path structure and tags of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257) -> revision of tags needed
+
+         (JK) "Major inorganic components" needs a definition because different users have different understandings. The term "major inorganic components" should be dropped as a tag.
+
+1. Oganizational 
+
+    (JW)  management of issues is confusing
+
+    (AM) suggests to assign responsibility to one person in the team to improve management
+
 1. Next meeting: 19 May, 12-13:30 UTC
 
 
