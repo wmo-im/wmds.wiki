@@ -1,3 +1,31 @@
+### **Meeting, 10.05.2021**
+
+Participants:
+Sebastien Villaume, Dagmar Kubistin, Markus Fiebig, Judd Welton, Gao Chen, Rebecca Hornbrook, John Nowak, Anna Milan, Jörg Klausen, Franziska Stürzl
+
+
+**Minutes (Summary)**
+
+1. Welcome 
+1. Approval of minutes 
+
+1. Progress on issues
+    1. #277 [1-06-01 New code list "Domain"](https://github.com/wmo-im/wmds/issues/277)
+    1. #278 [1-06-01 New code list "Matrix"](https://github.com/wmo-im/wmds/issues/278)
+        -> Proposals for other entries (with definition)? 
+    1. #275 [1-01-01 Addition of variables from WDCGG](https://github.com/wmo-im/wmds/issues/275)
+        -> confirmation by experts required
+    1. #270 [6-01-01 Creation of a new code table ParticleSizeRange](https://github.com/wmo-im/wmds/issues/270)
+        -> a few more reviews needed, discuss question regarding "Hygroscopic growth factor, x μm equivalent" variable
+    1. #280 [1-01-01 Remove particle size range from variable name](https://github.com/wmo-im/wmds/issues/280) 
+        -> revision of branch needed
+    1. #261 [Discussion on Gas phase variables](https://github.com/wmo-im/wmds/issues/261) -> reminder: revision of variable description and list of tags needed, next step: assign tags to variables
+    1. #257 [1-01-01 Path structure and tags of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257) -> revision of tags needed
+1. Next meeting: 19 May, 12-13:30 UTC
+
+
+---
+
 ### **Meeting, 26.04.2021**
 
 Participants:
@@ -24,6 +52,7 @@ Sebastien Villaume, Dagmar Kubistin, Markus Fiebig, Judd Welton, Gao Chen, Charl
     1. #257 [1-01-01 Path structure of Aerosol (particle phase) composition variables](https://github.com/wmo-im/wmds/issues/257) (MF)
     1. #182 [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182) (MF)
     1. #270 [6-01-01 Creation of a new code table ParticleSizeRange](https://github.com/wmo-im/wmds/issues/270) (FS, GC)
+---
 
 ### **Meeting, 31.03.2021**
 
