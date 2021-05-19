@@ -33,6 +33,7 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
     1. #280 [1-01-01 Remove particle size range from variable name](https://github.com/wmo-im/wmds/issues/280) (MF, JW, GC)
     1. #263 [Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263) (JW)
     1. #275 [1-01-01 Addition of variables from WDCGG](https://github.com/wmo-im/wmds/issues/275) (RH)
+    1. #168 [Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168) (FS, MF)
     1. Any other open issues according to Kanban
 
 1. Next meeting: 26 May, 2021 12:00-12:50 UTC (wrap-up for FT2021-2)
