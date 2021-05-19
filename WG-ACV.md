@@ -30,7 +30,8 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
 1. Progress on issues
     1. #182 [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182) (MF)
     1. #270 [6-01-01 Creation of a new code table ParticleSizeRange](https://github.com/wmo-im/wmds/issues/270) (FS, GC)
-    1. #280 [1-01-01 Remove particle size range from variable name](https://github.com/wmo-im/wmds/issues/280) (MF,JW,GC)
+    1. #280 [1-01-01 Remove particle size range from variable name](https://github.com/wmo-im/wmds/issues/280) (MF, JW, GC)
+    1. #263 [Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263) (JW)
     1. Any other open issues according to Kanban
 
 1. Next meeting: 26 May, 2021 12:00-12:50 UTC (wrap-up for FT2021-2)
