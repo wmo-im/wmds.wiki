@@ -37,7 +37,7 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
     1. #168 [Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168) (FS, MF)
     1. Any other open issues according to Kanban
 
-1. Next meeting: 26 May, 2021 12:00-12:50 UTC (wrap-up for FT2021-2)
+1. Next meeting: 26 May, 2021 14:00-15:00 UTC (wrap-up for FT2021-2)
 
 ### Later
 - Presentation on GCMD
