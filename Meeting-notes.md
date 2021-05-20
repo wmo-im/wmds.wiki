@@ -1,3 +1,23 @@
+### **Meeting, 19.05.2021**
+
+Participants: Gao Chen, Charles Brock, Rebecca Hornbrook, John Nowak, Dagmar Kubistin, Markus Fiebig, Judd Welton, Jörg Klausen, Franziska Stürzl
+
+**Minutes (Summary)**
+
+1. Welcome (5')
+1. Approval of minutes (5')
+1. Progress on issues
+    1. #182 [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182) (MF)
+    1. #270 [6-01-01 Creation of a new code table ParticleSizeRange](https://github.com/wmo-im/wmds/issues/270) (FS, GC)
+    1. #280 [1-01-01 Remove particle size range from variable name](https://github.com/wmo-im/wmds/issues/280) (MF, JW, GC)
+    1. #263 [Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263) (JW)
+    1. #275 [1-01-01 Addition of variables from WDCGG](https://github.com/wmo-im/wmds/issues/275) (RH)
+    1. #284 [1-01-01 Add description to gas phase variables](https://github.com/wmo-im/wmds/issues/284) (FS)
+    1. #168 [Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168) (FS, MF)
+    1. Any other open issues according to Kanban
+
+1. Next meeting: 26 May, 2021 14:00-15:00 UTC (wrap-up for FT2021-2)
+
 ### **Meeting, 10.05.2021**
 
 Participants:
