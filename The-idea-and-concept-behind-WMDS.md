@@ -48,7 +48,7 @@ The WMDR should be aligned with **INSPIRE**, an EU directive providing a framewo
 To describe an observation, it is useful to split it up into different aspects or dimensions (Observation = domain x subdomain(s) x variable x geometry x size x pressure x temperature x humidity x sample treatment x method x wave length(s)/frequency x instrument x operator). A metadata model such as WMDS re-groups and organizes all aspects in various feature types, thereby also creating dependencies and hierarchy.
 
 * observation = observed variable x geometry x procedure
-* observed variable = domain x subdomain(s) x variable
+* observed variable = domain x matrix/context x species/quantity
 * procedure = sampling x processing x reporting
 * sampling = size x pressure x temperature x humidity
 * processing = sample treatment x method x method details x instrument x operator
