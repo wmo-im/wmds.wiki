@@ -8,15 +8,61 @@ Participants: Gao Chen, Charles Brock, Rebecca Hornbrook, John Nowak, Dagmar Kub
 1. Approval of minutes (5')
 1. Progress on issues
     1. #182 [1-01-01: distinction between primary and secondary physical particle properties](https://github.com/wmo-im/wmds/issues/182) (MF)
+        	
+        (MF) distiction does not make sense, can be left out
+
+        (CB), (GC) agree 
+
+        (JK) decision of the team: distinction should be dropped, issue can be closed
+
     1. #270 [6-01-01 Creation of a new code table ParticleSizeRange](https://github.com/wmo-im/wmds/issues/270) (FS, GC)
+
+        (GC), (JW), (MF) agree to include other entries to the table, so that it can be used for both aerosol and cloud particles.
+
     1. #280 [1-01-01 Remove particle size range from variable name](https://github.com/wmo-im/wmds/issues/280) (MF, JW, GC)
+
+        (GC) and (MF) will provide descriptions for existing variables.
+
     1. #263 [Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263) (JW)
+
+        (JW) states that changes proposed by (GC) are ok
+
+        (JW) "Vertical distribution of properties" is used by us in OSCAR/Surface because there was no better alternative. We will support the migration 
+
+        (GC) proposal to replace "Effective radius" by "Effective size" to describe both radius and diameter.
+
+        (JW) for discovery purposes "Size" is more useful.
+
+        (JK) If it is needed for search, "size" should be a tag. It is better to have two variables than be ambiguous.
+
+        (CB) and (JW) agree, conclusion: add "Aerosol effective diameter".
+
+        (JW) proposes to add other variables for Ångström exponents (will leave a comment in the issue)
+
+        (GC) Are the characters "Å" and "ö" ok?
+
+        (JK) In the name yes! We are only limited in the notations, otherwise all UTF-8 characters can be used.
+
+        
     1. #275 [1-01-01 Addition of variables from WDCGG](https://github.com/wmo-im/wmds/issues/275) (RH)
+
+        (RH) "E/Z" should be revoved from variable name "C2H2Cl2 ((E/Z)-1,2-dichloroethene)".
+
+        (DK) and (RH) will review the proposal and add variables if necessary.
+
     1. #284 [1-01-01 Add description to gas phase variables](https://github.com/wmo-im/wmds/issues/284) (FS)
+
+        (GC) will contact Morgan Silverman about a review of this list.
+
     1. #168 [Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168) (FS, MF)
+
+        (JK) assigns (MF) to include a specific proposal with definitions 
+
     1. Any other open issues according to Kanban
 
 1. Next meeting: 26 May, 2021 14:00-15:00 UTC (wrap-up for FT2021-2)
+
+---
 
 ### **Meeting, 10.05.2021**
 
