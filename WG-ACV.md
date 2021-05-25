@@ -27,6 +27,7 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
 #### Agenda:
 1. Welcome (5')
 1. Approval of minutes (5')
+1. Syntax of variable names
 1. Progress on issues
     1. Ready for FT-2021-2?
         - [#275 1-01-01 Addition of gas phase variables](https://github.com/wmo-im/wmds/issues/275)
