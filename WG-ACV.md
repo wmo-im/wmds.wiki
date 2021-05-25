@@ -31,7 +31,10 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
     1. Ready for FT-2021-2?
         - [#275 1-01-01 Addition of gas phase variables](https://github.com/wmo-im/wmds/issues/275)
         - [#112 6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
-   
+    1. Status?
+         - [#270 6-01-01 Creation of a new code table ParticleSizeRange](https://github.com/wmo-im/wmds/issues/270)
+         - [#263 Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263)
+         - [#168 Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168)
 
 ### Later
 - Presentation on GCMD
