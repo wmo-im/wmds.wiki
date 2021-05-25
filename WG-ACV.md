@@ -51,6 +51,8 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
          - [#289 1-01-01 Addition of new particle phase variables and variable descriptions](https://github.com/wmo-im/wmds/issues/289)
          - [#168 Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168)
 
+Next meeting: 9 June 2021, 13:00 - 14:30 UTC
+
 ### Later
 - Presentation on GCMD
 
