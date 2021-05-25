@@ -1,3 +1,4 @@
+*   [2021-05-27-TT-WIGOSMD-10](https://github.com/wmo-im/wmds/wiki/2021-05-27-TT-WIGOSMD-10)
 *   [2021-05-11-TT-WIGOSMD-9](https://github.com/wmo-im/wmds/wiki/2021-05-11-TT-WIGOSMD-9)
 *   [2021-04-22-TT-WIGOSMD-8](https://github.com/wmo-im/wmds/wiki/2021-04-22-TT-WIGOSMD-8)
 *   [2021-03-24-TT-WIGOSMD-7](https://github.com/wmo-im/wmds/wiki/2021-03-24-TT-WIGOSMD-7)
