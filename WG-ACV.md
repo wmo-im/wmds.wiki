@@ -33,6 +33,7 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
         - [#112 6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
     1. Status?
          - [#270 6-01-01 Creation of a new code table ParticleSizeRange](https://github.com/wmo-im/wmds/issues/270)
+           Inclusion of size ranges "110 μm equivalent" etc.
          - [#263 Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263)
          - [#168 Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168)
 
