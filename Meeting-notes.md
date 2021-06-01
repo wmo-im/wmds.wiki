@@ -29,6 +29,8 @@ Participants: Gao Chen, Charles Brock, Rebecca Hornbrook, John Nowak, Dagmar Kub
          - [#263 Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263)
          - [#289 1-01-01 Addition of new particle phase variables and variable descriptions](https://github.com/wmo-im/wmds/issues/289)
          - [#168 Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168)
+1. Next meeting: 9 June 2021, 13:00 - 14:30 UTC
+
 
 ---
 
