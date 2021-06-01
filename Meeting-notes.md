@@ -1,3 +1,37 @@
+### **Meeting, 26.05.2021**
+
+Participants: Gao Chen, Charles Brock, Rebecca Hornbrook, John Nowak, Dagmar Kubistin, Markus Fiebig, Judd Welton, Jörg Klausen, Franziska Stürzl
+
+**Minutes (Summary)**
+
+1. Welcome (5')
+1. Approval of minutes (5')
+1. Syntax of variable names
+1. Progress on issues
+    1. Ready for FT-2021-2?
+        - [#275 1-01-01 Addition of gas phase variables](https://github.com/wmo-im/wmds/issues/275)
+
+             final confirmation of branch needed
+  
+        - [#112 6-02 Sample treatment (new codelist)](https://github.com/wmo-im/wmds/issues/112)
+
+             final confirmation of branch needed
+
+    1. Status?
+         - [#280 1-01-01 Remove particle size range from variable name](https://github.com/wmo-im/wmds/issues/280) (JK)
+
+             issue postponed until WMDR model is adapted
+
+         - [#270 6-01-01 Creation of a new code table ParticleSizeRange](https://github.com/wmo-im/wmds/issues/270) (FS)
+
+             inclusion of size ranges "110 μm equivalent" etc.?
+
+         - [#263 Aerosol variables and WMDR class modifications required to align with OSCAR requirements](https://github.com/wmo-im/wmds/issues/263)
+         - [#289 1-01-01 Addition of new particle phase variables and variable descriptions](https://github.com/wmo-im/wmds/issues/289)
+         - [#168 Total carbon variables for codetable 1-01-01.csv](https://github.com/wmo-im/wmds/issues/168)
+
+---
+
 ### **Meeting, 19.05.2021**
 
 Participants: Gao Chen, Charles Brock, Rebecca Hornbrook, John Nowak, Dagmar Kubistin, Markus Fiebig, Judd Welton, Jörg Klausen, Franziska Stürzl
