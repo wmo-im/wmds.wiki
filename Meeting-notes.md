@@ -7,6 +7,29 @@ Participants: Gao Chen, Charles Brock, Rebecca Hornbrook, John Nowak, Dagmar Kub
 1. Welcome (5')
 1. Approval of minutes (5')
 1. Syntax of variable names
+
+    ||notation|name|description|domain|matrix|tags|
+    |--|--|--|--|--|--|--|
+    |Variables for chemical species| x| [Molecular formula] ([some names]) in [matrix], [optional: size range]|IUPAC: [...], PubChem CID: [...], CAS     Number: [...]|Atmosphere/Ocean/...|Gas phase/Particle phase/Total deposition/...|matrix, some other categories|
+    |Other variables related to matrices| y | [Property/physical quantity], [optional: size range]|useful unambiguous definition         |Atmosphere/Ocean/...|Gas phase/Particle phase/Total deposition/...|matrix, some other categories|
+    |Other variables | z | variable name|useful unambiguous definition |Atmosphere/Ocean/...|-|some categories|
+
+    Examples:
+    1. CH3Cl (methylchloride); path: \Atmosphere\ **Gas** \Reactive Gas\CH3Cl (methylchloride)
+    1. Chloride (Cl-), PM1; path: \Atmosphere\ **Aerosol** \Composition\Inorganic anions\Chloride (Cl-), **_PM1_**
+    1. Light absorption coefficient, PM1; path: \Atmosphere\Aerosol\Optical properties\Light absorption coefficient, **_PM1_**
+    1. C14H10 (anthracene), **in air and aerosol**; path: \Atmosphere\POPs\PAH\C14H10 (anthracene), in air and aerosol
+    1. Atmospheric pressure; path: \Atmosphere\Pressure\Atmospheric pressure
+
+    new approach:
+    ||notation|name|description|domain|matrix|tags|
+    |--|--|--|--|--|--|--|
+    |i.| 280| CH3Cl (methylchloride) in **gas phase**|IUPAC: chloromethane, PubChem CID: 6327, CAS Number: 74-87-3|Atmosphere|Gas phase|Gas phase|
+    |ii.| 614 | Chloride (Cl-) in **particle phase**, _**PM1**_|IUPAC: chloride, PubChem CID: 312, CAS Number: 16887-00-6|Atmosphere|Particle phase|Particle phase, inorganic anions|
+    |iii. | 316 | Light absorption coefficient, **_PM1_**|A measure of light attenuation due to absorption by aerosol particles expressed as the Beer-Lambert Law exponent at unit path distance. |Atmosphere|Particle phase|Particle phase, Optical properties|
+    |iv. | 337| C14H10 (anthracene) **in aerosol**|... |Atmosphere|Aerosol|Aerosol, POPs, PAH|
+    |v. | 216| Atmospheric pressure| ...|Atmosphere|-|Pressure|
+
 1. Progress on issues
     1. Ready for FT-2021-2?
         - [#275 1-01-01 Addition of gas phase variables](https://github.com/wmo-im/wmds/issues/275)
