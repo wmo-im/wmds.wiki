@@ -28,7 +28,7 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
 1. Welcome (5')
 1. Approval of minutes (5')
 1. Syntax of variable names and tags
-1. Review of issues
+1. Review of issues, [project board](https://github.com/wmo-im/wmds/projects/7)
 
 
 ### Later
