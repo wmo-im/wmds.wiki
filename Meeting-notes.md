@@ -6,7 +6,10 @@ Participants: Gao Chen, Charles Brock, Rebecca Hornbrook, John Nowak, Dagmar Kub
 
 1. Welcome (5')
 1. Approval of minutes (5')
-1. Syntax of variable names
+1. Syntax of variable names (presentation)
+    
+    The approach to split up information on observed properties into different dimensions (Species/state variable - domain - matrix - size cut-off - ...) requires changes to the WMDR model and therefore cannot be implemented immediately. 
+    We propose to use the following syntax as an interim solution:
 
     ||notation|name|description|domain|matrix|tags|
     |--|--|--|--|--|--|--|
@@ -21,7 +24,7 @@ Participants: Gao Chen, Charles Brock, Rebecca Hornbrook, John Nowak, Dagmar Kub
     1. C14H10 (anthracene), **in air and aerosol**; path: \Atmosphere\POPs\PAH\C14H10 (anthracene), in air and aerosol
     1. Atmospheric pressure; path: \Atmosphere\Pressure\Atmospheric pressure
 
-    new approach:
+    New solution:
     ||notation|name|description|domain|matrix|tags|
     |--|--|--|--|--|--|--|
     |i.| 280| CH3Cl (methylchloride) in **gas phase**|IUPAC: chloromethane, PubChem CID: 6327, CAS Number: 74-87-3|Atmosphere|Gas phase|Gas phase|
