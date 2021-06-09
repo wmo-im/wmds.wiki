@@ -27,6 +27,8 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
 #### Agenda:
 1. Welcome (5')
 1. Approval of minutes (5')
+1. Syntax of variable names and tags
+1. Review of issues
 
 
 ### Later
