@@ -10,12 +10,16 @@ Participants: Gao Chen, Sebastien Villaume, Charles Brock, Rebecca Hornbrook, Jo
     (JK) informs about possible changes to the [WMDR model](https://schemas.wmo.int/wmdr/1.0/html/). 
     
     For observations, the model adopts the O&M standard. To define an observation it provides the categories "Feature of interest" and "Observed property", which we interpret as "Domain" and "Observed variable". Additional information can only be included by parameters as name - value pairs. With codelists for parameters such as the size range, relative humidity etc. a name - value pair would consist of a link to the code list (name) and a link to a certain entry (value).
-Changes to the O&M standard (OGC) are possible but take years.
+Fundamental changes to the O&M standard (OGC) like the inclusion of a third category for matrix are possible but take years.
 
+    Conclusion:
+    The group recommends a normalisation of the vocabulary and to wait until the WMDR model is reworked and adapted, before making important changes to the code tables for observed variables.
+    
     Links:
     * [I-ADOPT Framework](https://www.rd-alliance.org/sites/default/files/I-ADOPT%20framework%20EGU_2.jpg)
     * [I-ADOPT WG case statement](https://www.rd-alliance.org/groups/interoperable-descriptions-observable-property-terminology-wg-i-adopt-wg)
     * [AERIS data catalogue](https://en.aeris-data.fr/catalogue-en/)
+    * Paper: [Evaluating FAIR maturity through a scalable, automated, community-governed framework](https://www.nature.com/articles/s41597-019-0184-5)
 
 
 
