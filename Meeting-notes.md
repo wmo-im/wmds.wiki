@@ -1,3 +1,24 @@
+### **Meeting, 10.06.2021**
+
+Participants: Gao Chen, Sebastien Villaume, Charles Brock, Rebecca Hornbrook, John Nowak, Dagmar Kubistin, Markus Fiebig, Jörg Klausen,
+
+#### Agenda:
+1. Welcome (5')
+1. Approval of minutes (5')
+1. Syntax of variable names and tags (Review from last meeting)
+
+    (JK) informs about possible changes to the [WMDR model](https://schemas.wmo.int/wmdr/1.0/html/). 
+    
+    For observations, the model adopts the O&M standard. To define an observation it provides the categories "Feature of interest" and "Observed property", which we interpret as "Domain" and "Observed variable". Additional information can only be included by parameters as name - value pairs. With codelists for parameters such as the size range, relative humidity etc. a name - value pair would consist of a link to the code list (name) and a link to a certain entry (value).
+Changes to the O&M standard (OGC) are possible but take years.
+
+    Links:
+    * [I-ADOPT Framework](https://www.rd-alliance.org/sites/default/files/I-ADOPT%20framework%20EGU_2.jpg)
+    * [I-ADOPT WG case statement](https://www.rd-alliance.org/groups/interoperable-descriptions-observable-property-terminology-wg-i-adopt-wg)
+    * [AERIS data catalogue](https://en.aeris-data.fr/catalogue-en/)
+
+
+
 ### **Meeting, 26.05.2021**
 
 Participants: Gao Chen, Charles Brock, Rebecca Hornbrook, John Nowak, Dagmar Kubistin, Markus Fiebig, Judd Welton, Jörg Klausen, Franziska Stürzl
