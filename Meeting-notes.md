@@ -1,4 +1,4 @@
-### **Meeting, 10.06.2021**
+### **Meeting, 09.06.2021**
 
 Participants: Gao Chen, Sebastien Villaume, Charles Brock, Rebecca Hornbrook, John Nowak, Dagmar Kubistin, Markus Fiebig, Jörg Klausen, Franziska Stürzl
 
