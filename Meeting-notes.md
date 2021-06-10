@@ -1,6 +1,6 @@
 ### **Meeting, 10.06.2021**
 
-Participants: Gao Chen, Sebastien Villaume, Charles Brock, Rebecca Hornbrook, John Nowak, Dagmar Kubistin, Markus Fiebig, Jörg Klausen,
+Participants: Gao Chen, Sebastien Villaume, Charles Brock, Rebecca Hornbrook, John Nowak, Dagmar Kubistin, Markus Fiebig, Jörg Klausen, Franziska Stürzl
 
 #### Agenda:
 1. Welcome (5')
