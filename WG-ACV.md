@@ -6,7 +6,6 @@ The goal of this group, established by the TT-WIGOSMD, is to improve the WIGOS v
 **Members**
 * Jörg Klausen (@joergklausen)
 * Gao Chen (@gaochen-larc)
-* Richard Eckman
 * Franziska Stürzl (@fstuerzl)
 * Markus Fiebig (@markusfiebig)
 * Sebastien Villaume (@sebvi)
@@ -47,12 +46,12 @@ The main objective of this group is to improve the vocabulary on atmospheric com
 - Sampling attributes and method details
     - Identify the key attributes of the process of observation that determine the result 
 ---
-## Information model of WIGOS metadata 
+## Information model of WIGOS metadata (v2021-06-12)
 The information of WIGOS is a profile of ISO/OGC Observations and Measurements (O&M). It models an observation as a combination of various aspects of an observation that may influence the result, combined here using an operator 'x' (the current focus of WG-ACV are the aspects marked in **bold**):
 
-* observation = observed variable x geometry x procedure
-* **observed variable = domain x matrix x variable** 
-* domain = {Atmosphere|Terrestrial|Earth|Ocean|Outer Space}
+* observation = featureOfInterest x observedProperty x geometry x procedure
+* featureOfInterest = domain = {Atmosphere|Terrestrial|Earth|Ocean|Outer Space} - NB: See [#277](https://github.com/wmo-im/wmds/issues/277) for discussion.
+* **observedProperty = matrix x variable** 
 * **matrix** = the specific physical phase of interest for the observation
 * **variable** = biogeochemical species or physical quantity
 * geometry = {point|line|area|volume|vertical profile|total column} as defined in [Geometry](http://codes.wmo.int/wmdr/Geometry)
@@ -67,7 +66,7 @@ The information of WIGOS is a profile of ISO/OGC Observations and Measurements (
 
 ---
 ## Priority issues for WG-ACV
-All issues related to this working group can be at: [Project on GitHub](https://github.com/wmo-im/wmds/projects/7)
+All issues related to this working group can be found at: [Project on GitHub](https://github.com/wmo-im/wmds/projects/7)
 
 ---
 ## Notes and useful links
