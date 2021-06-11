@@ -47,23 +47,7 @@ The main objective of this group is to improve the vocabulary on atmospheric com
     - Identify the key attributes of the process of observation that determine the result 
 ---
 ## Information model of WIGOS metadata (v2021-06-12)
-The information of WIGOS is a profile of ISO/OGC Observations and Measurements (O&M). It models an observation as a combination of various aspects of an observation that may influence the result, combined here using an operator 'x' (the current focus of WG-ACV are the aspects marked in **bold**):
-
-* observation = featureOfInterest x observedProperty x geometry x procedure
-* featureOfInterest = domain = {Atmosphere|Terrestrial|Earth|Ocean|Outer Space} - NB: See [#277](https://github.com/wmo-im/wmds/issues/277) for discussion.
-* **observedProperty = matrix x variable** 
-* **matrix** = the specific physical phase of interest for the observation - NB: See [#278](https://github.com/wmo-im/wmds/issues/278) for discussion.
-* **variable** = biogeochemical species or physical quantity
-* geometry = {point|line|area|volume|vertical profile|total column} as defined in [Geometry](http://codes.wmo.int/wmdr/Geometry)
-* procedure = **sampling** x processing x **reporting**
-* **sampling = particleSizeRange x sizing methodology x pressure x temperature x humidity x wavelength/frequency**
-* **particleSizeRange** - see [#270](https://github.com/wmo-im/wmds/issues/270) for discussion.
-* processing = sample treatment x method x method details x instrument (x operator)
-* method = bio/physico/chemical principle used to make the observation
-* method details = free text describing specifics of the method of observation
-* instrument = manufacturer x model x serial number
-* operator = an individual involved in making the observation
-* reporting = pressure x temperature x humidity x unit x ... 
+Please see [Information model of WIGOS metadata](https://github.com/wmo-im/wmds/wiki/Information-model-of-WIGOS-metadata)
 
 ---
 ## Priority issues for WG-ACV
