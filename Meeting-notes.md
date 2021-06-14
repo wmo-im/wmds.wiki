@@ -7,7 +7,7 @@ Participants: Gao Chen, Sebastien Villaume, Charles Brock, Rebecca Hornbrook, Jo
 1. Approval of minutes (5')
 1. Syntax of variable names and tags (Review from last meeting)
 
-    (JK) informs about possible changes to the [WMDR model](https://schemas.wmo.int/wmdr/1.0/html/). See also [Content model of WIGOS metadata](https://github.com/wmo-im/wmdr/wiki/Content-model-of-WIGOS-metadata)
+    (JK) informs about possible changes to the [WMDR model](https://schemas.wmo.int/wmdr/1.0/html/). See also: [Content model of WIGOS metadata](https://github.com/wmo-im/wmdr/wiki/Content-model-of-WIGOS-metadata)
     
     For observations, the model adopts the O&M standard. To define an observation it provides the categories "Feature of interest" and "Observed property", which we interpret as "Domain" and "Observed variable". Additional information can only be included by parameters as name - value pairs. With codelists for parameters such as the size range, relative humidity etc. a name - value pair would consist of a link to the code list (name) and a link to a certain entry (value).
 Fundamental changes to the O&M standard (OGC) like the inclusion of a third category for matrix are possible but take years.
