@@ -46,8 +46,8 @@ The main objective of this group is to improve the vocabulary on atmospheric com
 - Sampling attributes and method details
     - Identify the key attributes of the process of observation that determine the result 
 ---
-## Information model of WIGOS metadata (v2021-06-12)
-Please see [Information model of WIGOS metadata](https://github.com/wmo-im/wmds/wiki/Information-model-of-WIGOS-metadata)
+## Content model of WIGOS metadata
+Please see [Content model of WIGOS metadata](https://github.com/wmo-im/wmdr/wiki/Content-model-of-WIGOS-metadata)
 
 ---
 ## Priority issues for WG-ACV
