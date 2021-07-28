@@ -66,6 +66,119 @@ In addition, some variables are listed in the code table with specific size info
     NB: The tag "Reactive gas" is not confirmed.
 
 # Tags
+
+## Vocabulary of tags
+The following table lists tags independent from domains or matrices, to which they are related. It provides definitions and - if a tag is part of a logical structure - specifies another tags, that represent a broader concept. E. g. the tag "pinaceae" refers to a specific family of pollen and thus is part of the broader term "pollen". 
+
+**DRAFT**
+|Tag |Definition|Dependencies (for nested tags)|
+|---|------------------------------------|-|
+|chemical composition|||
+|inorganic species|Chemical compound that typically lacks C-H bonds||
+|organic species|Chemical compound that typically contains C-H bonds||
+|anion|Negatively charged chemical species||
+|cation|Positively charged chemical species||
+|trace element|||
+|N species|Chemical compound containing nitrogen||
+|S species|Chemical compound containing sulphur||
+|P species|Chemical compound containing phosphorous||
+|H species|Chemical compound containing hydrogen||
+|O species|Chemical compound containing oxygen||
+|C species|Chemical compound containing carbon||
+|Cl species|Chemical compound containing chlorine||
+|carbonaceous material|||
+|acid|Chemical compound that can donate a proton or accept an electron pair||
+|alkane|Acyclic saturated hydrocarbon (hydrocarbon, in which all carbon - carbon bonds are single)||
+|alkene|Hydrocarbon containing one or more double bonds||
+|alkyne|Unsaturated hydrocarbon containing at least one carbon—carbon triple bond||
+|aromatic|Organic compound with cyclic, planar structure with pi-bonds in resonance||
+|aldehyde|Organic compound that has a -CHO functional group||
+|ketone|Organic compound that has a -C-(C=O)-C- functional group||
+|ether|Organic compound that has a -C-O-C- functional group||
+|ester|Organic compound that has a -C(O)-O-C- functional group||
+|alcohol|Organic compound that has a -C-OH functional group||
+|terpene|Organic compounds with the formula (C5H8)n||
+|nitrate|||
+|nitrile/cyano|Organic compound that has a -C≡N functional group||
+|isotopologue|Chemical compound with a specific isotopic signature||
+|greenhouse gas|Gases that absorb and emit infrared radiation in the wavelength range emitted by Earth||
+|CFC|Chlorinated fluorinated compound||
+|HCFC|Hydro chlorinated fluorinated compound||
+|HFC|Hydro fluorinated compound||
+|PFC|Perfluorinated compound||
+|halon|Organohalogen compounds containing bromine and fluorine and one or two carbons||
+|halocarbon|Halogenated compound||
+|VOC|Volatile organic compound||
+|OVOC|Oxygenated volatile organic compound||
+|BVOC|Biological volatile organic compound||
+|POP|Persistent organic pollutant||
+|PAH|Polyaromatic hydrocarbon||
+|mixed stereoisomer|||
+|specified stereoisomer|||
+|physical property|||
+|optical property|||
+|dynamics|||
+|humidity|||
+|lightning|||
+|precipitation|||
+|pressure|||
+|radiation|||
+|IR||radiation|
+|solar||radiation|
+|UV||radiation|
+|radionuclide|||
+|temperature|||
+|visibility|||
+|obscurations||visibility|
+|wind|||
+|clouds|Condensed water in the atmosphere||
+|ice|||
+|position|||
+|type|||
+|bioaerosol|Particles of biological origin||
+|fungi|||
+|capnodiales|Order of capnodiales fungi|fungi|
+|pleosporales|Order of pleosporales fungi|fungi|
+|pollen|||
+|adoxaceae|Adoxaceae family pollen|pollen|
+|altingiaceae|Altingiaceae family pollen|pollen|
+|amaranthaceae|Amaranthaceae family pollen|pollen|
+|aquifoliaceae|Aquifoliaceae family |pollen|
+|arecaceae|Arecaceae family pollen|pollen|
+|betulaceae|Betulaceae family pollen|pollen|
+|brassicaceae|Brassicaceae family pollen|pollen|
+|buxaceae|Buxaceae family pollen|pollen|
+|cannabaceae|Cannabaceae family pollen|pollen|
+|caryophyllaceae|Caryophyllaceae family pollen|pollen|
+|cupressaceae|Cupressaceae family pollen|pollen|
+|cyperaceae|Cyperaceae family pollen|pollen|
+|elaeagnaceae|Elaeagnaceae family pollen|pollen|
+|ericaceae|Ericaceae family pollen|pollen|
+|euphorbiaceae|Euphorbiaceae family pollen|pollen|
+|fagaceae|Fagaceae family pollen|pollen|
+|ginkgoaceae|Ginkgoaceae family pollen|pollen|
+|juglandaceae|Juglandaceae family pollen|pollen|
+|juncaceae|Juncaceae family pollen|pollen|
+|malvaceae|Malvaceae family pollen|pollen|
+|moraceae|Moraceae family pollen|pollen|
+|oleaceae|Oleaceae family pollen|pollen|
+|pinaceae|Pinaceae family pollen|pollen|
+|plantaginaceae|Plantaginaceae family pollen|pollen|
+|platanaceae|Platanaceae family pollen|pollen|
+|poaceae|Poaceae family pollen|pollen|
+|polygonaceae|Polygonaceae family pollen|pollen|
+|ranunculaceae|Ranunculaceae family pollen|pollen|
+|rosaceae|Rosaceae family pollen|pollen|
+|salicaceae|Salicaceae family pollen|pollen|
+|sapindaceae|Sapindaceae family pollen|pollen|
+|taxaceae|Taxaceae family pollen|pollen|
+|ulmaceae|Ulmaceae family pollen|pollen|
+|umbelliferae|Umbelliferae family pollen|pollen|
+|urticaceae|Urticaceae family pollen|pollen|
+
+---
+**OUTDATED**
+
 ## Tags on the Domain level
 To group variables for which the concept of 'matrix' is not defined, tags can be defined on the domain level as 'classifiers'. Issue [#277 1-06-01 New code list "Domain"](https://github.com/wmo-im/wmds/issues/277) contains a proposal to add the domains used in the WIGOS Metadata Standard in Category 1: Observed variable as a separate code table.
 
