@@ -132,7 +132,7 @@ The following table lists tags independent from domains or matrices, to which th
 |obscurations||visibility|
 |wind|||
 |clouds|Condensed water in the atmosphere||
-|ice|||
+|cloud ice|||
 |position|||
 |type|||
 |bioaerosol|Particles of biological origin||
@@ -175,6 +175,18 @@ The following table lists tags independent from domains or matrices, to which th
 |ulmaceae|Ulmaceae family pollen|pollen|
 |umbelliferae|Umbelliferae family pollen|pollen|
 |urticaceae|Urticaceae family pollen|pollen|
+|biology|||
+|biogeochemistry|||
+|nutrients|||
+|plankton|||
+|topography|||
+|dissolved material|||
+|sea surface height|||
+|sea state|||
+|ocean surface stress|||
+|sea ice|||
+|CTD|||
+
 
 ---
 **OUTDATED**
