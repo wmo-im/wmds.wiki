@@ -14,4 +14,9 @@
 
 For more details on branch management and repository workflow, see [wmo-im guidance](https://github.com/wmo-im/wmo-im.github.io/wiki/Repository-Workflow-Guidance).  
 
-(Outdated, needs revision) You can find detailed instructions how to change a table [here](https://github.com/wmo-im/wmds/wiki/How-to-work-on-the-Codetables).
+Related pages: 
+* https://github.com/wmo-im/wmds/wiki/Guidance-for-Removal-of-Terms
+* https://github.com/wmo-im/wmds/wiki/Guidance-for-spelling-of-notation
+* https://github.com/wmo-im/wmds/wiki/Rules-for-Codetables
+
+(Outdated, needs revision) You can find detailed instructions how to change a table [here](https://github.com/wmo-im/wmds/wiki/How-to-work-on-the-Codetables).ow to change a table [here](https://github.com/wmo-im/wmds/wiki/How-to-work-on-the-Codetables).
