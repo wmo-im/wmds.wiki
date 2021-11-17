@@ -31,7 +31,7 @@ Feature property, examples:
 * Mass concentration of sulphate in the PM1 to PM2.5 size range of ambient aerosol in the free troposhere
  
 **O&M** (Observations and Measurements) defines a core set of properties for an observation:
-* feature of interest, e.g., the free troposphere
+* feature of interest, e.g., the atmosphere
 * observed property, e.g., Mass concentration of sulphate in the particle phase [in the atmosphere]. This can/should be further specified by documenting the particle size range, the relative humidity, the temperature, perhaps the pressure.
 * procedure – the instrument, algorithm or process used (which may be described using SensorML)
 * phenomenon time – the real-world time associated with the result
