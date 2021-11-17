@@ -4,11 +4,11 @@
 
 1.  Choose a meaningful title and explain the problem and the rationale for your suggestion. If your issue addresses a specific code table, prefix the title with the x-y-z number of the table. 
 
-2. Make a proposition how the problem can be solved and discuss it with the team on the issue-page here in Github.
+2. Make a proposition how the problem can be solved and discuss it with the team on the issue-page here in GitHub.
 
 3. Add one or more appropriate label(s). 
  
-3. Once a solution is determined, a member of the TT-WIGOSMD or the WMO Secretariat will create a branch to implement the solution and add the URL to this branch in the original issue request box. Branches should be named 'Issue-#', where # is the issue number. Make the changes on the branch and commit them with a comment summarising what you did. Copy the commit number into the issue completed with a short explanation.
+3. Once a solution is determined, a member of the TT-WIGOSMD or the WMO Secretariat will create a branch to implement the solution and add the URL to this branch in the original issue request box. Branches should be named 'issue#', where # is the issue number. Make the changes on the branch and commit them with a comment summarising what you did. Copy the commit number into the issue completed with a short explanation.
 
 **Important:** Check the encoding of the CSV before you commit it. We only work with CSV in UTF-8.
 
