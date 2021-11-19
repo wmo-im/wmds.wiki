@@ -19,7 +19,7 @@ The Standard is expressed formally as a [UML model](https://schemas.wmo.int/wmdr
 
 ### Requirements 
 
-The WMDR must be compliant with **ISO 19156** (Geographic information — Observations and measurements). 
+The WMDR must be compliant with **ISO 19156** (Geographic information — Observations and measurements, O&M). 
 An observation is an _act that results in the estimation of the value of a feature property_, and involves application of a specified procedure, such as a sensor, instrument, algorithm or process chain. The procedure may be applied in-situ, remotely, or ex-situ with respect to the sampling location. Use of a common model for observation metadata allows data to be combined unambiguously, across discipline boundaries. Observation details are also important for data discovery and for data quality estimation. An observation is defined in terms of the set of properties that support these applications.
  
 Feature property, examples:
@@ -28,7 +28,7 @@ Feature property, examples:
 * Cloud type 
 * Mass concentration of sulphate in the PM1 to PM2.5 size range of ambient aerosol in the free troposhere
  
-**O&M** (Observations and Measurements) defines a core set of properties for an observation:
+**O&M** defines a core set of properties for an observation:
 * feature of interest, e.g., the atmosphere
 * observed property, e.g., Mass concentration of sulphate in the particle phase [in the atmosphere]. This can/should be further specified by documenting the particle size range, the relative humidity, the temperature, perhaps the pressure.
 * procedure – the instrument, algorithm or process used (which may be described using SensorML)
@@ -44,7 +44,7 @@ The WMDR should be aligned with **INSPIRE**, an EU directive providing a framewo
 
 ## Evolution of the WIGOS metadata information model - towards WMDR 2.0
 
-To evolve the [WMDR UML model](https://schemas.wmo.int/wmdr/1.0/html/) ([documentation](https://schemas.wmo.int/wmdr/1.0/documentation/WMDR_ModelAndSchemaSpecification.pdf)), a coherent definition of terminology is needed. The objective of the WMDS remain, namely to describe observations comprehensively, to 'enable adequate use of observations'. WMDR 1.0 was developed with this in mind and has proven useful since its inception around 2015. Some shortcomings also became apparent that motivated a review of the basics, to re-assess the metadata elements relevant to meet the original objective, to compare the existing WMDR against them, and expand, or perhaps in part better define terms in use. We can draw inspiration from the existing approaches by others. 
+To evolve the [WMDR UML model](https://schemas.wmo.int/wmdr/1.0/html/) ([documentation](https://schemas.wmo.int/wmdr/1.0/documentation/WMDR_ModelAndSchemaSpecification.pdf)), a coherent definition and common understanding of terminology is needed. The objective of the WMDS remain, namely to describe observations comprehensively, to 'enable adequate use of observations'. WMDR 1.0 was developed with this in mind and has proven useful since its inception around 2015. Modeling WMDR in compliance with ISO19156 (O&M) has also proved useful. However, some shortcomings have become apparent that motivated a review of the basics, to re-assess the metadata elements relevant to meet the original objective, to compare the existing WMDR against them, and expand, or perhaps in part better define terms in use. 
 
 
 ### Elements to describe observations
