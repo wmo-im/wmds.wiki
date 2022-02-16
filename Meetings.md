@@ -1,3 +1,4 @@
+*   [022-02-17-ET-WIGOSMD-19](https://github.com/wmo-im/wmds/wiki/2022-02-17-ET-WIGOSMD-19)
 *   [2022-01-27-TT-WIGOSMD-18](https://github.com/wmo-im/wmds/wiki/2022-01-27-TT-WIGOSMD-18)
 ## 2021
 *   [2021-12-16-TT-WIGOSMD-17](https://github.com/wmo-im/wmds/wiki/2021-12-16-TT-WIGOSMD-17)
