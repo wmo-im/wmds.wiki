@@ -14,3 +14,37 @@
   * (coming soon....)
 ## Actions
 ## Attendees
+**Team members**
+| Name | Present |  
+|------|---------|  
+| Jörg Klausen (Switzerland Chair TT-WIGOSMD) |X|  
+| Tom Kralidis (Canada ET-Metadata Chair) | |  
+| Gao Chen (USA) | X |  
+| Lara Ferrighi (Norway) | |  
+| Rainer Maerz (Germany) | |  
+| Shuli HAN (China) | |  
+| Juan Bianchi (Argentina) | |
+ 
+**Guests/Collaborators**
+| Name | Present |  
+|------|---------|  
+| Katharina Scleidt |X|  
+| Franziska Stürzl |X|  
+| Markus Fiebig, NILU |X|
+| Jeremy Tandy |X|
+| Ikke Rinne | |
+| Silvano Pecora | |
+| Alex Vermeulen | |
+| O Godoy | |
+
+
+
+
+
+**WMO Secretariat**
+| Name | Present |  
+|------|---------|  
+| Enrico Fucile | |
+| Anna Milan |X|
+| Dave Berry |X| 
+ 
