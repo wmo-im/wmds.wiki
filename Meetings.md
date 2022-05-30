@@ -1,5 +1,6 @@
 *   [2022-05-31-TT-WIGOSMD-23](https://github.com/wmo-im/wmds/wiki/2022-05-31-TT-WIGOSMD-23)
 *   [2022-05-19-TT-WIGOSMD-22](https://github.com/wmo-im/wmds/wiki/2022-05-19-TT-WIGOSMD-22)
+*   [2022-05-12-Connecting-the-dots:-OGC-OMS,-WIGOS-MD,-I-ADOPT](https://github.com/wmo-im/wmds/wiki/2022-05-12-Connecting-the-dots:-OGC-OMS,-WIGOS-MD,-I-ADOPT)
 *   [2022-04-28-TT-WIGOSMD-21](https://github.com/wmo-im/wmds/wiki/2022-04-28-TT-WIGOSMD-21)
 *   [2022-03-22-TT-WIGOSMD-20](https://github.com/wmo-im/wmds/wiki/2022-03-22-TT-WIGOSMD-20)
 *   [2022-02-17-TT-WIGOSMD-19](https://github.com/wmo-im/wmds/wiki/2022-02-17-TT-WIGOSMD-19)
