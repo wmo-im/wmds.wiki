@@ -21,8 +21,7 @@
 | Tom Kralidis (Canada ET-Metadata Chair) | |  
 | Gao Chen (USA) | X |  
 | Lara Ferrighi (Norway) | |  
-| Rainer Maerz (Germany) | |  
-| Shuli HAN (China) | |  
+| Rainer Maerz (Germany) |X|  
 | Juan Bianchi (Argentina) | |
  
 **Guests/Collaborators**
@@ -34,12 +33,8 @@
 | Jeremy Tandy |X|
 | Ikke Rinne | |
 | Silvano Pecora | |
-| Alex Vermeulen | |
+| Alex Vermeulen |X|
 | O Godoy | |
-
-
-
-
 
 **WMO Secretariat**
 | Name | Present |  
