@@ -72,7 +72,7 @@ A metadata model such as WMDR re-groups and organizes all these aspects in vario
 * subdomain(s) involves concepts like matrix and further grouping of variables, "matrix" refers to concepts like "gas phase", "particle phase", "total atmospheric deposition" etc.
 * species/quantity = biogeochemical species or physical quantity, e.g., carbon dioxide, active layer thickness, chlorophyll, temperature
 
-**Mapping between WMDR and WIGOS code lists**
+### Mapping between WMDR and WIGOS code lists
 
 For WMDR 1.0(RC9), the mapping is a follows
 
