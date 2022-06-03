@@ -101,3 +101,4 @@ NOTE 5: wmdrConstraints = {'particleSizeMax', 'particleSizeMin', 'relativeHumidi
 ***
 Useful links:
 * https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_Mappings
+* https://www.rd-alliance.org/group/interoperable-descriptions-observable-property-terminology-wg-i-adopt-wg/wiki/i-adopt-0
