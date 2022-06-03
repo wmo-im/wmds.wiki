@@ -72,6 +72,31 @@ A metadata model such as WMDR re-groups and organizes all these aspects in vario
 * subdomain(s) involves concepts like matrix and further grouping of variables, "matrix" refers to concepts like "gas phase", "particle phase", "total atmospheric deposition" etc.
 * species/quantity = biogeochemical species or physical quantity, e.g., carbon dioxide, active layer thickness, chlorophyll, temperature
 
+**Mapping between WMDR and WIGOS code lists**
+
+For WMDR 1.0(RC9), the mapping is a follows
+
+WMDR1.0(RC9)|WMO Codes Registry
+--|--
+observedProperty|http://codes.wmo.int/wmdr/ObservedVariableAtmosphere<br>http://codes.wmo.int/wmdr/ObservedVariableEarth<br>http://codes.wmo.int/wmdr/ObservedVariableOcean<br>http://codes.wmo.int/wmdr/ObservedVariableOuterSpace<br>http://codes.wmo.int/wmdr/ObservedVariableTerrestrial
+
+FT2022-2 introduces new WMDR code lists 'Domain' and 'Matrix'. With this, the following improvement is possible without a change of the model, but it requires a change to the [specification](http://schemas.wmo.int/wmdr/1.0RC9/documentation/WMDR_ModelAndSchemaSpecification.pdf) of the business rules and parsers wishing to exploit this. This change is currently (June 2022) work in progress, the current draft is available [here](https://github.com/wmo-im/wmdr/blob/dev/documentation/WMDR_ModelAndSchemaSpecification.docx). Essentially, it makes explicit use of featureOfInterest, observedProperty and OM_Observation/property, whereby featureOfInterest and OM_Observation/property are viewed as 'constraints' of observedProperty:
+
+* Subject of interest (ObservedVariable) = _observedProperty_ of _featureOfInterest_ [with _wmdrConstraints_]
+    * observedProperty = [wmdrProperty of] wmdrObservedVariable
+    * featureOfInterest = [wmdrMatrix (in/of) the] wmdrDomain
+    * wmdrConstraints = OM_Observation/property:namedValue 
+
+NOTE 1: The prefix wmdr indicates that a WMDR code lists exists (or will be needed)
+
+NOTE 2: wmdrProperty = {'concentration', 'intensity', 'bending angle', 'colour', ...} is a new code list to be established, whose use is conditional on wmdrObservedVariable in the case where the value of wmdrObservedVariable leaves room for interpretation. 
+
+NOTE 3: wmdrObservedVariable is a consolidated combination of the existing codelists wmdrObservedVariableX, where X = {'Atmosphere', 'Ocean', ...}
+
+NOTE 4: Use of wmdrMatrix is conditional on the context as determined by wmdrObservedVariable and featureOfInterest
+
+NOTE 5: wmdrConstraints = {'particleSizeMax', 'particleSizeMin', 'relativeHumidityMax', 'relativeHumidityMin', 'temperatureMax', 'temperatureMin', 'wavelengthRangeLower', 'wavelengthRangeUpper', ...} is a new code list to be established, whose use is conditional on wmdrObservedVariable in the case where the value of wmdrObservedVariable leaves room for interpretation. 
+
 
 ***
 Useful links:
