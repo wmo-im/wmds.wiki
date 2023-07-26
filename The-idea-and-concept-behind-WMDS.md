@@ -102,3 +102,11 @@ NOTE 5: wmdrConstraints = {'particleSizeMax', 'particleSizeMin', 'relativeHumidi
 Useful links:
 * https://wiki.esipfed.org/Attribute_Convention_for_Data_Discovery_Mappings
 * https://www.rd-alliance.org/group/interoperable-descriptions-observable-property-terminology-wg-i-adopt-wg/wiki/i-adopt-0
+* Miscellaneous vocabulary servers and vocabulary builders (non-comprehensive list)
+    - https://vocab.nerc.ac.uk/collection/
+    - https://www.bodc.ac.uk/resources/products/web_services/vocab/
+    - https://vocabulary.actris.nilu.no/skosmos/en/ (!)
+    - https://vocab.met.no/en/
+    - https://www.bodc.ac.uk/resources/vocabularies/vocabulary_builder/ (!)
+    - https://www.metadataetc.org/book-website3rd/pages/part2.html
+    - https://www.rd-alliance.org/group/interoperable-descriptions-observable-property-terminology-wg-i-adopt-wg/wiki/i-adopt
