@@ -11,7 +11,7 @@ Here you can find information about:
 * [Guidance for spelling of notation](https://github.com/wmo-im/wmds/wiki/Guidance-for-spelling-of-notation)
 * [Useful links](https://github.com/wmo-im/wmds/wiki/Useful-links)
 * Ad-hoc Working Group on Atmospheric Composition Vocabulary [WG-ACV](https://github.com/wmo-im/wmds/wiki/wg-acv)
-
+* https://github.com/wmo-im/wmds/wiki/Codes-Registry-and-Status-options#use-cases-and-recommendations
 ### Additional information ###
 * Outdated, needs revision: [How to work on the Codetables (changes, comparison between versions, etc.).](https://github.com/wmo-im/wmds/wiki/How-to-work-on-the-Codetables)
 * [Troubleshooting: what to do if something does not work](https://github.com/wmo-im/wmds/wiki/Troubleshooting:-what-to-do-if-something-does-not-work)
