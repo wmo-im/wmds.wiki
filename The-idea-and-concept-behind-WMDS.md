@@ -97,6 +97,9 @@ NOTE 4: Use of wmdrMatrix is conditional on the context as determined by wmdrObs
 
 NOTE 5: wmdrConstraints = {'particleSizeMax', 'particleSizeMin', 'relativeHumidityMax', 'relativeHumidityMin', 'temperatureMax', 'temperatureMin', 'wavelengthRangeLower', 'wavelengthRangeUpper', ...} is a new code list to be established, whose use is conditional on wmdrObservedVariable in the case where the value of wmdrObservedVariable leaves room for interpretation. 
 
+### WMDR2.0 and OGC-API Records
+There is now strong support for the OGC-API family of standards for web-based services relating to geospatial information. For WIGOS MetaData Records, the very name suggests that [OGC-API Records](https://ogcapi.ogc.org/records/overview.html) may be the most suitable. The Standards use the [OpenAPI](http://openapis.org/) Specification to define reusable API building blocks that support responses in JSON and HTML. While the choice of API seems relatively straight-forward, the format of the payload needs debate. GeoJSON appears to be a good candidate as a wrapper, WCMP2 could potentially be used with type="service", although this is not an ideal match.
+
 
 ***
 Useful links:
